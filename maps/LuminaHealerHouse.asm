@@ -213,7 +213,7 @@ LuminaHealerHouseScene:
 	writetext LuminaGymPostDragonShrineElderText7
 	waitbutton
 	closetext
-	spriteface 6, DOWN
+	spriteface 6, LEFT
 	pause 5
 	applymovement 7, Movement_LuminaGymCutscene5
 	pause 5
@@ -252,6 +252,8 @@ LuminaHealerHouseScene:
 	setevent EVENT_NETT_ELEVATOR_BROKEN
 	setevent EVENT_NETT_OFFICER_MOVED
 	setevent EVENT_NETT_OFFICE_ELI_GONE
+	clearevent EVENT_LUMINA_ELDERS_HOUSE_ELDER_GONE_2
+	clearevent EVENT_LUMINA_GYM_DARCY_GONE
 	setevent EVENT_ALWAYS_SET
 	dotrigger $2
 	end

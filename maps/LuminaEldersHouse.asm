@@ -32,11 +32,58 @@ LuminaEldersHouseTrigger3:
 	
 LuminaEldersHouseElder2:
 	faceplayer
+	checkevent EVENT_DRAGON_SHRINE_DONE
+	iftrue .shrine_done
 	opentext TEXTBOX_UNKNOWN
 	writetext LuminaEldersHouseElder2Text
 	waitbutton
 	closetext
 	end
+.shrine_done
+	opentext TEXTBOX_ELDER
+	checkevent EVENT_MUSIC_DRAGON_SHRINE
+	iftrue .got_tape
+	writetext LuminaEldersHouseElder2Text3
+	waitbutton
+	callasm GiveDragonShrineTapeAsm
+	iffalse .no_player
+	setevent EVENT_MUSIC_DRAGON_SHRINE
+	changetextboxspeaker
+	writetext LuminaEldersHouseElderTapeText1
+	playsound SFX_ITEM
+	waitsfx
+	writetext LuminaEldersHouseElderTapeText2
+	buttonsound
+	writetext LuminaEldersHouseElderTapeText3
+	waitbutton
+	changetextboxspeaker TEXTBOX_ELDER
+.got_tape
+	writetext LuminaEldersHouseElder2Text2
+	waitbutton
+	endtext
+.no_player
+	writetext LuminaEldersHouseElderNoPlayerText
+	waitbutton
+	endtext
+	
+GiveDragonShrineTapeAsm:
+	ld de, EVENT_GOT_TAPE_PLAYER
+	farcall CheckEventFlag
+	jr z, .no_player
+	ld a, MUSIC_DRAGON_SHRINE
+	ld c, a
+	ld hl, wUnlockedSongs
+	ld b, SET_FLAG
+	ld d, 0
+	predef FlagPredef
+	ld a, $1
+	ld [wScriptVar], a
+	ret
+	
+.no_player
+	xor a
+	ld [wScriptVar], a
+	ret
 	
 LuminaEldersHouseElder2Text:
 	text "Hello."
@@ -45,6 +92,58 @@ LuminaEldersHouseElder2Text:
 	line "home."
 	
 	para "Can I help you?"
+	done
+	
+LuminaEldersHouseElder2Text2:
+	text "Despite how things"
+	line "turned out, you"
+	cont "performed quite"
+	cont "admirably."
+	
+	para "One hasty choice"
+	line "was all it took"
+	cont "to cause this"
+	cont "tragedy…"
+	
+	para "Please don't let"
+	line "what happened"
+	cont "ruin your #MON"
+	cont "LEAGUE ambitions."
+	done
+	
+LuminaEldersHouseElder2Text3:
+	text "Ah, <PLAYER>."
+	
+	para "I never thanked"
+	line "you for your help"
+	cont "at the shrine."
+	
+	para "Take this."
+	done
+	
+LuminaEldersHouseElderTapeText1:
+	text "<PLAYER> received"
+	line "AUDIO CASSETTE 69!"
+	done
+	
+LuminaEldersHouseElderTapeText2:
+	text "“DRAGON SHRINE”"
+	line "is written on the"
+	cont "label."
+	done
+
+LuminaEldersHouseElderTapeText3:
+	text "<PLAYER> put the"
+	line "CASSETTE in the"
+	cont "TAPE PLAYER."
+	done
+	
+LuminaEldersHouseElderNoPlayerText:
+	text "You don't have a"
+	line "TAPE PLAYER?"
+	
+	para "Come back when"
+	line "you do!"
 	done
 	
 LuminaEldersHouseDarcy2:

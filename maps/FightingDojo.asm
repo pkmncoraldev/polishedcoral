@@ -1069,7 +1069,7 @@ FightingDojoMasterTestsTapeText2:
 	
 FightingDojoMasterTestsTapeText3:
 	text "<PLAYER> received"
-	line "AUDIO CASSETTE 61!"
+	line "AUDIO CASSETTE 62!"
 	done
 	
 FightingDojoMasterTestsTapeText4:

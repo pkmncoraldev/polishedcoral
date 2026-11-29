@@ -641,12 +641,11 @@ LuminaGymPostDragonShrineDarcyText10:
 	
 	para "Well,<WAIT_S> either way,"
 	line "something's gotta"
-	cont "be done about"
-	cont "those guys."
+	cont "be done about it!"
 	
 	para "It's time someone"
 	line "went and dealt"
-	cont "with them,"
+	cont "with those guys,"
 	
 	para "don't you think,"
 	line "<PLAYER>?"

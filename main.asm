@@ -5915,8 +5915,8 @@ ChooseGender_UpdateCursorOAM:
 	
 ChooseGender_OAM01:
 ;y pos, x pos, tile, palette
-	dsprite  4,  4, 6,  0, $00, $0
-	dsprite  4,  4, 7,  0, $00, $0| X_FLIP
+	dsprite  4,  4, 5,  3, $00, $0
+	dsprite  4,  4, 6,  3, $00, $0| X_FLIP
 	
 ChooseGender_OAM02:
 ;y pos, x pos, tile, palette

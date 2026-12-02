@@ -36,19 +36,32 @@ MapSetupScript_Fly: ; 15390
 	db map_update_roam
 MapSetupScript_Warp: ; 15392
 	db map_lcd_off
-	db map_sound_off
+;	db map_sound_off
+	db map_update_sound
 	db map_load_spawn
+	db map_update_sound
 	db map_load_attributes
+	db map_update_sound
 	db map_change_callback
+	db map_update_sound
 	db map_spawn_coord
+	db map_update_sound
 	db map_player_coord
+	db map_update_sound
 	db map_anchor_screen
+	db map_update_sound
 	db map_load_blocks
+	db map_update_sound
 	db map_buffer_screen
+	db map_update_sound
 	db map_load_graphics
+	db map_update_sound
 	db map_decompress_metatiles
+	db map_update_sound
 	db map_time_of_day
+	db map_update_sound
 	db map_load_objects
+	db map_update_sound
 	db map_lcd_on
 	db map_palettes
 	db map_face_down
@@ -106,11 +119,11 @@ MapSetupScript_Connection: ; 153bf
 	db map_animations_on
 	db map_end
 
-MapSetupScript_Fall: ; 153d0
+MapSetupScript_Fall:
 	db map_prolong_sprites
-MapSetupScript_Door: ; 153d1
+MapSetupScript_Door:
 	db map_fade_out_palettes
-MapSetupScript_Train: ; 153d2
+MapSetupScript_Train:
 	db map_load_warp
 	db map_load_attributes
 	db map_warp_face
@@ -119,10 +132,20 @@ MapSetupScript_Train: ; 153d2
 	db map_load_blocks
 	db map_buffer_screen
 	db map_lcd_off
+	db map_update_sound
+	db map_update_sound
 	db map_load_graphics
+	db map_update_sound
+	db map_update_sound
 	db map_decompress_metatiles
+;	db map_update_sound
+;	db map_update_sound
 	db map_time_of_day
+	db map_update_sound
+	db map_update_sound
 	db map_fade_out_music
+	db map_update_sound
+	db map_update_sound
 	db map_lcd_on
 	db map_load_objects
 	db map_palettes
@@ -139,12 +162,18 @@ MapSetupScript_ReloadMap:
 	db map_fade
 	db map_clear_bg_palettes
 	db map_lcd_off
-	db map_sound_off
+;	db map_sound_off
+	db map_update_sound
 	db map_load_blocks
+	db map_update_sound
 	db map_connection_blocks
+	db map_update_sound
 	db map_load_graphics
+	db map_update_sound
 	db map_decompress_metatiles
+	db map_update_sound
 	db map_time_of_day
+	db map_update_sound
 	db map_lcd_on
 	db map_palettes
 	db map_sprites

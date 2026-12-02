@@ -72,4 +72,5 @@
 	const map_stop_script         ; 2c
 	const map_decompress_metatiles ; 2d
 	const map_deferred_load_graphics   ; 2e
+	const map_update_sound
 DEF map_end EQU -1

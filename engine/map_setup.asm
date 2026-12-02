@@ -108,6 +108,7 @@ MapSetupCommands: ; 15440
 	dba ReturnFromMapSetupScript ; 2c
 	dba DecompressMetatiles ; 2d
 	dba DeferredLoadGraphics ; 2e
+	dba UpdateSound
 
 ActivateMapAnims:: ; 154cf
 	ld a, $1
@@ -326,6 +327,8 @@ RetainOldPalettes: ; 1556d
 	farjp _UpdateTimePals
 
 RotatePalettesRightMapAndMusic:
+	eventflagcheck EVENT_ARENA_SCREEN
+	jr nz, .skip
 	eventflagcheck EVENT_YOU_CHEATED
 	jr nz, .skip
 	ld e, 0
@@ -357,6 +360,9 @@ DecompressMetatiles::
 
 	ld hl, wTilesetAttributesBank
 	ld c, BANK(wDecompressedAttributes)
+	
+	call UpdateSound
+	call UpdateSound
 
 .Decompress:
 	ld a, [hli]

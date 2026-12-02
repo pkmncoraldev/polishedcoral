@@ -7,18 +7,6 @@ BossTrainers:
 	db LEILANI
 	db ROCKY
 	db DARCY
-	db -1
-	
-SnareTrainers:
-	db GRUNTM
-	db GRUNTF
-	db KAGE
-	db LOCKE
-	db RIVAL_S
-	db SNARE_BOSS
-	db -1
-	
-TourneyTrainers:
 	db STANLEY_TOURNEY
 	db RODNEY_TOURNEY
 	db WENDY_TOURNEY
@@ -36,6 +24,15 @@ TourneyTrainers:
 	db DOJO_MASTER_TOURNEY
 	db -1
 	
+SnareTrainers:
+	db GRUNTM
+	db GRUNTF
+	db KAGE
+	db LOCKE
+	db RIVAL_S
+	db SNARE_BOSS
+	db -1
+	
 SetOrderTrainers:
 	db STANLEY
 	db RODNEY
@@ -50,10 +47,6 @@ SetOrderTrainers:
 	db DOJO_MASTER
 	db SNARE_BOSS
 	db -1
-	
-IsTourneyTrainer:
-	ld hl, TourneyTrainers
-	jr IsCertainTrainer
 	
 IsBossTrainer:
 	ld hl, BossTrainers

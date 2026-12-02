@@ -207,9 +207,9 @@ ItemIconPointers:
 	dba ToxicOrbIcon
 	dba BlackSludgeIcon
 	dba MachoBraceIcon
-	dba NoItemIcon
-	dba NoItemIcon
-	dba NoItemIcon
+	dba LifeOrbIcon
+	dba LifeOrbIcon
+	dba LifeOrbIcon
 	dba NoItemIcon
 	dba NoItemIcon
 	dba NoItemIcon

@@ -248,26 +248,26 @@ HDMAHBlankTransferAttrMap_DuringDI::
 	jp DoHBlankHDMATransfer_toBGMap
 
 	
-HDMATransfer_OnlyTopFourRows:: ; 104303
+HDMATransfer_OnlyTopSixRows:: ; 104303
 	call CallInSafeGFXMode
 
 .Function:
 	ld hl, wScratchTileMap
 	decoord 0, 0
 	call .Copy
-	ld hl, wScratchTileMap + $80
+	ld hl, wScratchTileMap + $c0
 	decoord 0, 0, wAttrMap
 	call .Copy
 	di
 	ld a, $1
 	ldh [rVBK], a
-	ld c, $8
-	ld hl, wScratchTileMap + $80
+	ld c, $c
+	ld hl, wScratchTileMap + $c0
 	debgcoord 0, 0, VBGMap1
 	call DoHBlankHDMATransfer
 	xor a
 	ldh [rVBK], a
-	ld c, $8
+	ld c, $c
 	ld hl, wScratchTileMap
 	debgcoord 0, 0, VBGMap1
 	call DoHBlankHDMATransfer
@@ -275,7 +275,7 @@ HDMATransfer_OnlyTopFourRows:: ; 104303
 	reti
 
 .Copy: ; 10433a (41:433a)
-	ld b, 4
+	ld b, 6
 .outer_loop
 	ld c, SCREEN_WIDTH
 .inner_loop

@@ -1807,15 +1807,7 @@ Script_reloadmap:
 	ld hl, wBattleScriptFlags
 	ld [hli], a ; wBattleScriptFlags
 	ld [hl], a ; wWildMonForm
-	eventflagcheck EVENT_YOU_CHEATED
-	jr nz, .clown
 	ld a, MAPSETUP_RELOADMAP
-	ldh [hMapEntryMethod], a
-	ld a, 1
-	ld [wMapStatus], a
-	jp StopScript
-.clown
-	ld a, MAPSETUP_RELOADMAP_CLOWN
 	ldh [hMapEntryMethod], a
 	ld a, 1
 	ld [wMapStatus], a

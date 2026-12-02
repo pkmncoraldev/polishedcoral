@@ -229,5 +229,8 @@
 	const SFX_TOURNEY_BRACKET_2			  ; df
 	const SFX_TOURNEY_BRACKET_3			  ; e0
 	const SFX_TOURNEY_BRACKET_4			  ; e1
+	const SFX_CROWD                       ; e2
+	const SFX_CROWD2                      ; e3
+	const SFX_CROWD3                      ; e4
 
 DEF NUM_SFX EQU const_value - 1

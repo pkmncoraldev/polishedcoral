@@ -191,7 +191,7 @@ PlaceMapNameSign:: ; b8098 (2e:4098)
 .forestcave
 	call InitMapNameFrame2
 .cont
-	farcall HDMATransfer_OnlyTopFourRows
+	farcall HDMATransfer_OnlyTopSixRows
 	pop hl
 .graphics_ok
 	ld a, [hl]

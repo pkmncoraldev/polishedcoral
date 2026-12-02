@@ -217,7 +217,7 @@ GetRegisteredItem:
 	
 	call SetPalettes
 	call DelayFrame
-	farcall HDMATransfer_OnlyTopFourRows
+	farcall HDMATransfer_OnlyTopSixRows
 
 	; wait for input
 .joy_loop

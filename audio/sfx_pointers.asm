@@ -234,3 +234,6 @@ SFX:
 	dba Sfx_TourneyBracket2
 	dba Sfx_TourneyBracket3
 	dba Sfx_TourneyBracket4
+	dba Sfx_Crowd
+	dba Sfx_Crowd2
+	dba Sfx_Crowd3

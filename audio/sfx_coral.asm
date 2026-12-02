@@ -6,7 +6,7 @@ Sfx_SnowstormIntro_Ch8: ; f1317
 	notetype $C
 	sfxtogglenoise 6
 	note D#, 1
-	note C_, 6
+	note C_, 4
 	callchannel Sfx_Snowstorm_Ch8_loop
 	
 Sfx_Snowstorm:
@@ -306,4 +306,41 @@ Sfx_TourneyBracket4_Ch5:
 	sound __,  10, $a8, $0710
 	sound C_,  1, $a8, $0728
 	soundinput $8
+	endchannel
+	
+Sfx_Crowd:
+	musicheader 1, 8, Sfx_Crowd_Ch8
+	
+Sfx_Crowd_Ch8:
+	togglesfx
+	notetype $C
+	sfxtogglenoise 6
+	note C_, 4
+	note E_, 10
+	note C#, 3
+	endchannel
+	
+Sfx_Crowd2:
+	musicheader 1, 8, Sfx_Crowd2_Ch8
+	
+Sfx_Crowd2_Ch8:
+	togglesfx
+	notetype $C
+	sfxtogglenoise 6
+	note C_, 4
+	note E_, 6
+	note C#, 3
+	endchannel
+	
+Sfx_Crowd3:
+	musicheader 1, 8, Sfx_Crowd3_Ch8
+	
+Sfx_Crowd3_Ch8:
+	togglesfx
+	notetype $C
+	sfxtogglenoise 6
+	note C_, 4
+	note E_, 16
+	note E_, 4
+	note C#, 3
 	endchannel

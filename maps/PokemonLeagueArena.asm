@@ -43,25 +43,28 @@ PokemonLeagueArenaTrigger5:
 ArenaEntryScene:
 	variablesprite SPRITE_GENERAL_VARIABLE_1, SPRITE_MISC_PALM
 	applyonemovement PLAYER, hide_person
-	
-
 	checkscene
-	if_equal 1, .round1
 	if_equal 2, .round2
 	if_equal 3, .round3
 	if_equal 4, .round4
 	
-.round1
-	dotrigger 5
+;.round1
+	dotrigger 5 ;set to get andre's palette
 	callasm LoadMapPals
 	special FadeInPalettes
+	
 	playmusic MUSIC_POKEMON_LEAGUE_2
 	pause 70
 	opentext TEXTBOX_PA
 	writetext ArenaIntroText1
-	waitbutton
-	closetext
-	pause 25
+	buttonsound
+	changetextboxspeaker TEXTBOX_CROWD
+	farwritetext StdBlankText
+	pause 6
+	waitsfx
+	playsound SFX_CROWD
+	writetext ArenaIntroText6
+	waitsfx
 	special FadeOutPalettesBlack
 	warp_stealth RIGHT, POKEMON_LEAGUE_ARENA, 12, 9
 	applyonemovement PLAYER, hide_person
@@ -88,43 +91,64 @@ ArenaEntryScene:
 	pause 25
 	opentext TEXTBOX_PA
 	writetext ArenaIntroText4
-	waitbutton
+	playsound SFX_CROWD
+	waitsfx
 	closetext
-	pause 35
-	changeblock 10, 2, 15
-	changeblock 12, 2, 15
-	changeblock 14, 2, 15
-	changeblock 10, 4, 84
-	changeblock 12, 4, 85
-	changeblock 14, 4, 86
-	changeblock 10, 6, 23
-	changeblock 12, 6, 23
-	changeblock 14, 6, 23
-	callasm GenericFinishBridge
+	dotrigger 1
+	scall PokemonLeagueArenaScreen2
 	pause 10
 	opentext TEXTBOX_PA
 	writetext ArenaIntroText5
 	waitbutton
 	closetext	
 	pause 35
-	dotrigger 1
 	callasm TourneyLoadScreenOppTiles
-	
-.round2
-.round3
-.round4
 	callasm LoadMapPals
 	special FadeInPalettes
-	
-.round_intro_done
 	opentext TEXTBOX_PA
+	jump .round_intro_done
+.round2
+	playmusic MUSIC_POKEMON_LEAGUE_2
+	callasm LoadMapPals
+	special FadeInPalettes
+	opentext TEXTBOX_PA
+	writetext ArenaTextRound2
+	playsound SFX_CROWD2
+	waitsfx
+	farwritetext StdBlankText
+	pause 6
+	jump .round_intro_done
+.round3
+	playmusic MUSIC_POKEMON_LEAGUE_2
+	callasm LoadMapPals
+	special FadeInPalettes
+	opentext TEXTBOX_PA
+	writetext ArenaTextRound3
+	playsound SFX_CROWD2
+	waitsfx
+	farwritetext StdBlankText
+	pause 6
+	jump .round_intro_done
+.round4
+	playmusic MUSIC_POKEMON_LEAGUE_2
+	callasm LoadMapPals
+	special FadeInPalettes
+	opentext TEXTBOX_PA
+	writetext ArenaTextRound4
+	playsound SFX_CROWD2
+	waitsfx
+	farwritetext StdBlankText
+	pause 6
+.round_intro_done
+	
 	writetext ArenaText1
-	waitbutton
-	closetext
+	playsound SFX_CROWD3
 	pause 25
+	closetext
 	special FadeOutPalettesBlack
 	warp_stealth RIGHT, POKEMON_LEAGUE_ARENA, 0, 10
 	closetext
+	scall PokemonLeagueArenaScreen
 	callasm LoadMapPals
 	special FadeInPalettes
 	pause 25
@@ -141,12 +165,14 @@ ArenaEntryScene:
 	farwritetext StdBlankText
 	pause 6
 	callasm TourneyLoadOppIntroText
-	waitbutton
+	playsound SFX_CROWD3
+	pause 25
 	closetext
 	special FadeOutPalettesBlack
 	warp_stealth LEFT, POKEMON_LEAGUE_ARENA, 25, 10
 	refreshscreen
 	closetext
+	scall PokemonLeagueArenaScreen
 	callasm PokemonLeagueArenaSetOppSprite
 	special MapCallbackSprites_LoadUsedSpritesGFX
 	variablesprite2 SPRITE_GENERAL_VARIABLE_1
@@ -217,16 +243,38 @@ ArenaEntryScenePart2:
 	waitbutton
 	closetext
 .skip_ledian
-	applymovement PLAYER, Movement_ArenaWalk5
-	pause 35
-	special Special_FadeOutMusic
-	pause 35
+	pause 20
 	opentext TEXTBOX_PA
 	writetext ArenaText2
-	waitbutton
+	pause 10
+	special Special_FadeOutMusic
+	pause 40
+	farwritetext StdBlankText
+	pause 6
+	playmusic MUSIC_ELITE_FOUR_BATTLE
+	playsound SFX_CROWD2
+	writetext ArenaText3
+	changeblock  8, 12, 90
+	changeblock 10, 12, 91
+	changeblock 12, 12, 92
+	changeblock 14, 12, 93
+	changeblock 16, 12, 94
+	changeblock  8, 14, 95
+	changeblock 10, 14, 96
+	changeblock 12, 14, 97
+	changeblock 14, 14, 97
+	changeblock 16, 14, 98
 	closetext
-	waitsfx
+	callasm GenericFinishBridge
+	callasm ArenaWindowStuff
+	
+	applymovement PLAYER, Movement_ArenaWalk5
+	
+	special FadeOutPalettes
+	loadvar hLCDTrain, 0
+	killsfx
 	setevent EVENT_BIG_OW_MON_BATTLE
+	setevent EVENT_ARENA_SCREEN
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
 	special Special_RestorePlayerPalette
 	startbattle
@@ -242,21 +290,18 @@ ArenaEntryScenePart2:
 	clearevent EVENT_BIG_OW_MON_BATTLE
 	dontrestartmapmusic
 	reloadmapafterbattle
+	clearevent EVENT_ARENA_SCREEN
+	playsound SFX_CROWD3
 	opentext TEXTBOX_PA
-	writetext TourneyRoundWinText1
-	pause 40
-	farwritetext StdBlankText
-	pause 6
-	writetext TourneyRoundWinText2
-	playmusic MUSIC_GYM_VICTORY
-	pause 60
+	writetext TourneyRoundWinText
+	pause 75
 	closetext
-	callasm ArenaIncTrigger
-	pause 25
+	waitsfx
 	callasm TourneyLoadOppPostBattleText
 	waitbutton
 	closetext
 	waitsfx
+	callasm ArenaIncTrigger
 	callasm PokemonLeagueArenaFindNextOppAsm
 	if_equal 11, .disguise
 	if_equal 13, .ledian
@@ -327,6 +372,7 @@ ArenaEntryScenePart2:
 	end
 .lose
 	clearevent EVENT_BIG_OW_MON_BATTLE
+	clearevent EVENT_ARENA_SCREEN
 	dontrestartmapmusic
 	reloadmapafterbattle
 	end
@@ -1348,6 +1394,16 @@ TourneyOppTextboxSpeakers:
 PokemonLeagueArenaCallback:
 	writebyte (1 << 7) | (PAL_OW_PINK << 4)
 	special Special_SetPlayerPalette
+	changeblock 0, 0, 1
+	checkevent EVENT_ARENA_SCREEN
+	iftrue .screen
+	scall PokemonLeagueArenaScreen2
+	return
+.screen
+	scall PokemonLeagueArenaScreen
+	return
+	
+PokemonLeagueArenaScreen:
 	changeblock 12, 4, 27
 	changeblock 14, 4, 36
 	checkevent EVENT_PLAYER_IS_FEMALE
@@ -1362,12 +1418,12 @@ PokemonLeagueArenaCallback:
 	if_equal 2, .round2
 	if_equal 3, .round3
 	if_equal 4, .round4
-	return
+	end
 .round1
 	changeblock 10, 6, 40
 	changeblock 12, 6, 41
 	changeblock 14, 6, 42
-	return
+	end
 .round2
 	changeblock 10, 6, 40
 	changeblock 12, 6, 41
@@ -1389,7 +1445,61 @@ PokemonLeagueArenaCallback:
 	changeblock 12, 4, 27
 	changeblock 14, 4, 36
 	callasm TourneyLoadScreenOppTiles
-	return
+	end
+	
+PokemonLeagueArenaScreen2:
+	checkscene
+	if_equal 1, .round1
+	if_equal 2, .round2
+	if_equal 3, .round3
+;.round4
+	changeblock 10, 2, 15
+	changeblock 12, 2, 15
+	changeblock 14, 2, 15
+	changeblock 10, 4, 84
+	changeblock 12, 4, 85
+	changeblock 14, 4, 89
+	changeblock 10, 6, 23
+	changeblock 12, 6, 23
+	changeblock 14, 6, 23
+	callasm GenericFinishBridge
+	end
+.round1
+	changeblock 10, 2, 15
+	changeblock 12, 2, 15
+	changeblock 14, 2, 15
+	changeblock 10, 4, 84
+	changeblock 12, 4, 85
+	changeblock 14, 4, 86
+	changeblock 10, 6, 23
+	changeblock 12, 6, 23
+	changeblock 14, 6, 23
+	callasm GenericFinishBridge
+	end
+.round2
+	changeblock 10, 2, 15
+	changeblock 12, 2, 15
+	changeblock 14, 2, 15
+	changeblock 10, 4, 84
+	changeblock 12, 4, 85
+	changeblock 14, 4, 87
+	changeblock 10, 6, 23
+	changeblock 12, 6, 23
+	changeblock 14, 6, 23
+	callasm GenericFinishBridge
+	end
+.round3
+	changeblock 10, 2, 15
+	changeblock 12, 2, 15
+	changeblock 14, 2, 15
+	changeblock 10, 4, 84
+	changeblock 12, 4, 85
+	changeblock 14, 4, 88
+	changeblock 10, 6, 23
+	changeblock 12, 6, 23
+	changeblock 14, 6, 23
+	callasm GenericFinishBridge
+	end
 
 PokemonLeagueArenaFindNextOppAsm:
 	farcall TourneyFindNextOpp
@@ -1628,6 +1738,40 @@ ArenaIntroText5:
 	line "with ROUND 1!"
 	done
 	
+ArenaIntroText6:
+	text "WOOO!!<WAIT_S>"
+	line "YEAH!!"
+	done
+	
+ArenaTextRound2:
+	text "Now it's time"
+	line "to get started"
+	cont "with ROUND 2!"
+	done
+	
+ArenaTextRound3:
+	text "Here we go,"
+	line "folks!"
+	
+	para "It's time for"
+	line "ROUND 3!"
+	done
+	
+ArenaTextRound4:
+	text "Ladies and"
+	line "gentlemen!"
+	
+	para "It's time for"
+	line "ROUND 4!"
+	
+	para "Whoever wins this"
+	line "round will earn"
+	cont "the right to take"
+	cont "on the CHAMPION!"
+	
+	para "Are you ready?"
+	done
+	
 ArenaText1:
 	text "First up for"
 	line "this round:"
@@ -1639,16 +1783,17 @@ ArenaText1:
 	done
 	
 ArenaText2:
+	text "And now…"
+	done
+	
+ArenaText3:
 	text "Let the battle"
 	line "begin!"
 	done
 	
-TourneyRoundWinText1:
-	text "And the winner is…"
-	done 
-	
-TourneyRoundWinText2:
-	text "<PLAYER>!"
+TourneyRoundWinText:
+	text "And the winner is…<WAIT_L>"
+	line "<PLAYER>!"
 	done
 	
 PokemonLeagueArenaLedianRangerText:
@@ -1806,6 +1951,7 @@ Movement_ArenaWalk5:
 	slow_step_up
 	slow_step_up
 	slow_step_up
+	slow_step_up
 	step_end
 	
 Movement_ArenaWalkAway:
@@ -1882,4 +2028,31 @@ Movement_PokemonLeagueArena_DisguiseMan2:
 	turn_head_right
 	turn_head_down
 	step_end
+	
+ArenaWindowStuff:
+	hlcoord 0, 12
+	decoord 0, 0
+	ld bc, 6 * BG_MAP_WIDTH
+	call CopyBytes
+	hlcoord 0, 12, wAttrMap
+	decoord 0, 0, wAttrMap
+	ld bc, 6 * BG_MAP_WIDTH
+	call CopyBytes
+	farcall HDMATransfer_OnlyTopSixRows
+	ld hl, rIE
+	set LCD_STAT, [hl]
+	ld a, 7
+	ldh [hWX], a
+	ld a, 96
+	ldh [hWY], a
+	ld a, 2
+	ldh [hLCDTrain], a
+	
+	ret
+	
+LetTheBattleBeginTilemap:
+INCBIN "gfx/island_cutscene/let_the_battle_begin.tilemap"
+
+LetTheBattleBeginAttrmap:
+INCBIN "gfx/island_cutscene/let_the_battle_begin.attrmap"
 	

@@ -179,6 +179,8 @@ StartTrainerBattle_DetermineWhichAnimation: ; 8c365 (23:4365)
 	ld de, 0
 
 	ld a, [wOtherTrainerClass]
+	cp STANLEY_TOURNEY
+	jr nc, .e4
 	cp $fe
 	jr z, .fake
 	and a
@@ -229,6 +231,11 @@ endr
 .fake
 	eventflagset EVENT_FAKE_BATTLE_INTO
 	ld a, $21
+	ld [wJumptableIndex], a
+	ret
+	
+.e4
+	ld a, $20
 	ld [wJumptableIndex], a
 	ret
 

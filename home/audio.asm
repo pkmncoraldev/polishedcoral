@@ -5,6 +5,8 @@ MapSetup_Sound_Off:: ; 3b4e
 	ret nz
 	eventflagcheck EVENT_YOU_CHEATED
 	ret nz
+	eventflagcheck EVENT_ARENA_SCREEN
+	ret nz
 
 	push hl
 	push de
@@ -387,6 +389,8 @@ RestartMapMusic:: ; 3d47
 
 TryRestartMapMusic:: ; 3d2f
 	eventflagcheck EVENT_YOU_CHEATED
+	ret nz
+	eventflagcheck EVENT_ARENA_SCREEN
 	ret nz
 	ld a, [wDontPlayMapMusicOnReload]
 	and a

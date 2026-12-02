@@ -4,8 +4,10 @@ LCD:: ; 552
 	and a
 	jr nz, .musicplayer
 	ldh a, [hLCDTrain]
-	and a
-	jr nz, .train
+	cp 1
+	jr z, .train
+	cp 2
+	jr z, .lower
 	ldh a, [hLCDCPointer]
 	and a
 	jr z, .done

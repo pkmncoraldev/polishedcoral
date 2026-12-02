@@ -2,7 +2,6 @@ Music_EliteFourBattle:
 	musicheader 3, 1, Music_EliteFourBattle_Ch1
 	musicheader 1, 2, Music_EliteFourBattle_Ch2
 	musicheader 1, 3, Music_EliteFourBattle_Ch3
-	musicheader 1, 4, Music_EliteFourBattle_Ch4
 
 Music_EliteFourBattle_Ch1:
 	tempo $64
@@ -12,7 +11,7 @@ Music_EliteFourBattle_Ch1:
 	octave 4
 	notetype $C, $b8
 	vibrato $08, $23
-	note __, 2
+	note __, 4
 	note F_, 2
 	note F#, 1
 	note F_, 1
@@ -653,6 +652,7 @@ Music_EliteFourBattle_Ch2:
 	notetype $C, $a7
 	vibrato $08, $23
 	
+	note __, 2
 	note F_, 12
 	note C#, 2
 	octave 2
@@ -1059,6 +1059,7 @@ Music_EliteFourBattle_Ch2_loop:
 
 Music_EliteFourBattle_Ch3:
 	notetype $c, $14
+	note __, 2
 	octave 2
 	note F_, 1
 	note __, 1
@@ -1858,6 +1859,3 @@ Music_EliteFourBattle_Ch3_C:
 	note __, 2
 	note F_, 8
 	endchannel
-
-Music_EliteFourBattle_Ch4:	
-	endchannel 0

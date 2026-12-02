@@ -101,7 +101,7 @@ LusterTrainThing:
 	decoord 0, 0, wAttrMap
 	ld bc, 4 * BG_MAP_WIDTH
 	call CopyBytes
-	farcall HDMATransfer_OnlyTopFourRows
+	farcall HDMATransfer_OnlyTopSixRows
 	ret
 	
 LusterTrainThing2:

@@ -911,8 +911,7 @@ INCBIN "gfx/tilesets/league.2bpp.vram0.lz"
 TilesetLeagueGFX1::
 INCBIN "gfx/tilesets/league.2bpp.vram1.lz"
 
-TilesetLeagueGFX2::
-INCBIN "gfx/tilesets/league.2bpp.vram2.lz"
+DEF TilesetLeagueGFX2 EQU 0
 
 TilesetLeagueMeta::
 INCBIN "data/tilesets/league_metatiles.bin.lz"

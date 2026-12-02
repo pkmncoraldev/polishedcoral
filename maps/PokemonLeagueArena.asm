@@ -140,7 +140,6 @@ ArenaEntryScene:
 	farwritetext StdBlankText
 	pause 6
 .round_intro_done
-	
 	writetext ArenaText1
 	playsound SFX_CROWD3
 	pause 25

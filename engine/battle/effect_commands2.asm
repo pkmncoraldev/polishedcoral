@@ -10,6 +10,10 @@ BeakBlastBattleCommand:
 	ret nz
 	ld a, 1
 	ld [hl], a
+	
+	ld de, FOCUS_ENERGY
+	farcall Call_PlayBattleAnim
+	
 	ld hl, BattleText_StartBeakBlast
 	farcall StdBattleTextBox
 	ld b, pickpocket_command

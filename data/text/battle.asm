@@ -1814,8 +1814,8 @@ TriageText:
 	prompt
 	
 BattleText_StartBeakBlast:
-	text "<USER>"
-	line "heated its beak!"
+	text "<USER> is"
+	line "heating its beak!"
 	prompt
 	
 BattleText_UsersBeakBlastMissed:

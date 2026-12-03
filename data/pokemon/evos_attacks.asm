@@ -4114,7 +4114,7 @@ TrumbeakEvosAttacks:
 
 ToucannonEvosAttacks:
 	db 0 ; no more evolutions
-	db 1, ACROBATICS ;TODO BEAK_BLAST?
+	db 1, BEAK_BLAST
 	db 1, ROCK_BLAST
 	db 1, PECK
 	db 1, GROWL

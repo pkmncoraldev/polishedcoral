@@ -239,7 +239,7 @@ EvolutionMoves::
 	db DRAGON_PULSE                         ; NOIVERN
 	db NO_MOVE                              ; PIKIPEK
 	db NO_MOVE                              ; TRUMBEAK
-	db ACROBATICS ;TODO BEAK_BLAST?  		; TOUCANNON ;BEAK_BLAST
+	db BEAK_BLAST					  		; TOUCANNON
 	db NO_MOVE                              ; MAREANIE
 	db PROTECT ;TODO BANEFUL_BUNKER?                              ; TOXAPEX
 	db NO_MOVE                              ; COMFEY

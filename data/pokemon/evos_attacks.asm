@@ -1887,7 +1887,6 @@ NatuEvosAttacks:
 	db 1, LIGHT_SCREEN
 	db 1, CONFUSION
 	db 20, OMINOUS_WIND
-	db 23, TELEPORT
 	db 29, OMINOUS_WIND
 	db 34, CONFUSE_RAY
 	db 38, FUTURE_SIGHT
@@ -1906,7 +1905,6 @@ XatuEvosAttacks:
 	db 1, LIGHT_SCREEN
 	db 1, CONFUSION
 	db 1, OMINOUS_WIND
-	db 1, TELEPORT
 	db 29, OMINOUS_WIND
 	db 34, CONFUSE_RAY
 	db 38, FUTURE_SIGHT
@@ -4142,7 +4140,7 @@ MareanieEvosAttacks:
 	
 ToxapexEvosAttacks:
 	db 0 ; no more evolutions
-	db 1, PROTECT ;TODO BANEFUL_BUNKER?
+	db 1, BANEFUL_BUNKER
 	db 1, POISON_STING
 	db 1, PECK
 	db 10, BITE

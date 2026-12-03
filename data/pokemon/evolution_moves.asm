@@ -241,7 +241,7 @@ EvolutionMoves::
 	db NO_MOVE                              ; TRUMBEAK
 	db BEAK_BLAST					  		; TOUCANNON
 	db NO_MOVE                              ; MAREANIE
-	db PROTECT ;TODO BANEFUL_BUNKER?                              ; TOXAPEX
+	db BANEFUL_BUNKER                       ; TOXAPEX
 	db NO_MOVE                              ; COMFEY
 	db NO_MOVE                              ; MIMIKYU
 	db NO_MOVE                              ; CURSOLA

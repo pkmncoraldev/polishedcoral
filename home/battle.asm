@@ -541,7 +541,6 @@ DynamicPowerMoves::
 	db RETURN
 	db REVERSAL
 	db SEISMIC_TOSS
-	db ELECTRO_BALL
 	db -1
 	
 PriorityMoves::

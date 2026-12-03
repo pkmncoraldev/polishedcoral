@@ -208,7 +208,7 @@ MoveNames::
 	db "SWAGGER@"
 	db "TWISTER@"
 	db "SPARK@"
-	db "ELECTRO BALL@"
+	db "BEAK BLAST@"
 	db "STEEL WING@"
 	db "ERROR!@" ; MEAN_LOOK
 	db "ATTRACT@"

@@ -8810,9 +8810,9 @@ BattleCommand_getmagnitude: ; 37991
 
 BattleCommand_gyroball:
 	ret
-
-BattleCommand_electroball:
-	ret
+	
+BattleCommand_beakblast:
+	farjp BeakBlastBattleCommand
 
 CheckAnyOtherAliveMons:
 ; These return nz if any is alive

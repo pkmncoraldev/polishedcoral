@@ -2251,28 +2251,6 @@ GyroBall:
 	posthiteffects
 	pickpocket
 	endmove
-	
-ElectroBall:
-	checkobedience
-	usedmovetext
-	doturn
-	pressure
-	critical
-	damagestats
-	electroball
-	damagecalc
-	stab
-	damagevariation
-	checkhit
-	hittarget
-	failuretext
-	checkfaint
-	criticaltext
-	supereffectivetext
-	postfainteffects
-	posthiteffects
-	pickpocket
-	endmove
 
 BatonPass:
 	checkobedience
@@ -2495,6 +2473,28 @@ FutureSight:
 	postfainteffects
 	posthiteffects
 	endmove
+	
+BeakBlast:
+	checkobedience
+;	usedmovetext
+	doturn
+	pressure
+	critical
+	damagestats
+	beakblast
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	hittarget
+	failuretext
+	checkfaint
+	criticaltext
+	supereffectivetext
+	postfainteffects
+	posthiteffects
+	pickpocket
+	endmove ; skip here if beak blast counter isn't set
 
 Gust:
 	checkobedience

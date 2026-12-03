@@ -155,7 +155,7 @@ MoveEffectsPointers:
 	dw PoisonFang
 	dw Mimic
 	dw ToxicSpikes
-	dw ElectroBall
+	dw BeakBlast
 	dw Superpower
 	dw LowKick
 	dw SpecialAttackUpHit

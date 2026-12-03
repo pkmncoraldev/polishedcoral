@@ -1,6 +1,5 @@
 BattleAnim_MirrorMove:
 BattleAnim_0:
-BattleAnim_ElectroBall:
 	anim_ret
 
 BattleAnim_HeldItemTrigger:

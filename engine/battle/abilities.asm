@@ -675,6 +675,9 @@ RunHitAbilities:
 
 RunContactAbilities:
 ; turn perspective is from the attacker
+; also handle beak blast here
+	farcall CheckBeakBlastBurn
+	call nz, BeakBlastBurn
 ; 30% of the time, activate Poison Touch
 	call BattleRandom
 	cp 1 + 30 percent
@@ -800,6 +803,12 @@ EffectSporeAbility:
 	lb bc, INSOMNIA, HELD_PREVENT_SLEEP
 	ld d, SLP
 	jr AfflictStatusAbility
+BeakBlastBurn:
+	ld a, 1
+	ld [wBeakBlastSkipAbilityText], a
+	call SwitchTurn
+	call FlameBodyAbility
+	jp SwitchTurn
 FlameBodyAbility:
 	call CheckIfTargetIsFireType
 	ret z
@@ -849,8 +858,14 @@ AfflictStatusAbility:
 	call GetBattleVar
 	and a
 	ret nz
+	ld a, [wBeakBlastSkipAbilityText]
+	and a
+	jr nz, .skip
 	call ShowAbilityActivation
+.skip
 	call DisableAnimations
+	xor a
+	ld [wBeakBlastSkipAbilityText], a
 	ld a, b
 	cp SLP
 	jr z, .slp

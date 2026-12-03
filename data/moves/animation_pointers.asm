@@ -209,7 +209,7 @@ BattleAnimations::
 	dba BattleAnim_Swagger
 	dba BattleAnim_Twister
 	dba BattleAnim_Spark
-	dba BattleAnim_ElectroBall
+	dba BattleAnim_BeakBlast
 	dba BattleAnim_SteelWing
 	dba BattleAnim_MeanLook
 	dba BattleAnim_Attract

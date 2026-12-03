@@ -236,7 +236,7 @@
 ;	db VENOSHOCK
 ;	db FLAME_BURST
 ;	db QUIVER_DANCE
-;	db ELECTRO_BALL ; being cut
+;	db BEAK_BLAST
 ;	db FLAME_CHARGE
 ;	db CLEAR_SMOG
 ;	db SCALD

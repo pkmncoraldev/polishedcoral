@@ -1,4 +1,5 @@
 MovePriorities:
+	db BEAK_BLAST,	  5
 	db PROTECT,       4
 	db ENDURE,        4
 	db FAKE_OUT,	  3

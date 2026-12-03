@@ -219,7 +219,7 @@ Moves:: ; 41afb
 	move SWAGGER,                  EFFECT_SWAGGER,             0, NORMAL,     85, 15, 100, STATUS
 	move TWISTER,                  EFFECT_TWISTER,            40, DRAGON,    100, 20,  20, STATUS
 	move SPARK,                    EFFECT_PARALYZE_HIT,       65, ELECTRIC,  100, 20,  30, PHYSICAL
-	move ELECTRO_BALL,             EFFECT_ELECTRO_BALL,        1, ELECTRIC,  100, 10,   0, SPECIAL
+	move BEAK_BLAST,      	       EFFECT_BEAK_BLAST,     	 120, FLYING,  	 100,  5,   0, PHYSICAL
 	move STEEL_WING,               EFFECT_DEFENSE_UP_HIT,     70, STEEL,      90, 25,  10, PHYSICAL
 	move MEAN_LOOK_BLOCK_SPIDER_WEB,    EFFECT_MEAN_LOOK,      0, NORMAL,    100,  5,   0, STATUS
 	move ATTRACT,                  EFFECT_ATTRACT,             0, NORMAL,    100, 15,   0, STATUS

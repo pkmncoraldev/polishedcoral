@@ -193,7 +193,7 @@ BattleCommandPointers:
 	command mirrormove				; b6 - coral
 	command toxictarget				; b7 - coral
 	command mimic					; b8 - coral
-	command electroball				; b9 - coral
+	command beakblast				; b9 - coral
 	command lowkick
 	command cosmicpower
 	command wish

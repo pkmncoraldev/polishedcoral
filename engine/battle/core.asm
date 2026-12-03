@@ -269,6 +269,9 @@ HandleBetweenTurnEffects:
 	call HandleFutureSight
 	call CheckFaint
 	ret c
+	farcall HandleBeakBlast
+	call CheckFaint
+	ret c
 	call HandleWeather
 	call CheckFaint
 	ret c

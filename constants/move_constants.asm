@@ -209,7 +209,7 @@
 	const SWAGGER                                          ; $cf
 	const TWISTER                                          ; $d0
 	const SPARK                                            ; $d1
-	const ELECTRO_BALL                                     ; $d2
+	const BEAK_BLAST	                                   ; $d2
 	const STEEL_WING                                       ; $d3
 	const MEAN_LOOK_BLOCK_SPIDER_WEB                       ; $d4
 	const ATTRACT                                          ; $d5

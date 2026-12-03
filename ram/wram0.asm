@@ -651,9 +651,11 @@ wEnemySwitchItemCheck:: ds 1
 wSurfAnimSpeedRegulator:: 
 wCalculatingEnemyStats:: 
 wHoldOffOnActivationAbilities::
+wBeakBlastSkipAbilityText::
 wOpportunistActivated:: ds 1
-	ds 6
-
+	ds 4
+wPlayerBeakBlastActive:: ds 1
+wEnemyBeakBlastActive:: ds 1
 wPlayerFutureSightCount:: ds 1
 wEnemyFutureSightCount:: ds 1
 wPlayerFutureSightDamage:: ds 2

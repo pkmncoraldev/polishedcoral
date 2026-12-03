@@ -208,7 +208,7 @@ MoveDescriptions::
 	dw SwaggerDescription
 	dw TwisterDescription
 	dw SparkDescription
-	dw ElectroBallDescription
+	dw BeakBlastDescription
 	dw SteelWingDescription
 	dw MeanLookDescription
 	dw AttractDescription
@@ -1076,9 +1076,9 @@ GyroBallDescription:
 	db   "Does more damage"
 	next "at lower speed.@"
 	
-ElectroBallDescription:
-	db   "Does more damage"
-	next "at higher speed.@"
+BeakBlastDescription:
+	db   "Charge, then hit!"
+	next "Burns if touched.@"
 
 FireFangDescription:
 	db   "May burn or"

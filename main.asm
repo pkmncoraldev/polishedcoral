@@ -4420,7 +4420,6 @@ INCLUDE "engine/battle/abilities.asm"
 INCLUDE "engine/player_movement.asm"
 INCLUDE "engine/engine_flags.asm"
 INCLUDE "engine/variables.asm"
-INCLUDE "data/text/battle.asm"
 
 
 SECTION "Code 15", ROMX
@@ -6349,5 +6348,8 @@ SECTION "Coral Data 8", ROMX
 	INCLUDE "engine/events/tournament_bracket.asm"
 	
 SECTION "Coral Data 9", ROMX
-	
+	INCLUDE "engine/battle/effect_commands2.asm"
 	INCLUDE "engine/events/island_cutscene.asm"
+	
+SECTION "Coral Data 10", ROMX
+	INCLUDE "data/text/battle.asm"

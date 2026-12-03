@@ -1812,3 +1812,20 @@ TriageText:
 	line "TRIAGE let it"
 	cont "move first!"
 	prompt
+	
+BattleText_StartBeakBlast:
+	text "<USER>"
+	line "heated its beak!"
+	prompt
+	
+BattleText_UsersBeakBlastMissed:
+	text "<USER>"
+	line "used BEAK BLAST!"
+	
+	para "But it failed!"
+	prompt
+	
+BattleText_TargetWasHitByBeakBlast:
+	text "<USER>"
+	line "used BEAK BLAST!"
+	done

@@ -635,7 +635,7 @@ RanchRideRaceTimeTextSecondTime:
 	text "Alright!<WAIT_M>"
 	line "Here's your prize!"
 	
-	para "A bonafide DODRIO"
+	para "A bona fide DODRIO"
 	line "RANCH racing"
 	cont "DODUO!"	
 	done

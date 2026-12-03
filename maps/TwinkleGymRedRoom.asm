@@ -167,8 +167,7 @@ TwinkleGymCharlieTextTMSpeech:
 	line "beaten me,"
 	
 	para "but you still have"
-	line "have a long ways"
-	cont "to go!"
+	line "a long ways to go!"
 	
 	para "Never lose your"
 	line "drive to improve."
@@ -182,8 +181,7 @@ TwinkleGymCharlieTextLoop:
 	line "beaten me,"
 	
 	para "but you still have"
-	line "have a long ways"
-	cont "to go!"
+	line "a long ways to go!"
 	
 	para "Never lose your"
 	line "drive to improve."

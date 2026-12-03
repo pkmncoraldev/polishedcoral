@@ -236,7 +236,7 @@ Route5Gate2FNPC3Text:
 	line "is a lot of hard"
 	cont "work at my age…"
 	
-	para "But, you can't"
+	para "But you can't"
 	line "beat this view!"
 	done
 	

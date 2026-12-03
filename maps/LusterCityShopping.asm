@@ -402,7 +402,7 @@ Luster2NPC4Text:
 	line "ROUTE 12 park,"
 	cont "I guess."
 	
-	para "But, those skater"
+	para "But those skater"
 	line "punks always give"
 	cont "me a hard time!"
 	done

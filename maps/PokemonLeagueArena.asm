@@ -735,9 +735,10 @@ RodneyTourneyText:
 	line "feeling about you"
 	cont "when we first met."
 	
-	para "The way you"
-	line "handled those"
-	cont "TEAM SNARE punks."
+	para "The way you dealt"
+	line "with those TEAM"
+	cont "SNARE punks in"
+	cont "STARGLOW VALLEY."
 	
 	para "I was sure I hadn't"
 	line "seen the last"
@@ -1731,7 +1732,7 @@ ArenaIntroText4:
 	
 ArenaIntroText5:
 	text "And now, without"
-	line "futher ado,"
+	line "further ado,"
 	
 	para "let's get started"
 	line "with ROUND 1!"
@@ -1826,7 +1827,7 @@ PokemonLeagueArenaLedianRangerText3:
 PokemonLeagueArenaDisguiseManText:
 	text "Ohohohoho!"
 	
-	para "Appearing right,"
+	para "Appearing right"
 	line "before your eyes!"
 	
 	para "'Tis I, the MASTER"

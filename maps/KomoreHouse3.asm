@@ -309,7 +309,7 @@ KomoreHouse3NPC3Text3:
 KomoreHouse3NPC3Text4:
 	text "I can share my"
 	line "dollies with"
-	cont "you, too!."
+	cont "you, too!"
 	
 	para "If you show me"
 	line "a #MON that"

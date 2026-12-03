@@ -384,10 +384,9 @@ LusterMallSkateTest_ClerkText8:
 	cont "flower beds and"
 	cont "stuff."
 	
-	para "Trying linking"
-	line "OLLIES and GRINDS"
-	cont "together for some"
-	cont "cool lines!"
+	para "Try linking OLLIES"
+	line "and GRINDS for"
+	cont "some cool lines!"
 	
 	para "…"
 	

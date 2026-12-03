@@ -309,7 +309,7 @@ SunsetLighthouseTopDrawerText3:
 	para "I guess that's ex-"
 	line "actly what I did."
 	
-	para "You were too."
+	para "You were too"
 	line "young."
 	
 	para "I know that now."
@@ -317,7 +317,7 @@ SunsetLighthouseTopDrawerText3:
 	para "I think I knew"
 	line "it then, too."
 	
-	para "But, I just had"
+	para "But I just had"
 	line "to do something."
 	
 	para "Despite starting"

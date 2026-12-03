@@ -122,7 +122,7 @@ LusterMallSkateShop_ClerkText1:
 	
 	para "Tell ya what,"
 	
-	para "You get out of"
+	para "you get out of"
 	line "my shop,"
 	
 	para "and I won't pummel"

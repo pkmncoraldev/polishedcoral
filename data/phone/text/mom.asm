@@ -292,7 +292,7 @@ MomLeagueText:
 	line "way to get there"
 	cont "is by airplane."
 	
-	para "But, can you get"
+	para "But can you get"
 	line "a flight on such"
 	cont "short notice?"
 	

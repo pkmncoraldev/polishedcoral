@@ -341,7 +341,7 @@ DuskAutoLobbyGuyText3:
 	cont "brother."
 	
 	para "If you need a"
-	line "BIKE, thats the"
+	line "BIKE, that's the"
 	cont "place to be!"
 	done
 	

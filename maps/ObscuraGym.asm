@@ -422,7 +422,7 @@ ObscuraGymClerk1Text1:
 	para "If you want to see"
 	line "the GYM LEADER,"
 	cont "you'll need to pass"
-	cont "four crazy quizes!"
+	cont "four crazy quizzes!"
 	
 	para "You'll have just"
 	line "15 seconds to"
@@ -503,7 +503,7 @@ ObscuraGymClerk1Text6:
 	para "If you want to see"
 	line "the GYM LEADER,"
 	cont "you'll need to pass"
-	cont "four crazy quizes!"
+	cont "four crazy quizzes!"
 	
 	para "You'll have just"
 	line "15 seconds to"

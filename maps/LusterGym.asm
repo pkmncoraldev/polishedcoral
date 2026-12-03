@@ -410,9 +410,9 @@ LusterGymGuyText1:
 	
 	para "Anyway, don't let"
 	line "their cute looks"
-	cont "fool you,"
+	cont "fool you."
 	
-	para "the girls here all"
+	para "The girls here all"
 	line "use POISON-types."
 	
 	para "GRASS and FAIRY-"

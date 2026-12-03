@@ -581,10 +581,10 @@ RadiantFieldTrainer4:
 	done
 
 .SeenText:
-	text "If you can beat me"
-	line "I'll tell you an"
-	cont "interesting fact"
-	cont "about sunflowers!"
+	text "If you can beat"
+	line "me, I'll tell you"
+	cont "an interesting"
+	cont "sunflower fact!"
 	done
 
 .BeatenText:

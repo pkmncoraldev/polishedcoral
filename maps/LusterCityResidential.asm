@@ -1444,7 +1444,7 @@ Luster1NPC5Text:
 	para "Oh, who am I"
 	line "kidding?"
 	
-	para "No I don't!"
+	para "No, I don't!"
 	done
 
 Luster1NPC6Text:

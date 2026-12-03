@@ -102,7 +102,7 @@ BrilloPokeCenterNPC2Text1:
 	text "I was sweating my"
 	line "butt off outside."
 	
-	para "Boy am I glad the"
+	para "Boy, am I glad the"
 	line "#MON CENTER has"
 	cont "A/C!"
 	done
@@ -111,7 +111,7 @@ BrilloPokeCenterNPC2Text2:
 	text "I was freezing my"
 	line "butt off outside."
 	
-	para "Boy am I glad the"
+	para "Boy, am I glad the"
 	line "#MON CENTER is"
 	cont "heated!"
 	done

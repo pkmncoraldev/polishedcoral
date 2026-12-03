@@ -113,7 +113,7 @@ TrainerRoute18_3:
 
 .BeatenText:
 	text "My wheels are"
-	line "spinnin!"
+	line "spinnin'!"
 	done
 	
 TrainerRoute18_4:

@@ -428,7 +428,7 @@ GlintGymBookText1:
 	cont "Pan Sauce”"
 	
 	para "“FARFETCH'D"
-	line "Fricasseé with"
+	line "Fricassée with"
 	cont "Grilled LEEK”"
 	
 	para "Is this…"

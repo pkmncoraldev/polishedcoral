@@ -641,7 +641,7 @@ BarInsideRegular4Text1:
 	done
 	
 BarInsideRegular4Text2:
-	text "If I battle you"
+	text "If I battle you,"
 	line "will you buzz off?"
 	done
 	

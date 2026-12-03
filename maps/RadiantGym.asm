@@ -426,7 +426,7 @@ RadiantGymGuyText1:
 	
 	para "Way to go!"
 	
-	para "Her and the girls"
+	para "She and the girls"
 	line "use GRASS-type"
 	cont "#MON."
 	

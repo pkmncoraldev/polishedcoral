@@ -360,9 +360,9 @@ Inn1FKageText8:
 	
 	para "That whizkid's"
 	line "DRAGON STONE plan"
-	cont "better pan out,"
+	cont "better pan out."
 	
-	para "otherwise, we may"
+	para "Otherwise, we may"
 	line "have a big problem"
 	cont "on our hands."
 	

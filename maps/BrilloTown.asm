@@ -834,7 +834,7 @@ SongText22:
 	done
 	
 SongText23:
-	text "Oh yes the colors"
+	text "Oh yes, the colors"
 	line "make a compass,"
 	done
 

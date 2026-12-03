@@ -343,9 +343,8 @@ EventideGymWendyTextAfterBattle:
 	cont "outside of battle."
 	
 	para "You can use it to"
-	line "soar on your"
-	cont "#MON to any"
-	cont "town you've visted."
+	line "soar to any town"
+	cont "you've visited."
 	
 	para "You'll need to"
 	line "find the HM your-"

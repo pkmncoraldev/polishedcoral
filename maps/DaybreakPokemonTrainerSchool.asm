@@ -344,7 +344,7 @@ DaybreakPokemonTrainerSchoolNPC1Text2:
 	line "probably weaken"
 	cont "them first."
 	
-	para "Otherwise you'll"
+	para "Otherwise, you'll"
 	line "have a hard time"
 	cont "keeping them from"
 	cont "breaking out."

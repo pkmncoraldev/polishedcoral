@@ -590,8 +590,8 @@ SunbeamIslandNPC1Text3:
 	
 SunbeamIslandNPC2Text:
 	text "There is a DODRIO"
-	line "RANCH to the NORTH"
-	cont "EAST."
+	line "RANCH up in the"
+	cont "NORTHEAST."
 	
 	para "The DODUO bred"
 	line "there are the"

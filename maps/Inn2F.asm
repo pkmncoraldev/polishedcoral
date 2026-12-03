@@ -398,7 +398,7 @@ TrainerInn2F_2:
 	done
 
 .BeatenText:
-	text "Nevermind then."
+	text "Nevermind, then."
 	done
 	
 Inn2F201LockedDoor:

@@ -314,7 +314,7 @@ ObscuraMuseum3FColbyText2:
 	line "finally be on even"
 	cont "ground!"
 	
-	para "Just try stop and"
+	para "Just try and stop"
 	line "me, <PLAYER>!"
 	done
 	

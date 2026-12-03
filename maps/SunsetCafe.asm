@@ -50,7 +50,7 @@ SunsetCafeNPC1Text:
 	text "Oooof…"
 	
 	para "Why do I always"
-	line "over eat?"
+	line "overeat?"
 	done
 
 SunsetCafeNPC2Text:

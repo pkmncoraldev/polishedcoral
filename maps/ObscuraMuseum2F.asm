@@ -468,9 +468,8 @@ ObscuraMuseum2FRockyText1:
 	
 	para "You're gonna have"
 	line "to go back down to"
-	cont "the employees only"
-	cont "room where you"
-	cont "came in."
+	cont "the room marked"
+	cont "“EMPLOYEES ONLY.”"
 	
 	para "You can drop the"
 	line "barrier from in"
@@ -481,8 +480,8 @@ ObscuraMuseum2FRockyText1:
 	cont "drop the barrier."
 	
 	para "Ask the people in"
-	line "the employees only"
-	cont "room for the code."
+	line "that room for the"
+	cont "code."
 	
 	para "Hurry!<WAIT_S> Time is"
 	line "running out!"

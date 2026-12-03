@@ -1098,6 +1098,8 @@ BattleCommand_doturn:
 	dec [hl]
 .no_overflow
 	; Consume PP
+	farcall CheckUsingBeakBlast
+	ret nz
 	call BattleConsumePP
 	ret nz
 

@@ -1,10 +1,5 @@
 BeakBlastBattleCommand:
-	ld hl, wPlayerBeakBlastActive
-	ldh a, [hBattleTurn]
-	and a
-	jr z, .okay
-	ld hl, wEnemyBeakBlastActive
-.okay
+	call CheckUsingBeakBlast
 	ld a, [hl]
 	cp 0
 	ret nz
@@ -82,6 +77,17 @@ HandleBeakBlast:
 
 	farcall UpdateBattleMonInParty
 	jp UpdateEnemyMonInParty
+	
+CheckUsingBeakBlast:
+	ld hl, wPlayerBeakBlastActive
+	ldh a, [hBattleTurn]
+	and a
+	jr z, .okay
+	ld hl, wEnemyBeakBlastActive
+.okay
+	ld a, [hl]
+	and a
+	ret
 	
 CheckBeakBlastBurn:
 	ld hl, wEnemyBeakBlastActive

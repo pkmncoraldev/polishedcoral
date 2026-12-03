@@ -99,7 +99,7 @@ BattleAnimations::
 	dba BattleAnim_Agility
 	dba BattleAnim_QuickAttack
 	dba BattleAnim_Rage
-	dba BattleAnim_Teleport
+	dba BattleAnim_BanefulBunker
 	dba BattleAnim_NightShade
 	dba BattleAnim_DragonPulse
 	dba BattleAnim_Screech

@@ -98,7 +98,7 @@ MoveDescriptions::
 	dw AgilityDescription
 	dw QuickAttackDescription
 	dw RageDescription
-	dw TeleportDescription
+	dw BanefulBunkerDescription
 	dw NightShadeDescription
 	dw DragonPulseDescription
 	dw ScreechDescription
@@ -857,9 +857,9 @@ RageDescription:
 	db   "Raises ATTACK if"
 	next "the user is hit.@"
 
-TeleportDescription:
-	db   "A move for fleeing"
-	next "from battle.@"
+BanefulBunkerDescription:
+	db   "Protects user."
+	next "Poison on contact." 
 
 DragonPulseDescription:
 	db   "Attacks foe with"

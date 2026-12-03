@@ -555,6 +555,7 @@ PriorityMoves::
 	db ICE_SHARD
 	db MACH_PUNCH
 	db QUICK_ATTACK
+	db BANEFUL_BUNKER
 	db -1
 
 ; These routines return z if the user is of the given type

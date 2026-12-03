@@ -595,6 +595,8 @@ ParsePlayerAction: ; 3c434
 	ld a, [wPlayerMoveStruct + MOVE_EFFECT]
 	cp EFFECT_PROTECT
 	jr z, .continue_protect
+	cp EFFECT_BANEFUL_BUNKER
+	jr z, .continue_protect
 	cp EFFECT_ENDURE
 	jr z, .continue_protect
 	xor a
@@ -1053,6 +1055,9 @@ EndOpponentProtectEndureDestinyBond:
 	ld a, BATTLE_VARS_SUBSTATUS2_OPP
 	call GetBattleVarAddr
 	res SUBSTATUS_DESTINY_BOND, [hl]
+	farcall CheckBanefulBunkerPoison
+	xor a
+	ld [hl], a
 	ret
 
 EndUserDestinyBond:
@@ -6882,6 +6887,8 @@ ParseEnemyAction: ; 3e7c1
 .no_rage
 	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
 	cp EFFECT_PROTECT
+	ret z
+	cp EFFECT_BANEFUL_BUNKER
 	ret z
 	cp EFFECT_ENDURE
 	ret z

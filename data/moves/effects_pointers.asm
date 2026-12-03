@@ -130,7 +130,7 @@ MoveEffectsPointers:
 	dw Stomp
 	dw SolarBeam
 	dw Thunder
-	dw Teleport
+	dw BanefulBunker
 	dw Fly
 	dw DefenseCurl
 	dw FlareBlitz

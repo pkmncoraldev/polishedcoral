@@ -153,7 +153,7 @@ BattleCommandPointers:
 	command doubleminimizedamage    ; 8c
 	command skipsuncharge           ; 8d
 	command thunderaccuracy         ; 8e
-	command teleport                ; 8f
+	command banefulbunker           ; 8f
 	command switchout               ; 90
 	command ragedamage              ; 91
 	command resettypematchup        ; 92

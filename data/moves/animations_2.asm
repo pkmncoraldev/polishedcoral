@@ -1098,7 +1098,7 @@ BattleAnim_Conversion2:
 	anim_wait 48
 	anim_ret
 
-BattleAnim_BanefulBunker: ;---------- TO BE ADDED
+BattleAnim_BanefulBunker:
 	anim_clearenemyhud
 	anim_bgeffect ANIM_BG_SHOW_MON, $0, $0, $0
 	anim_setobjpal PAL_BATTLE_OB_GRAY, PAL_BTLCUSTOM_PURPLE
@@ -1129,7 +1129,7 @@ BattleAnim_BanefulBunker: ;---------- TO BE ADDED
 	anim_wait 56
 	anim_ret
 
-BattleAnim_BeakBlast: ;---------- TO BE ADDED
+BattleAnim_BeakBlast:
 	anim_jumpif $1, .charging
 	anim_3gfx ANIM_GFX_SMOKE_PUFF, ANIM_GFX_AURA_SPHERE, ANIM_GFX_FIRE
 	anim_setobjpal PAL_BATTLE_OB_RED, PAL_BTLCUSTOM_FIRE

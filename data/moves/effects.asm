@@ -2028,6 +2028,13 @@ Protect:
 	doturn
 	protect
 	endmove
+	
+BanefulBunker:
+	checkobedience
+	usedmovetext
+	doturn
+	banefulbunker
+	endmove
 
 Spikes:
 	checkobedience
@@ -2612,13 +2619,6 @@ Twister:
 	effectchance
 	flinchtarget
 	pickpocket
-	endmove
-
-Teleport:
-	checkobedience
-	usedmovetext
-	doturn
-	teleport
 	endmove
 
 Fly:

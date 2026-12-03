@@ -2716,6 +2716,9 @@ GetFailureResultText:
 	call FailText_CheckOpponentProtect
 	xor a
 	ld [wCriticalHit], a
+	
+	farcall BanefulBunkerCheck
+	jr nz, .poison
 
 	ld a, BATTLE_VARS_MOVE_EFFECT
 	call GetBattleVar
@@ -2736,6 +2739,13 @@ GetFailureResultText:
 	call LoadMoveAnim
 	ld c, $1
 	jp TakeOpponentDamage
+	
+.poison
+	xor a
+	ld [wAttackMissed], a
+	call SwitchTurn
+	call BattleCommand_poison
+	jp SwitchTurn
 
 FailText_CheckOpponentProtect: ; 35157
 ; Print an appropriate failure message, usually wAttackMissed.
@@ -6457,59 +6467,6 @@ BattleCommand_rampage: ; 36751
 	ld a, 1
 	ld [wSomeoneIsRampaging], a
 	ret
-
-; 36778
-
-
-BattleCommand_teleport: ; 36778
-; teleport
-
-	ld a, [wBattleType]
-	cp BATTLETYPE_TRAP ; or BATTLETYPE_FORCEITEM, BATTLETYPE_SHINY, BATTLETYPE_LEGENDARY
-	jr nc, .failed
-
-; Switch, don't run, in trainer battles
-	ld a, [wBattleMode]
-	dec a
-	jr nz, .trainer_battle
-
-	ld a, BATTLE_VARS_ABILITY
-	call GetBattleVar
-	cp RUN_AWAY
-	jr z, .run_away
-	ld a, BATTLE_VARS_SUBSTATUS2_OPP
-	call GetBattleVar
-	bit SUBSTATUS_CANT_RUN, a
-	jr nz, .failed
-	call CheckIfTrappedByAbility
-	jr z, .failed
-
-.run_away
-	call UpdateBattleMonInParty
-	xor a
-	ld [wNumHits], a
-	inc a
-	ld [wBattleEnded], a
-	ld [wKickCounter], a
-	call BattleCommand_lowersub
-	call LoadMoveAnim
-	ld c, 20
-	call DelayFrames
-	call SetBattleDraw
-
-	xor a
-	ld [wPlaceBallsX], a
-	ld [wPlaceBallsY], a
-	ld hl, FledFromBattleText
-	jp StdBattleTextBox
-
-.trainer_battle
-	call CheckAnyOtherAliveMons
-	jp nz, ContinueToSwitchOut
-
-.failed
-	call AnimateFailedMove
-	jp PrintButItFailed
 
 CheckIfTrappedByAbility:
 ; Wrapper around ability checks to ensure that no double-traps happen.

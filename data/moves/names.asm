@@ -98,7 +98,7 @@ MoveNames::
 	db "ERROR!@" ; AGILITY_ROCK_POLISH
 	db "QUICK ATTACK@"
 	db "RAGE@"
-	db "TELEPORT@"
+	db "BANE BUNKER@"
 	db "NIGHT SHADE@"
 	db "DRAGON PULSE@"
 	db "SCREECH@"

@@ -109,7 +109,7 @@ Moves:: ; 41afb
 	move AGILITY_ROCK_POLISH,      EFFECT_SPEED_UP_2,          0, NORMAL,    100, 30,   0, STATUS
 	move QUICK_ATTACK,             EFFECT_PRIORITY_HIT,       40, NORMAL,    100, 30,   0, PHYSICAL
 	move RAGE,                     EFFECT_RAGE,               20, NORMAL,    100, 20,   0, PHYSICAL
-	move TELEPORT,                 EFFECT_TELEPORT,            0, PSYCHIC,   100, 20,   0, STATUS
+	move BANEFUL_BUNKER,           EFFECT_BANEFUL_BUNKER,      0, POISON,    100, 10,   0, STATUS
 	move NIGHT_SHADE,              EFFECT_LEVEL_DAMAGE,        1, GHOST,     100, 15,   0, SPECIAL
 	move DRAGON_PULSE,             EFFECT_NORMAL_HIT,         85, DRAGON,    100, 10,   0, SPECIAL
 	move SCREECH,                  EFFECT_DEFENSE_DOWN_2,      0, NORMAL,     85, 40,   0, STATUS

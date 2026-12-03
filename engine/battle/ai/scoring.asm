@@ -433,6 +433,7 @@ AI_Smart: ; 386be
 	dbw EFFECT_FLARE_BLITZ,       AI_Smart_FlameWheel
 	dbw EFFECT_CURSE,             AI_Smart_Curse
 	dbw EFFECT_PROTECT,           AI_Smart_Protect
+	dbw EFFECT_BANEFUL_BUNKER,    AI_Smart_Protect
 	dbw EFFECT_FORESIGHT,         AI_Smart_Foresight
 	dbw EFFECT_PERISH_SONG,       AI_Smart_PerishSong
 	dbw EFFECT_SANDSTORM,         AI_Smart_Sandstorm
@@ -1505,7 +1506,6 @@ AI_Smart_Encore: ; 38c3b
 	db SCARY_FACE_COTTON_SPORE_STRING_SHOT
 	db SUBSTITUTE
 	db SWORDS_DANCE
-	db TELEPORT
 	db $ff
 ; 38ca4
 

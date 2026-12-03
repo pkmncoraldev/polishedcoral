@@ -1,3 +1,50 @@
+BattleCommand_banefulbunker:
+	call ProtectChance
+	ret c
+
+	ld hl, wPlayerBanefulBunkerActive
+	ldh a, [hBattleTurn]
+	and a
+	jr z, .okay
+	ld hl, wEnemyBanefulBunkerActive
+.okay
+	ld a, 1
+	ld [hl], a
+
+	ld a, BATTLE_VARS_SUBSTATUS1
+	call GetBattleVarAddr
+	set SUBSTATUS_PROTECT, [hl]
+
+	call AnimateCurrentMove
+
+	ld hl, ProtectedItselfText
+	jp StdBattleTextBox
+
+CheckBanefulBunkerPoison:
+	ld hl, wEnemyBanefulBunkerActive
+	ldh a, [hBattleTurn]
+	and a
+	jr z, .okay
+	ld hl, wPlayerBanefulBunkerActive
+.okay
+	ld a, [hl]
+	and a
+	ret
+	
+BanefulBunkerCheck:
+	call CheckBanefulBunkerPoison
+	jr z, .no
+	farcall CheckContactMove
+	jr c, .no
+;.yes
+	ld a, 1
+	and a
+	ret
+
+.no
+	xor a
+	ret
+
 BattleCommand_protect:
 	call ProtectChance
 	ret c

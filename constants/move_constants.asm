@@ -99,7 +99,7 @@
 	const AGILITY_ROCK_POLISH                              ; $61
 	const QUICK_ATTACK                                     ; $62
 	const RAGE                                             ; $63
-	const TELEPORT                                         ; $64
+	const BANEFUL_BUNKER                                   ; $64
 	const NIGHT_SHADE                                      ; $65
 	const DRAGON_PULSE                                     ; $66
 	const SCREECH                                          ; $67

@@ -34,9 +34,8 @@ GlintGym_MapScriptHeader:
 	signpost 1, 0, SIGNPOST_READ, GlintGymBook18
 	bg_event  8,  5, SIGNPOST_ITEM + TAPE_PLAYER, EVENT_MUSIC_GYM
 
-	db 6 ; object events
+	db 5 ; object events
 	person_event SPRITE_STANLEY, 1, 5, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, GlintGymStanley, -1
-	person_event SPRITE_SCIENTIST_F, 16, 1, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, (1 << 3) | PAL_OW_BROWN, PERSONTYPE_SCRIPT, 0, GlintGymLibrarian, -1
 	person_event SPRITE_GYM_GUY, 15, 7, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_RED, PERSONTYPE_SCRIPT, 0, GlintGymGuyScript, -1
 	person_event SPRITE_SCHOOLBOY, 10,  6, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_GENERICTRAINER, 2, GlintGymTrainer1, -1
 	person_event SPRITE_SCHOOLBOY,  7,  3, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_GENERICTRAINER, 3, GlintGymTrainer2, -1
@@ -45,7 +44,6 @@ GlintGym_MapScriptHeader:
 	
 	const_def 1 ; object constants
 	const GLINTGYM_STANLEY
-	const GLINTGYM_LIBRARIAN
 	const GLINTGYM_GYM_GUY
 	const GLINTGYM_TRAINER1
 	const GLINTGYM_TRAINER2
@@ -173,9 +171,6 @@ GlintGymGuyScript:
 	waitbutton
 	closetext
 	end
-
-GlintGymLibrarian:
-	jumptextfaceplayer GlintGymLibrarianText1
 	
 GlintGymStatue:
 	checkflag ENGINE_FIRSTBADGE
@@ -337,6 +332,11 @@ GlintGymGuyText:
 	para "This must be your"
 	line "first GYM."
 	
+	para "This GYM doubles"
+	line "as a library,"
+	cont "so try and keep"
+	cont "your voice down!"
+	
 	para "The TRAINERS here"
 	line "specialize in"
 	cont "NORMAL-type"
@@ -365,19 +365,6 @@ GlintGymGuyWinText:
 	cont "the ONWA REGION!"
 	
 	para "Keep it up, kid!"
-	done
-	
-GlintGymLibrarianText1:
-	text "Welcome to the"
-	line "GLINT CITY"
-	cont "#MON GYM."
-	
-	para "The GYM doubles as"
-	line "a library,"
-	cont "so please keep"
-	cont "your voice down."
-	
-	para "Have a nice visit."
 	done
 	
 GlintGymBook1:

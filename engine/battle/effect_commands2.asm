@@ -11,8 +11,14 @@ BeakBlastBattleCommand:
 	ld a, 1
 	ld [hl], a
 	
-	ld de, FOCUS_ENERGY
+	xor a
+	ld [wNumHits], a
+	ld a, $1
+	ld [wKickCounter], a
+	ld de, BEAK_BLAST
 	farcall Call_PlayBattleAnim
+	xor a
+	ld [wKickCounter], a
 	
 	ld hl, BattleText_StartBeakBlast
 	farcall StdBattleTextBox

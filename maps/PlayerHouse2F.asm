@@ -1717,10 +1717,11 @@ PlayerHouseBeacon:
 	done
 	
 PlayerHouse2FInitializeRoom:
-	special ToggleDecorationsVisibility
-	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_8
 	checkevent EVENT_INITIALIZED_EVENTS
 	iftrue .SkipInizialization
+	callasm InitializePlayerStartingConsole
+	special ToggleDecorationsVisibility
+	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_8
 	callasm SetHuntersThicketBalls
 	addcellnum PHONE_MOM
 	readvar VAR_PLAYER_GENDER
@@ -1815,7 +1816,38 @@ PlayerHouse2FInitializeRoom:
 	return
 
 .SkipInizialization:
+	special ToggleDecorationsVisibility
+	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_8
 	return
+	
+InitializePlayerStartingConsole:
+	ld a, [wPlayerInitialPalette]
+	push af
+	ld e, a
+	ld d, 0
+	ld hl, ConsoleEvents
+	add hl, de
+	add hl, de
+	ld a, [hli]
+	ld e, a
+	ld a, [hl]
+	ld d, a
+	pop af
+	add $1e
+	ld [wConsole], a
+	ld b, SET_FLAG
+	call EventFlagAction
+	ret
+	
+	
+ConsoleEvents:
+	dw EVENT_DECO_SMW
+	dw EVENT_DECO_F_ZERO
+	dw EVENT_DECO_ZELDA
+	dw EVENT_DECO_POCKY_ROCKY
+	dw EVENT_DECO_EARTHBOUND
+	dw EVENT_DECO_METROID
+	dw EVENT_DECO_KIRBY
 
 PlayerHouse2FSetSpawn:
 	special ToggleMaptileDecorations

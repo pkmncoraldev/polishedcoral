@@ -482,7 +482,7 @@ PokeBallEffect: ; e8a2
 .skip_half
 	ld a, b
 	ld [wBuffer1], a
-	ld [wSunsetBayTrigger], a		;Used this for debug
+;	ld [wSunsetBayTrigger], a		;Used this for debug
 	call Random
 
 	cp b

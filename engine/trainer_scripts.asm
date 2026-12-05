@@ -29,7 +29,7 @@ TalkToAirportGuardScript:
 	
 TalkToBankCardGirlScript::
 	faceobject PLAYER, LAST_TALKED
-	opentext TEXTBOX_SKETCHY_LADY
+	opentext
 	checkevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_7
 	iftrue .talking_again2
 	checkevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_8
@@ -69,7 +69,7 @@ TalkToBankCardGirlScript::
 	waitbutton
 	closetext
 	pause 15
-	opentext TEXTBOX_SKETCHY_LADY
+	opentext
 	writetext BankCardNPCText4
 	waitbutton
 	closetext
@@ -306,7 +306,7 @@ SeenByBankCardGirlScript:
 	applymovement2 wMovementBuffer
 	writepersonxy LAST_TALKED
 	faceobject PLAYER, LAST_TALKED
-	opentext TEXTBOX_SKETCHY_LADY
+	opentext
 	writetext BankCardNPCText1
 	yesorno
 	iffalse .no
@@ -333,7 +333,7 @@ SeenByBankCardGirlScript:
 	waitbutton
 	closetext
 	pause 15
-	opentext TEXTBOX_SKETCHY_LADY
+	opentext
 	writetext BankCardNPCText4
 	waitbutton
 	closetext

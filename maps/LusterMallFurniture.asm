@@ -160,5 +160,4 @@ LusterMallFurnitureClerk3Asm:
 	ld d, 0
 	ld a, [wScriptBank]
 	ld b, a
-	farcall OpenMartDialog
-	ret
+	farjp OpenMartDialog

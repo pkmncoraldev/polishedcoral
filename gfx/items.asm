@@ -283,6 +283,7 @@ ClefairyPosterIcon: 			INCBIN "gfx/items/misc/clefairy_poster.2bpp"
 JigglypuffPosterIcon: 			INCBIN "gfx/items/misc/jigglypuff_poster.2bpp"
 EeveePosterIcon: 				INCBIN "gfx/items/misc/eevee_poster.2bpp"
 MarillPosterIcon: 				INCBIN "gfx/items/misc/marill_poster.2bpp"
+GameIcon: 						INCBIN "gfx/items/misc/game.2bpp"
 
 HorseaBuyMonIcon:     			INCBIN "gfx/icons/horsea.2bpp"
 StaryuBuyMonIcon:     			INCBIN "gfx/icons/staryu.2bpp"

@@ -241,9 +241,14 @@ LusterMallElectronicsTM:
 	db -1
 	
 LusterMallElectronicsDeco:
-	db 2 ; # items
-	dbw POTION, 		5
-	dbw POKE_BALL, 		10
+	db 7 ; # items
+	dbw SMW_BUY, 			8000
+	dbw F_ZERO_BUY, 		8000
+	dbw ZELDA_BUY, 			8000
+	dbw POCKY_ROCKY_BUY, 	8000
+	dbw EARTHBOUND_BUY, 	8000
+	dbw METROID_BUY, 		8000
+	dbw KIRBY_BUY, 			8000
 	db -1
 	
 LusterMallFurniture:

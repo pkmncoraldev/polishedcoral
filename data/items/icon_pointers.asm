@@ -303,13 +303,13 @@ DecosIconPointers:
 	dba MarillPosterIcon
 	dba NoItemIcon
 	dba NoItemIcon
-	dba NoItemIcon
-	dba NoItemIcon
-	dba NoItemIcon
-	dba NoItemIcon
-	dba NoItemIcon
-	dba NoItemIcon
-	dba NoItemIcon
+	dba GameIcon
+	dba GameIcon
+	dba GameIcon
+	dba GameIcon
+	dba GameIcon
+	dba GameIcon
+	dba GameIcon
 	dba BigSnorlaxIcon
 	dba NoItemIcon
 	dba BigLaprasIcon

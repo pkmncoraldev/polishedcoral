@@ -1282,13 +1282,13 @@ DecoDescriptions:
 	dw MarillPosterDesc
 	dw NoDecoDesc
 	dw NoDecoDesc
-	dw NoDecoDesc
-	dw NoDecoDesc
-	dw NoDecoDesc
-	dw NoDecoDesc
-	dw NoDecoDesc
-	dw NoDecoDesc
-	dw NoDecoDesc
+	dw SMWDesc
+	dw FZeroDesc
+	dw ZeldaDesc
+	dw PockyRockyDesc
+	dw EarthboundDesc
+	dw MetroidDesc
+	dw KirbyDesc
 	dw BigSnorlaxDollDesc
 	dw NoDecoDesc
 	dw BigLaprasDollDesc
@@ -1442,3 +1442,31 @@ DittoDollDesc:
 CorsolaDollDesc:
 	db   "An adorable"
 	next "CORSOLA doll.@"
+	
+SMWDesc:
+	db   "Platformer game"
+	next "for your room.@"
+	
+FZeroDesc:
+	db   "Racing game"
+	next "for your room.@"
+	
+ZeldaDesc:
+	db   "Adventure game"
+	next "for your room.@"
+	
+PockyRockyDesc:
+	db   "Shooter game"
+	next "for your room.@"
+	
+EarthboundDesc:
+	db   "Roleplaying game"
+	next "for your room.@"
+	
+MetroidDesc:
+	db   "Exploration game"
+	next "for your room.@"
+	
+KirbyDesc:
+	db   "Action game"
+	next "for your room.@"

@@ -220,3 +220,5 @@
 	tilecoll WALL, WALL, FLOOR, FLOOR ; db
 	tilecoll WALL, WALL, WALL, FLOOR ; dc
 	tilecoll WALL, WALL, FLOOR, WALL ; dd
+	tilecoll WALL, WALL, WALL, COUNTER ; de
+	tilecoll WALL, COUNTER, COUNTER, WALL ; df

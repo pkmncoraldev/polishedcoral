@@ -697,11 +697,11 @@ LoadMapPals::
 	jp nz, .computer
 	ld a, [wTimeOfDay]
 	and 3
-	ld bc, 3 palettes
+	ld bc, 4 palettes
 	ld hl, MapObjectPalsSunbeamView
 	call AddNTimes
 	ld de, wUnknOBPals
-	ld bc, 3 palettes
+	ld bc, 4 palettes
 	ld a, $5 ; BANK(UnknOBPals)
 	jp FarCopyWRAM
 	

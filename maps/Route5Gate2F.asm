@@ -30,7 +30,7 @@ Route5Gate2F_MapScriptHeader:
 	signpost  5, -1, SIGNPOST_READ, Route5Gate2FWindow4
 	signpost  6, -1, SIGNPOST_READ, Route5Gate2FWindow4
 
-	db 13 ; object events
+	db 14 ; object events
 	person_event SPRITE_CUTE_GIRL,  5,  6, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_TEAL, PERSONTYPE_SCRIPT, 0, Route5Gate2FNPC1, -1
 	person_event SPRITE_CHILD,  6,  1, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, Route5Gate2FNPC2, -1
 	person_event SPRITE_GRANNY,  1,  7, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, (1 << 3) | PAL_OW_BROWN, PERSONTYPE_SCRIPT, 0, Route5Gate2FNPC3, -1
@@ -44,6 +44,7 @@ Route5Gate2F_MapScriptHeader:
 	person_event SPRITE_SUNBEAM_VIEW_CLOUDS,  4,  1, SPRITEMOVEDATA_SUNBEAM_VIEW_4, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_ALWAYS_SET
 	person_event SPRITE_SUNBEAM_VIEW_CLOUDS,  3,  6, SPRITEMOVEDATA_SUNBEAM_VIEW_5, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_ALWAYS_SET
 	person_event SPRITE_SUNBEAM_VIEW_CLOUDS,  2,  6, SPRITEMOVEDATA_SUNBEAM_VIEW_6, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_ALWAYS_SET
+	person_event SPRITE_SUNBEAM_VIEW_CLOUDS,  3,  6, SPRITEMOVEDATA_SUNBEAM_VIEW_5, 0, 0, -1, -1, (1 << 3) | PAL_OW_BROWN, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_ALWAYS_SET
 	
 	const_def 1 ; object constants
 	const ROUTE_5_GATE_2F_NPC_1
@@ -59,6 +60,7 @@ Route5Gate2F_MapScriptHeader:
 	const ROUTE_5_GATE_2F_SUNBEAM_VIEW_4
 	const ROUTE_5_GATE_2F_SUNBEAM_VIEW_5
 	const ROUTE_5_GATE_2F_SUNBEAM_VIEW_6
+	const ROUTE_5_GATE_2F_SUNBEAM_VIEW_7
 	
 Route5Gate2FBinoculars:
 	checkcode VAR_FACING
@@ -113,6 +115,8 @@ Route5Gate2FBinoculars:
 	appear ROUTE_5_GATE_2F_SUNBEAM_VIEW_6
 	jump .skip
 .nite
+	disappear ROUTE_5_GATE_2F_SUNBEAM_VIEW_5
+	appear ROUTE_5_GATE_2F_SUNBEAM_VIEW_7
 	changemap SunbeamViewNite_BlockData
 .skip
 	reloadmappart
@@ -143,6 +147,7 @@ Route5Gate2FBinoculars:
 	disappear ROUTE_5_GATE_2F_SUNBEAM_VIEW_4
 	disappear ROUTE_5_GATE_2F_SUNBEAM_VIEW_5
 	disappear ROUTE_5_GATE_2F_SUNBEAM_VIEW_6
+	disappear ROUTE_5_GATE_2F_SUNBEAM_VIEW_7
 	callasm RTC
 	callasm MaxVolume
 	special FadeInPalettes

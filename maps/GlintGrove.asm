@@ -414,6 +414,7 @@ GlintGrovePiles:
 	variablesprite SPRITE_DISGUISEMAN, SPRITE_MISC_PALM
 	variablesprite SPRITE_ICESKATER_VARIABLE, SPRITE_MISC_OVERHEAD
 	moveperson GLINTGROVE_MINA, 50, 52
+	moveperson GLINTGROVE_PETALS, -1, -1
 .skip_mina
 	checkflag ENGINE_GLINT_GROVE_PILE_1
 	iftrue .GlintGrovePile1

@@ -222,3 +222,11 @@
 	tilecoll WALL, WALL, FLOOR, WALL ; dd
 	tilecoll WALL, WALL, WALL, COUNTER ; de
 	tilecoll WALL, COUNTER, COUNTER, WALL ; df
+	tilecoll WALL, WALL, SKATE, SKATE ; e0
+	tilecoll WALL, TRASH_CAN, SKATE, SKATE ; e1
+	tilecoll WALL, WALL, WALL, WALL ; e2
+	tilecoll SKATE, WALL, SKATE, SKATE ; e3
+	tilecoll SKATE, SKATE, SKATE, SKATE ; e4
+	tilecoll SKATE, SKATE, SKATE, WALL ; e5
+	tilecoll SKATE, SKATE, WALL, SKATE ; e6
+	tilecoll DOOR, WALL, FLOOR, WALL ; e7

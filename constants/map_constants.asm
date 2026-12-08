@@ -533,6 +533,7 @@ DEF MAP_NONE   EQU 0
 	map_const DRAGON_SHRINE_TOP,						  10, 22 ; 1
 	map_const POKEMON_LEAGUE_INSIDE,					   8, 10 ; 2
 	map_const POKEMON_LEAGUE_ARENA,						  21,  8 ; 3
+	map_const POKEMON_LEAGUE_WAITING_ROOM,				   3,  4 ; 4
 	
 	newgroup
 	map_const BEACON_ATOLL,								  21, 15 ; 1

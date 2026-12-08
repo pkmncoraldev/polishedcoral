@@ -884,4 +884,5 @@ ENDM
 	map_attributes Route11Padding, ROUTE_11_PADDING, 0, 0
 	map_attributes PokemonLeagueInside, POKEMON_LEAGUE_INSIDE, 0, 0
 	map_attributes PokemonLeagueArena, POKEMON_LEAGUE_ARENA, 0, 0
+	map_attributes PokemonLeagueWaitingRoom, POKEMON_LEAGUE_WAITING_ROOM, 0, 0
 	map_attributes GlintGroveNorth, GLINT_GROVE_NORTH, $11, 0

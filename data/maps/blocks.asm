@@ -1146,6 +1146,9 @@ PokemonLeagueInside_BlockData:
 PokemonLeagueArena_BlockData:
 	INCBIN "maps/PokemonLeagueArena.ablk.lz"
 	
+PokemonLeagueWaitingRoom_BlockData:
+	INCBIN "maps/PokemonLeagueWaitingRoom.ablk.lz"
+	
 BorealIslet_BlockData:
 	INCBIN "maps/BorealIslet.ablk.lz"
 

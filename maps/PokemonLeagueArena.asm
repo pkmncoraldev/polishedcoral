@@ -13,7 +13,7 @@ PokemonLeagueArena_MapScriptHeader:
 	db 3 ; warp events
 	warp_def  4, 36, 1, POKEMON_LEAGUE_INSIDE
 	warp_def  5, 12, 1, POKEMON_LEAGUE_INSIDE
-	warp_def 10, 12, 2, POKEMON_LEAGUE_ARENA
+	warp_def 10, 12, 2, POKEMON_LEAGUE_WAITING_ROOM
 
 	db 0 ; coord events
 
@@ -270,7 +270,7 @@ ArenaEntryScenePart2:
 	applymovement PLAYER, Movement_ArenaWalk5
 	
 	special FadeOutPalettes
-	loadvar hLCDTrain, 0
+	callasm ArenaClearWindowStuff
 	killsfx
 	setevent EVENT_BIG_OW_MON_BATTLE
 	setevent EVENT_ARENA_SCREEN
@@ -362,11 +362,12 @@ ArenaEntryScenePart2:
 	special Special_FadeOutMusic
 	disappear 1
 	disappear 2
-	applyonemovement PLAYER, hide_person
 	special Special_FadeOutMusic
+	spriteface PLAYER, DOWN
 	warpcheck
 	refreshscreen
-	callasm TourneyJumpToBracketAfterRound
+	special Special_RestorePlayerPalette
+;	callasm TourneyJumpToBracketAfterRound
 	special Special_FadeOutMusic
 	end
 .lose
@@ -2047,7 +2048,17 @@ ArenaWindowStuff:
 	ldh [hWY], a
 	ld a, 2
 	ldh [hLCDTrain], a
+	ret
 	
+ArenaClearWindowStuff:
+	ld hl, rIE
+    res LCD_STAT, [hl]
+    xor a
+    ldh [hLCDTrain], a
+    ld a, $B0
+    ldh [hWY], a
+	ld a, 7
+    ldh [hWX], a
 	ret
 	
 LetTheBattleBeginTilemap:

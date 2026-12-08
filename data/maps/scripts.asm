@@ -585,7 +585,7 @@ INCLUDE "maps/InnVent.asm"
 INCLUDE "maps/Route25Gate.asm"
 INCLUDE "maps/Route11UnderBridge.asm"
 
-SECTION "League Scripts", ROMX
+SECTION "Beacon Scripts", ROMX
 INCLUDE "maps/BeaconAtoll.asm"
 INCLUDE "maps/Route33.asm"
 INCLUDE "maps/PokemonLeagueOutside.asm"
@@ -593,5 +593,8 @@ INCLUDE "maps/BorealIslet.asm"
 INCLUDE "maps/TempestIslet.asm"
 INCLUDE "maps/EmberIslet.asm"
 INCLUDE "maps/Route33House.asm"
+
+SECTION "League Scripts", ROMX
 INCLUDE "maps/PokemonLeagueInside.asm"
 INCLUDE "maps/PokemonLeagueArena.asm"
+INCLUDE "maps/PokemonLeagueWaitingRoom.asm"

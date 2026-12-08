@@ -11,21 +11,22 @@ LusterMallSkateShop_MapScriptHeader:
 	db 1 ; coord events
 	coord_event -1, -1, -1, LusterMallSkateShopStop
 
-	db 9 ; bg events
+	db 10 ; bg events
 	signpost  1,  7, SIGNPOST_JUMPTEXT, LusterMallSkateShopShelfText
 	signpost  4,  7, SIGNPOST_JUMPTEXT, LusterMallSkateShopShelfText
-	signpost  5,  7, SIGNPOST_JUMPTEXT, LusterMallSkateShopShelfText
+	signpost  4,  1, SIGNPOST_JUMPTEXT, LusterMallSkateShopShelfText
 	signpost  4,  6, SIGNPOST_JUMPTEXT, LusterMallSkateShopShelfText
 	signpost  5,  6, SIGNPOST_JUMPTEXT, LusterMallSkateShopShelfText
 	signpost  0,  6, SIGNPOST_JUMPTEXT, LusterMallSkateShopSkateboardText
-	signpost  5,  1, SIGNPOST_JUMPTEXT, LusterMallSkateShopSkateboardText
-	signpost  5,  0, SIGNPOST_JUMPTEXT, LusterMallSkateShopSkateboardText
+	signpost  0,  4, SIGNPOST_JUMPTEXT, LusterMallSkateShopSkateboardText
+	signpost  5,  1, SIGNPOST_JUMPTEXT, LusterMallSkateShopShelfText
+	signpost  4,  0, SIGNPOST_JUMPTEXT, LusterMallSkateShopShelfText
 	signpost  0,  5, SIGNPOST_JUMPTEXT, LusterMallSkateShopDoorText
 
 	db 3 ; object events
 	person_event SPRITE_BIRD_KEEPER,  1,  1, SPRITEMOVEDATA_STANDING_DOWN, 0, 1, -1, -1, (1 << 3) | PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, LusterMallSkateShop_Clerk, -1
 	person_event SPRITE_YOUNGSTER,  2,  7, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, (1 << 3) | PAL_OW_RED, PERSONTYPE_SCRIPT, 0, LusterMallSkateShop_NPC1, -1
-	person_event SPRITE_SKATER,  4,  1, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, (1 << 3) | PAL_OW_TEAL, PERSONTYPE_SCRIPT, 0, LusterMallSkateShop_NPC2, -1
+	person_event SPRITE_SKATER,  3,  0, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, (1 << 3) | PAL_OW_TEAL, PERSONTYPE_SCRIPT, 0, LusterMallSkateShop_NPC2, -1
 
 	
 	const_def 1 ; object constants

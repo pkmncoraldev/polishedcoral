@@ -65,7 +65,9 @@ Music_Snes_Zelda_Ch1_loop:
 	intensity $48
 	dutycycle $3
 	octave 3
+	intensity $28
 	note D#, 4
+	intensity $48
 	note D#, 12
 	note D#, 8
 	note D#, 4
@@ -82,7 +84,9 @@ Music_Snes_Zelda_Ch1_loop:
 	intensity $48
 	note __, 2
 	octave 3
+	intensity $28
 	note D#, 4
+	intensity $48
 	note D#, 12
 	note D#, 8
 	note D#, 4
@@ -151,7 +155,7 @@ Music_Snes_Zelda_Ch2loop:
 	callchannel Music_Snes_Zelda_Ch2_1
 	
 	note D#, 12
-	note D#, 12
+	note F_, 12
 	note D_, 12
 	note G_, 12
 	octave 2

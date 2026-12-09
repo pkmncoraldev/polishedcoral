@@ -72,6 +72,7 @@ INCLUDE "audio/music/oasis.asm"
 INCLUDE "audio/music/bar.asm"
 INCLUDE "audio/music/darkness.asm"
 INCLUDE "audio/music/snes_zelda.asm"
+INCLUDE "audio/music/snes_earthbound.asm"
 
 
 SECTION "Music 6", ROMX

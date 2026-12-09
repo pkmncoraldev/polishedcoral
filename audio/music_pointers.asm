@@ -94,6 +94,7 @@ Music:
 	dba Music_PostCredits
 	dba Music_Snes_Smw
 	dba Music_Snes_Zelda
+	dba Music_Snes_Earthbound
 	dba Music_Snes_Kirby
 	dba Music_Coraldev1
 	dba Music_Clown

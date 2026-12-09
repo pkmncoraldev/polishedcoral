@@ -156,7 +156,7 @@ Music_Snes_Zelda_Ch2loop:
 	
 	note D#, 12
 	note F_, 12
-	note D_, 12
+	note A#, 12
 	note G_, 12
 	octave 2
 	note C_, 12
@@ -315,7 +315,7 @@ Music_Snes_Zelda_Ch2_low:
 	octave 1
 	endchannel
 
-Music_Snes_Zelda_Ch3: ; f0247
+Music_Snes_Zelda_Ch3:
 	stereopanning $ff
 	notetype $c, $11
 	dutycycle 1
@@ -394,10 +394,9 @@ Music_Snes_Zelda_Ch3_2:
 	octave 4
 	endchannel
 
-Music_Snes_Zelda_Ch4: ; f031e
+Music_Snes_Zelda_Ch4:
 	togglenoise $3
 	notetype $c
 	note __, 2
 	loopchannel 0, Music_Snes_Zelda_Ch4
 	endchannel
-; f0386

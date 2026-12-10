@@ -1396,7 +1396,7 @@ wRegisteredItems::
 ; You can map 4 items, to select + directions
 	ds 4
 
-wUnlockedSongs:: flag_array NUM_SONGS
+wUnlockedSongs:: flag_array NUM_TAPE_PLAYER_SONGS
 wEndUnlockedSongs::
 
 wPokemonDataEnd::

@@ -14,7 +14,7 @@ BTTrainerClassSprites:
 	db SPRITE_LEILANI      	; LEILANI
 	db SPRITE_ROCKY         ; ROCKY
 	db SPRITE_DARCY         ; DARCY
-	db SPRITE_GOLD_NPC          ; WILL
+	db SPRITE_CORY_NPC          ; ANDRE
 	db SPRITE_GOLD_NPC          ; KOGA
 	db SPRITE_GOLD_NPC          ; BRUNO
 	db SPRITE_GOLD_NPC          ; KAREN

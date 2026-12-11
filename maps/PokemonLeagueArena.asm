@@ -1626,7 +1626,7 @@ ArenaTurnOnScreen:
 	changeblock 14, 4, 19
 	changeblock 10, 6, 23
 	changeblock 12, 6, 83
-	changeblock 14, 6, 23
+	changeblock 14, 6, 99
 	playsound SFX_HORN_ATTACK
 	callasm GenericFinishBridge
 	end

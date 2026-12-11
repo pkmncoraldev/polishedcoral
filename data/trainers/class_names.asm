@@ -14,7 +14,7 @@ TrainerClassNames::
 	db "LEADER@"           ; LEILANI
 	db "LEADER@"           ; ROCKY
 	db "LEADER@"           ; DARCY
-	db "ELITE FOUR@"       ; WILL
+	db "UNUSED@"   		   ; ANDRE
 	db "ELITE FOUR@"       ; KOGA
 	db "ELITE FOUR@"       ; BRUNO
 	db "ELITE FOUR@"       ; KAREN

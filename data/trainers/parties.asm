@@ -234,11 +234,11 @@ DarcyGroup:
 ; ================================
 
 
-WillGroup:
+AndreGroup:
 ; ================================
 ; ================
 
-	; WILL_OLD
+	; ANDRE
 	db "UNUSED@"
 	db TRAINERTYPE_NORMAL
 	; party

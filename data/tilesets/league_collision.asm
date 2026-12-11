@@ -97,3 +97,4 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 60
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 61
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 62
+	tilecoll WALL, WALL, FLOOR, FLOOR ; 63

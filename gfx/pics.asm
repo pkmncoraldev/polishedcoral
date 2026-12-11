@@ -746,7 +746,7 @@ PollyPic:                 INCBIN "gfx/trainers/polly.2bpp.lz"
 LeilaniPic:               INCBIN "gfx/trainers/leilani.2bpp.lz"
 RockyPic:                 INCBIN "gfx/trainers/rocky.2bpp.lz"
 DarcyPic:                 INCBIN "gfx/trainers/darcy.2bpp.lz"
-WillPic:
+AndrePic:                 INCBIN "gfx/trainers/andre.2bpp.lz"
 KogaPic:
 BrunoPic:
 KarenPic:

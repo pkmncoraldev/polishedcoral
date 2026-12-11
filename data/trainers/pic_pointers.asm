@@ -14,7 +14,7 @@ TrainerPicPointers::
 	dba LeilaniPic
 	dba RockyPic
 	dba DarcyPic
-	dba WillPic
+	dba AndrePic
 	dba KogaPic
 	dba BrunoPic
 	dba KarenPic

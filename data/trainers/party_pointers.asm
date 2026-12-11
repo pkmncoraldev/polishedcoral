@@ -16,7 +16,7 @@ TrainerGroups: ; 0x39999
 	dba LeilaniGroup
 	dba RockyGroup
 	dba DarcyGroup
-	dba WillGroup
+	dba AndreGroup
 	dba KogaGroup
 	dba BrunoGroup
 	dba KarenGroup

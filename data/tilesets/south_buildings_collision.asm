@@ -145,7 +145,7 @@
 	tilecoll WALL, WALL, WALL, FLOOR ; 90
 	tilecoll WALL, FLOOR, WALL, WALL ; 91
 	tilecoll WALL, WALL, FLOOR, FLOOR ; 92
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 93
+	tilecoll FLOOR, FLOOR, WARP_CARPET_DOWN, WARP_CARPET_DOWN ; 93
 	tilecoll WALL, WALL, WALL, WALL ; 94
 	tilecoll WALL, WALL, FLOOR, FLOOR ; 95
 	tilecoll WALL, WALL, WALL, WALL ; 96

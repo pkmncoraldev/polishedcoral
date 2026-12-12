@@ -460,15 +460,11 @@ SunsetMomText1:
 	line "to be at CAP'N"
 	cont "ABNER's place."
 	
-	para "Don't tell me you"
-	line "forgot."
-	
 	para "He's giving you"
 	line "a #MON today!"
 	
-	para "CAP'N ABNER"
-	line "lives out on"
-	cont "SUNSET CAPE,"
+	para "ABNER lives out"
+	line "on SUNSET CAPE,"
 	cont "remember?"
 	
 	para "Hurry! <WAIT_S>You're late!"

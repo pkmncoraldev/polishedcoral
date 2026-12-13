@@ -1094,9 +1094,6 @@ _OakPCText3::
 	line "@"
 	text_from_ram wStringBuffer4
 	text " #MON owned"
-
-	para "PROF.SPRUCE's"
-	line "Rating:"
 	done
 
 _OakRating01::

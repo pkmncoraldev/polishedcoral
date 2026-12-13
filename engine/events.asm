@@ -1470,6 +1470,11 @@ AutoShopSpecialCallScript:
 	iffalse .mom
 	checkevent EVENT_SPRUCE_CALLED_ABOUT_BIRD
 	iffalse .bird
+	checkevent EVENT_CAN_PICK_UP_BIKE
+	iffalse .bike
+	specialphonecall SPECIALCALL_ABNERSTARTSRATINGDEX
+	end
+.bike
 	specialphonecall SPECIALCALL_COMEGETUPGRADEDBIKE
 	end
 .mom

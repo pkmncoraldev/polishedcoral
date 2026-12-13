@@ -143,7 +143,22 @@ WendyPhoneScript:
 .ride_repeat
 	farwritetext WendyPhoneText2Repeat
 	end
-
+AbnerPhoneScript:
+	checkcode VAR_SPECIALPHONECALL
+	if_equal SPECIALCALL_ABNERSTARTSRATINGDEX, .abner_start_dex
+	checkevent EVENT_TALK_TO_ABNER_ABOUT_DEX
+	iftrue .repeat_start_dex
+	end
+.repeat_start_dex
+	farwritetext AbnerStartDexText2
+	end
+.abner_start_dex
+	farwritetext AbnerStartDexText
+	specialphonecall SPECIALCALL_NONE
+	addcellnum PHONE_ABNER
+	setevent EVENT_HAVE_ABNERS_NUMBER
+	end
+	
 AutoPhoneScript:
 	checkcode VAR_SPECIALPHONECALL
 	if_equal SPECIALCALL_COMEGETUPGRADEDBIKE, .comegetupgradedbike

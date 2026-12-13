@@ -18,3 +18,4 @@ SpecialPhoneCallList:
 	specialcall SpecialCallOnlyWhenOutside, PHONE_MOM,	   MomPhoneScript       ; SPECIALCALL_MOMCALLABOUTBANKCARD
 	specialcall SpecialCallOnlyWhenOutside, PHONE_SPRUCE,  SprucePhoneScript    ; SPECIALCALL_SPRUCEICETEMPLECALL
 	specialcall SpecialCallOnlyWhenOutside, PHONE_MOM,	   MomPhoneScript 	    ; SPECIALCALL_POKEMONLEAGUETIME
+	specialcall SpecialCallOnlyWhenOutside, PHONE_ABNER,   AbnerPhoneScript 	; SPECIALCALL_ABNERSTARTSRATINGDEX

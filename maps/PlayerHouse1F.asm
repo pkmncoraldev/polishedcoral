@@ -76,6 +76,8 @@ PlayerHouse1FRivalStarter:
 	closetext
 	setevent EVENT_PLAYER_HOUSE_POKEBALL
 	clearevent EVENT_MOM_TALKS_ABOUT_RIVAL_STARTER
+	setevent EVENT_TALK_TO_ABNER_ABOUT_DEX
+	callasm SetUpAbnerDexStepsAsm
 	end
 .PartyFull
 	jumptext PlayerHouse1FPartyFullText
@@ -116,6 +118,7 @@ SunsetMomStopsYouPostLeague:
 	applymovement PLAYERHOUSE1F_MOM1, SunsetMomStopsYouMovement
 	opentext TEXTBOX_MOM
 	writetext SunsetMomText7
+	buttonsound
 	farwritetext StdBlankText
 	pause 6
 	checkevent EVENT_PLAYER_IS_CORA
@@ -129,7 +132,7 @@ SunsetMomStopsYouPostLeague:
 	writetext SunsetMomText8boy
 	jump .cont
 .girl
-	writetext writetext SunsetMomText8gal
+	writetext SunsetMomText8gal
 .cont
 	waitbutton
 	closetext
@@ -138,6 +141,13 @@ SunsetMomStopsYouPostLeague:
 	setevent EVENT_MOM_TALKS_ABOUT_RIVAL_STARTER
 	dotrigger $1
 	end
+	
+SetUpAbnerDexStepsAsm:
+	ld a, 2
+	ld [wBikeUpgradeSteps], a
+	ld a, 0
+	ld [wBikeUpgradeSteps + 1], a
+	ret
 
 SunsetMomScript:
 	checkevent EVENT_MOM_CAN_GET_BANK_CARD
@@ -188,7 +198,7 @@ SunsetMomScript:
 	writetext SunsetMomText8boy
 	jump .cont
 .girl
-	writetext writetext SunsetMomText8gal
+	writetext SunsetMomText8gal
 .cont
 	waitbutton
 	closetext
@@ -626,14 +636,14 @@ SunsetMomText7:
 	para "By the way,"
 	line "someone came by"
 	cont "earlier."
-	end
+	done
 	
 SunsetMomText8boy:
 	text "They hid their"
 	line "face and only"
 	cont "said,"
 	
-	para "“it'll be better"
+	para "“It'll be better"
 	line "off with him”."
 	
 	para "They left some-"
@@ -651,7 +661,7 @@ SunsetMomText8gal:
 	line "face and only"
 	cont "said,"
 	
-	para "“it'll be better"
+	para "“It'll be better"
 	line "off with her”."
 	
 	para "They left some-"

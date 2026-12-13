@@ -639,7 +639,145 @@ LighthouseGetStarterScene_part2:
 	domaptrigger ROUTE_1_GATE, $1
 	end	
 	
+PostLeagueAbner:
+	checkevent EVENT_TALK_TO_ABNER_ABOUT_DEX
+	iffalse .wow_you_really_made_me_add_this_backup_text_huh
+	faceplayer
+	opentext TEXTBOX_ABNER
+	checkevent EVENT_ABNER_CAN_CHECK_DEX
+	iffalse .explain_check_dex_first_time
+	checkevent EVENT_SUNSET_LIGHTHOUSE_UNLOCKED
+	iftrue .elevator_unlocked
+	writetext LighthouseAbnerBeenToHouseText2
+	scall LighthouseAbnerKeyring
+	jump .anyway
+.elevator_unlocked
+	checkevent EVENT_SHOWED_LOST_KEYRING
+	iftrue .skip_keyring
+	checkitem LOST_KEYRING
+	iffalse .skip_keyring
+	setevent EVENT_SHOWED_LOST_KEYRING
+	writetext LighthouseAbnerKeyRingText
+.anyway
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+	writetext PostLeagueAnywayText
+	jump .check_dex
+.skip_keyring
+	writetext PostLeagueAbnerCheckDexText
+.check_dex
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+	special ProfOaksPCBoot
+	waitbutton
+	closetext
+	end
+.explain_check_dex_first_time
+	setevent EVENT_ABNER_CAN_CHECK_DEX
+	checkevent EVENT_HAVE_ABNERS_NUMBER
+	iftrue .abner_called
+	writetext PostLeagueAbnerExplainCheckDexNotCalledText
+	jump .cont_explain_check_dex_first_time
+.abner_called
+	writetext PostLeagueAbnerExplainCheckDexCalledText
+.cont_explain_check_dex_first_time
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+	writetext PostLeagueAbnerExplainCheckDexText
+	checkevent EVENT_TALKED_TO_ABNER_ABOUT_ELEVATOR
+	iftrue .explain_check_dex_first_time_end
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+	writetext PostLeagueAbnerOhYesText
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+	writetext LighthouseAbnerBeenToHouseText
+	setevent EVENT_TALKED_TO_ABNER_ABOUT_ELEVATOR
+.explain_check_dex_first_time_end
+	waitbutton
+	endtext
+.wow_you_really_made_me_add_this_backup_text_huh
+	jumptextfaceplayer TEXTBOX_ABNER, LighthouseAbnerPostLeagueBackupText
+	
+LighthouseAbnerPostLeagueBackupText:
+	text "Congrats on your"
+	line "win, <PLAYER>!"
+	done
+	
+PostLeagueAbnerCheckDexText:
+	text "<PLAYER>!"
+	
+	para "Let me have a"
+	line "look at your"
+	cont "#DEX."
+	done
+	
+PostLeagueAnywayText:
+	text "…"
+	
+	para "Anyway…"
+	
+	para "Let me have a"
+	line "look at your"
+	cont "#DEX."
+	done
+	
+PostLeagueAbnerOhYesText:
+	text "…"
+	
+	para "Oh yes, and"
+	line "while I have you…"
+	done
+	
+PostLeagueAbnerExplainCheckDexCalledText:
+	text "Ah, <PLAYER>.<WAIT_S>"
+	line "Thanks for coming."
+	done
+	
+PostLeagueAbnerExplainCheckDexNotCalledText:
+	text "Ah, <PLAYER>.<WAIT_S>"
+	line "Perfect timing!"
+	done
+	
+PostLeagueAbnerExplainCheckDexText:
+	text "Now that you're"
+	line "the #MON LEAGUE"
+	cont "CHAMPION,"
+	
+	para "you may feel like"
+	line "you have nothing"
+	cont "left to do."
+	
+	para "But, that's not"
+	line "true at all!"
+	
+	para "I spoke to PROF."
+	line "SPRUCE, and we're"
+	cont "in agreement."
+	
+	para "You are in a"
+	line "unique position"
+	cont "to help with some"
+	cont "crucial research."
+	
+	para "I'm of course"
+	line "talking about the"
+	cont "#DEX!"
+	
+	para "We'd like you to"
+	line "catalog as many"
+	cont "kinds of #MON"
+	cont "as you can."
+	done
+		
 LighthouseAbner:
+	checkevent EVENT_TALK_TO_ABNER_ABOUT_DEX
+	iftrue PostLeagueAbner
 	checkevent EVENT_SUNSET_LIGHTHOUSE_UNLOCKED
 	iftrue .elevator_unlocked
 	checkevent EVENT_SAVED_SUNBEAM
@@ -655,6 +793,10 @@ LighthouseAbner:
 	setevent EVENT_TALKED_TO_ABNER_ABOUT_ELEVATOR
 	faceplayer
 	opentext TEXTBOX_ABNER
+	writetext PostLeagueAbnerExplainCheckDexNotCalledText
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
 	writetext LighthouseAbnerBeenToHouseText
 	scall LighthouseAbnerKeyring
 	end
@@ -663,6 +805,8 @@ LighthouseAbner:
 	opentext TEXTBOX_ABNER
 	writetext LighthouseAbnerBeenToHouseText2
 	scall LighthouseAbnerKeyring
+	waitbutton
+	closetext
 	end
 .elevator_unlocked
 	checkevent EVENT_SHOWED_LOST_KEYRING
@@ -672,6 +816,8 @@ LighthouseAbner:
 	setevent EVENT_SHOWED_LOST_KEYRING
 	jumptextfaceplayer TEXTBOX_ABNER, LighthouseAbnerKeyRingText
 .skip_keyring
+	checkevent EVENT_BEAT_LEAGUE
+	iftrue PostLeagueAbner
 	jumptextfaceplayer TEXTBOX_ABNER, LighthouseAbnerText
 	
 LighthouseAbnerKeyring:
@@ -685,8 +831,6 @@ LighthouseAbnerKeyring:
 	pause 6
 	writetext LighthouseAbnerKeyRingText
 .skip_keyring
-	waitbutton
-	closetext
 	end
 	
 LighthouseAbnerFirstRidetoIsland:
@@ -1368,10 +1512,9 @@ LighthouseKid2Text:
 	done
 	
 LighthouseAbnerBeenToHouseText:
-	text "<PLAYER>!"
-	
-	para "You came at the"
-	line "perfect time!"
+	text "I can't get up"
+	line "to the top of"
+	cont "the lighthouse!"
 	
 	para "I seem to have"
 	line "locked the door to"
@@ -1400,9 +1543,6 @@ LighthouseAbnerBeenToHouseText:
 	line "there and see if"
 	cont "you can find a"
 	cont "way up?"
-	
-	para "I hope the #MON"
-	line "at the top is ok…"
 	done
 	
 LighthouseAbnerBeenToHouseText2:
@@ -1419,9 +1559,6 @@ LighthouseAbnerBeenToHouseText2:
 	line "there and see if"
 	cont "you can find a"
 	cont "way up?"
-	
-	para "I hope the #MON"
-	line "at the top is ok…"
 	done
 	
 LighthouseAbnerElevatorUnlockedText:
@@ -1442,7 +1579,8 @@ LighthouseAbnerKeyRingText:
 	
 	para "What in the world?"
 	
-	para "My KEYRING?"
+	para "Is that my"
+	line "LOST KEYRING?"
 	
 	para "You say you found"
 	line "it at the bottom"

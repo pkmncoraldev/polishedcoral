@@ -676,6 +676,7 @@ NonTrainerCallerNames: ; 903d6
 	dw .spruce
 	dw .wendy
 	dw .auto
+	dw .abner
 	dw .unknown
 ;	dw .buena
 
@@ -684,6 +685,7 @@ NonTrainerCallerNames: ; 903d6
 .spruce db "PROF.SPRUCE:<LNBRK>   #MON PROF.@"
 .wendy db "WENDY:<LNBRK>     GYM LEADER@"
 .auto db "DUSK AUTO SHOP@"
+.abner db "CAP'N ABNER@"
 .unknown db "UNKNOWN CALLER@"
 
 Phone_GetTrainerName: ; 90423 (24:4423)

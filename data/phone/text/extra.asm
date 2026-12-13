@@ -1,3 +1,41 @@
+AbnerStartDexText:
+	text "Hello, is this"
+	line "<PLAYER>?"
+	
+	para "Ah, good."
+	
+	para "I got your number"
+	line "from PROF. SPRUCE."
+	
+	para "I hope you don't"
+	line "mind."
+	
+	para "Anyway, could you"
+	line "come see me at"
+	cont "the lighthouse?"
+	
+	para "I have something"
+	line "I need to speak"
+	cont "to you about."
+	prompt
+	
+AbnerStartDexText2:
+	text "Hello again,"
+	line "<PLAYER>."
+	
+	para "Please come see"
+	line "me when you can."
+	
+	para "Surely you know"
+	line "where the light-"
+	cont "house is."
+	
+	para "It's just EAST"
+	line "of SUNSET BAY."
+	
+	para "Hurry along."
+	done
+
 WendyPhoneText1:
 	text "Hey <PLAYER>."
 	

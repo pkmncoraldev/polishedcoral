@@ -1,4 +1,4 @@
-DEF NUM_DEBUG_QUEST_MENU_OPTIONS EQU 9
+DEF NUM_DEBUG_QUEST_MENU_OPTIONS EQU 10
 
 PlayerHouse2F_MapScriptHeader:
 	db 0 ; scene scripts
@@ -146,15 +146,16 @@ PlayerHouseDebugPoster:
 .quests
 	closewindow
 	callasm QuestScrollingMenuAsm
-	if_equal $1, .mina
-	if_equal $2, .boy
-	if_equal $3, .girls
-	if_equal $4, .pearl_1
-	if_equal $5, .pearl_2
-	if_equal $6, .ancient_ball
-	if_equal $7, .bridge
-	if_equal $8, .lumina
-	if_equal $9, .nett_building
+	if_equal $1, .lighthouse
+	if_equal $2, .mina
+	if_equal $3, .boy
+	if_equal $4, .girls
+	if_equal $5, .pearl_1
+	if_equal $6, .pearl_2
+	if_equal $7, .ancient_ball
+	if_equal $8, .bridge
+	if_equal $9, .lumina
+	if_equal $a, .nett_building
 	closewindow
 	jump .page2
 .Items
@@ -434,6 +435,22 @@ PlayerHouseDebugPoster:
 	warp SUNBEAM_ISLAND, 8, 51
 	end
 	jump .return
+.lighthouse
+	closewindow
+	writetext PlayerHouseDebug2LighthouseText
+	waitbutton
+	setevent EVENT_GOT_A_POKEMON_FROM_SPRUCE
+	setevent EVENT_GOT_RIVAL_POKEDEX
+	setevent EVENT_SAVED_SUNBEAM
+	setevent EVENT_SPRUCE_CALLED_COME_TO_ISLAND
+	setevent EVENT_TALKED_TO_MOM_IN_PERSON_ABOUT_ABNER
+	setevent EVENT_CALLED_MOM_CANT_GET_ON_ISLAND
+	setevent EVENT_MOM_CALLED_ABOUT_TEAM_SNARE
+	setevent EVENT_SPRUCE_CALLED_ABOUT_BIRD
+	setevent EVENT_CAN_PICK_UP_BIKE
+	domaptrigger PLAYER_HOUSE_1F, $2
+	domaptrigger SUNSET_LIGHTHOUSE, FERALIGATR	;colby picked totodile
+	jump .return
 .mina
 	closewindow
 	writetext PlayerHouseDebug2MinaText
@@ -586,6 +603,11 @@ PlayerHouseDebug2TMText:
 PlayerHouseDebug2DecoText:
 	text "Obtained all"
 	line "DECORATIONS."
+	done
+	
+PlayerHouseDebug2LighthouseText:
+	text "LIGHTHOUSE in"
+	line "postgame state."
 	done
 	
 PlayerHouseDebug2MinaText:
@@ -1961,6 +1983,7 @@ GetString: ; 13575
 	ret
 	
 QuestStrings:
+	dw .Lighthouse
 	dw .Mina
 	dw .Boy
 	dw .Girls
@@ -1972,6 +1995,7 @@ QuestStrings:
 	dw .NettBuilding
 	dw .Back
 	
+.Lighthouse:		db "LIGHTHOUSE@"
 .Mina:				db "ACTIVATE MINA@"
 .Boy:				db "RESCUE BOY@"
 .Girls:				db "RESCUE GIRLS@"

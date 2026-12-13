@@ -707,7 +707,7 @@ StarglowHouse1LittleGirlText10:
 	text "Oh!"
 	
 	para "You already have"
-	line "6 #MON on"
+	line "6 #MON with"
 	cont "you…"
 	
 	para "You need to make"

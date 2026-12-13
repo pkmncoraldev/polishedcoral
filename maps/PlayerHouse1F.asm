@@ -12,8 +12,9 @@ PlayerHouse1F_MapScriptHeader:
 	warp_event  7,  7, SUNSET_BAY, 1
 	warp_event  9,  0, PLAYER_HOUSE_2F, 1
 
-	db 1 ; coord events
+	db 2 ; coord events
 	coord_event  9,  1, 0, SunsetMomStopsYou
+	coord_event  9,  1, 2, SunsetMomStopsYouPostLeague
 
 	db 4 ; bg events
 	bg_event  1,  1, SIGNPOST_JUMPTEXT, SinkText
@@ -21,10 +22,11 @@ PlayerHouse1F_MapScriptHeader:
 	bg_event  2,  1, SIGNPOST_JUMPTEXT, FridgeText
 	bg_event  4,  1, SIGNPOST_UP, TVScript
 
-	db 4 ; object events
+	db 5 ; object events
 	object_event  7,  4, SPRITE_MOM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, (1 << 3) | PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, SunsetMomScript, EVENT_PLAYER_HOUSE_MOM_1
 	object_event  2,  2, SPRITE_MOM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, SunsetMomScript, EVENT_PLAYER_HOUSE_MOM_2
 	object_event  4,  3, SPRITE_MOM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, SunsetMomScript, EVENT_PLAYER_HOUSE_MOM_3
+	person_event SPRITE_BALL_CUT_FRUIT,  3,  5, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_RED, PERSONTYPE_SCRIPT, 0, PlayerHouse1FRivalStarter, EVENT_PLAYER_HOUSE_POKEBALL
 	tapeball_event  0,  6, MUSIC_MOM, 1, EVENT_MUSIC_MOM
 	
 	const_def 1 ; object constants
@@ -62,6 +64,35 @@ PlayerHouse1FSetMusicAsm:
 	ld a, 0
 	ret
 	
+PlayerHouse1FRivalStarter:
+	checkcode VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .PartyFull
+	special SpecialGiveRivalStarter
+	disappear 4
+	opentext
+	writetext PlayerHouse1FRivalStarterText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	closetext
+	setevent EVENT_PLAYER_HOUSE_POKEBALL
+	clearevent EVENT_MOM_TALKS_ABOUT_RIVAL_STARTER
+	end
+.PartyFull
+	jumptext PlayerHouse1FPartyFullText
+	
+PlayerHouse1FRivalStarterText:
+	text "<PLAYER> received"
+	line "@"
+	text_from_ram wStringBuffer1
+	text "!"
+	done
+	
+	
+PlayerHouse1FPartyFullText:
+	text "Your party is"
+	line "full!"
+	done
+	
 SunsetMomStopsYou:
 	special Special_StopRunning
 	playmusic MUSIC_MOM
@@ -77,10 +108,42 @@ SunsetMomStopsYou:
 	dotrigger $1
 	domaptrigger SUNSET_BAY, $4
 	end
+	
+SunsetMomStopsYouPostLeague:
+	special Special_StopRunning
+	playmusic MUSIC_MOM
+	showemote EMOTE_SHOCK, PLAYERHOUSE1F_MOM1, 15
+	applymovement PLAYERHOUSE1F_MOM1, SunsetMomStopsYouMovement
+	opentext TEXTBOX_MOM
+	writetext SunsetMomText7
+	farwritetext StdBlankText
+	pause 6
+	checkevent EVENT_PLAYER_IS_CORA
+	iftrue .girl
+	checkevent EVENT_PLAYER_IS_PIPPI
+	iftrue .girl
+	checkevent EVENT_PLAYER_IS_LEAF
+	iftrue .girl
+	checkevent EVENT_PLAYER_IS_KRIS
+	iftrue .girl
+	writetext SunsetMomText8boy
+	jump .cont
+.girl
+	writetext writetext SunsetMomText8gal
+.cont
+	waitbutton
+	closetext
+	applymovement PLAYERHOUSE1F_MOM1, SunsetMomStopsYouReturn
+	playmapmusic
+	setevent EVENT_MOM_TALKS_ABOUT_RIVAL_STARTER
+	dotrigger $1
+	end
 
 SunsetMomScript:
 	checkevent EVENT_MOM_CAN_GET_BANK_CARD
 	iftrue .bank_card
+	checkevent EVENT_MOM_TALKS_ABOUT_RIVAL_STARTER
+	iftrue .rival_starter
 	checkevent EVENT_CAN_CALL_MOM_ABOUT_ISLAND
 	iftrue SunsetMomRetellsYouAboutStrand
 	checkevent EVENT_MOM_SPEECH_LOOP
@@ -108,7 +171,28 @@ SunsetMomScript:
 	clearevent EVENT_PLAYER_HOUSE_MOM_1
 	setevent EVENT_PLAYER_HOUSE_MOM_3
 	setevent EVENT_CAN_DO_SPAM_BUILDING
+	spriteface PLAYERHOUSE1F_MOM1, LEFT
 	spriteface PLAYERHOUSE1F_MOM3, UP
+	end
+.rival_starter
+	faceplayer
+	opentext TEXTBOX_MOM
+	checkevent EVENT_PLAYER_IS_CORA
+	iftrue .girl
+	checkevent EVENT_PLAYER_IS_PIPPI
+	iftrue .girl
+	checkevent EVENT_PLAYER_IS_LEAF
+	iftrue .girl
+	checkevent EVENT_PLAYER_IS_KRIS
+	iftrue .girl
+	writetext SunsetMomText8boy
+	jump .cont
+.girl
+	writetext writetext SunsetMomText8gal
+.cont
+	waitbutton
+	closetext
+	spriteface PLAYERHOUSE1F_MOM1, LEFT
 	end
 	
 .JumpstdReceiveItem:
@@ -226,6 +310,13 @@ SunsetMomStopsYouMovement:
 	run_step_right
 	run_step_up
 	run_step_up
+	step_end
+	
+SunsetMomStopsYouMovement2:
+	step_right
+	step_right
+	step_up
+	step_up
 	step_end
 
 SunsetMomStopsYouReturn:
@@ -523,6 +614,56 @@ SunsetMomText6:
 	line "a #MON CENTER."
 	done
 	
+SunsetMomText7:
+	text "<PLAYER>!<WAIT_S>"
+	line "You're awake!"
+	
+	para "Congrats on your"
+	line "win!"
+	
+	para "I'm so proud!"
+	
+	para "By the way,"
+	line "someone came by"
+	cont "earlier."
+	end
+	
+SunsetMomText8boy:
+	text "They hid their"
+	line "face and only"
+	cont "said,"
+	
+	para "“it'll be better"
+	line "off with him”."
+	
+	para "They left some-"
+	line "thing for you."
+	
+	para "I think it's a"
+	line "#MON!"
+	
+	para "I put it on the"
+	line "table over there."
+	done
+	
+SunsetMomText8gal:
+	text "They hid their"
+	line "face and only"
+	cont "said,"
+	
+	para "“it'll be better"
+	line "off with her”."
+	
+	para "They left some-"
+	line "thing for you."
+	
+	para "I think it's a"
+	line "#MON!"
+	
+	para "I put it on the"
+	line "table over there."
+	done
+	
 StoveText:
 	text "What's cooking?"
 
@@ -550,13 +691,8 @@ FridgeText:
 	done
 
 TVText:
-	text "There's a movie on"
-	line "TV: A crazy old"
-	cont "man and a kid in a"
-	cont "vest are speeding"
-	cont "through an empty"
-	cont "parking lot."
-
-	para "I'd better get"
-	line "rolling too!"
+	text "What's on?"
+	
+	para "MOM's taped soap"
+	line "operas again."
 	done

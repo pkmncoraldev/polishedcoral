@@ -86,148 +86,12 @@ endr
 .Nickname:
 	db "Masuda@"
 
-DEF KIRK_BUFFY_ID EQU 00518
-
-SpecialGiveWobbuffet: ; 7305
-
-; Adding to the party.
-	xor a
-	ld [wMonType], a
-
-; Level 20 Wobbuffet.
-	ld a, BULBASAUR
-	ld [wCurPartySpecies], a
-	ld a, 20
-	ld [wCurPartyLevel], a
-
-	predef TryAddMonToParty
-	jr nc, .NotGiven
-
-; Caught data.
-	lb bc, MALE, DUSK_BALL
-	farcall SetGiftPartyMonCaughtData
-
-; Holding a Berry.
-	ld hl, wPartyMon1Item
-	call _GetLastPartyMonAttribute
-	ld [hl], SITRUS_BERRY
-
-; OT ID.
-	ld hl, wPartyMon1ID
-	call _GetLastPartyMonAttribute
-	ld a, KIRK_BUFFY_ID / $100
-	ld [hli], a
-	ld [hl], KIRK_BUFFY_ID % $100
-
-; Nickname.
-	ld a, [wPartyCount]
-	dec a
-	ld hl, wPartyMonNicknames
-	call SkipNames
-	ld de, SpecialWobbuffetNick
-	call CopyName2
-
-; OT.
-	ld a, [wPartyCount]
-	dec a
-	ld hl, wPartyMonOT
-	call SkipNames
-	ld de, SpecialWobbuffetOT
-	call CopyName2
-
-; Engine flag for this event.
-	ld hl, wDailyFlags
-	set 5, [hl] ; ENGINE_WOBBUFFET_GIVEN
-	ld a, TRUE
-	ld [wScriptVar], a
-	ret
-
-.NotGiven:
-	xor a ; ld a, FALSE
-	ld [wScriptVar], a
-	ret
-
 _GetLastPartyMonAttribute:
 	ld a, [wPartyCount]
 	dec a
 	ld bc, PARTYMON_STRUCT_LENGTH
 	rst AddNTimes
 	ret
-
-SpecialReturnWobbuffet: ; 737e
-	farcall SelectMonFromParty
-	jr c, .refused
-
-	ld a, [wCurPartySpecies]
-	cp BULBASAUR
-	jr nz, .DontReturn
-
-	ld a, [wCurPartyMon]
-	ld hl, wPartyMon1ID
-	ld bc, PARTYMON_STRUCT_LENGTH
-	rst AddNTimes
-
-; OT ID
-	ld a, [hli]
-	cp KIRK_BUFFY_ID / $100
-	jr nz, .DontReturn
-	ld a, [hl]
-	cp KIRK_BUFFY_ID % $100
-	jr nz, .DontReturn
-
-; OT
-	ld a, [wCurPartyMon]
-	ld hl, wPartyMonOT
-	call SkipNames
-	ld de, SpecialWobbuffetOT
-.CheckOT:
-	ld a, [de]
-	cp [hl]
-	jr nz, .DontReturn
-	cp "@"
-	jr z, .done
-	inc de
-	inc hl
-	jr .CheckOT
-
-.done
-	farcall CheckCurPartyMonFainted
-	jr c, .fainted
-	ld a, [wCurPartyMon]
-	ld hl, wPartyMon1Happiness
-	ld bc, PARTYMON_STRUCT_LENGTH
-	rst AddNTimes
-	ld a, [hl]
-	cp 150
-	ld a, $3
-	jr nc, .HappyToStayWithYou
-	xor a ; take from pc
-	ld [wPokemonWithdrawDepositParameter], a
-	farcall RemoveMonFromPartyOrBox
-	ld a, $2
-.HappyToStayWithYou:
-	ld [wScriptVar], a
-	ret
-
-.refused
-	ld a, $1
-	ld [wScriptVar], a
-	ret
-
-.DontReturn:
-	xor a
-	ld [wScriptVar], a
-	ret
-
-.fainted
-	ld a, $4
-	ld [wScriptVar], a
-	ret
-
-SpecialWobbuffetOT:
-	db "Kirk@"
-SpecialWobbuffetNick:
-	db "Buffy@"
 
 Special_BillsGrandfather: ; 73f7
 	farcall SelectMonFromParty
@@ -341,8 +205,9 @@ CopyPokemonName_Buffer1_Buffer3: ; 746e
 	rst CopyBytes
 	ret
 
-SpecialGiveShinyTogepi:
+DEF CINDY_EGGY_ID EQU 18297
 
+SpecialGiveShinyTogepi:
 ; Adding to the party.
 	xor a
 	ld [wMonType], a
@@ -352,6 +217,7 @@ SpecialGiveShinyTogepi:
 	ld [wCurPartySpecies], a
 	ld a, 18
 	ld [wCurPartyLevel], a
+	ld [wTempMonCaughtLevel], a
 
 	predef TryAddMonToParty
 	jp nc, .NotGiven
@@ -360,25 +226,24 @@ SpecialGiveShinyTogepi:
 	lb bc, FEMALE, POKE_BALL
 	farcall SetGiftPartyMonCaughtData
 
-; Holding an Lucky Egg.
+; Holding a Rare Candy.
 	ld hl, wPartyMon1Item
 	call _GetLastPartyMonAttribute
 	ld [hl], RARE_CANDY
 
-; OT ID. $4779. 18297 in decimal.
-	ld hl, wPartyMon1ID + 1
+; OT ID.
+	ld hl, wPartyMon1ID
 	call _GetLastPartyMonAttribute
-	ld a, $79
-	ld [hld], a
-	ld a, $47
-	ld [hl], a
+	ld a, CINDY_EGGY_ID / $100
+	ld [hli], a
+	ld [hl], CINDY_EGGY_ID % $100
 
 ; DVs and personality.
 	ld hl, wPartyMon1DVs
 	call _GetLastPartyMonAttribute
-; Max IVs.
+; Good IVs.
 rept 3
-	ld a, $ff
+	ld a, $bb
 	ld [hli], a
 endr
 ; Shiny with hidden ability.
@@ -396,6 +261,9 @@ endr
 	call _GetLastPartyMonAttribute
 	ld b, TRUE
 	predef CalcPkmnStats
+	
+; Fill HP
+	call FillGiftMonHP
 
 ; Nickname.
 	ld a, [wPartyCount]
@@ -417,41 +285,20 @@ endr
 	ld [wScriptVar], a
 	
 ; Happiness
-	ld a, [wPartyCount]
-	cp 2
-	jr z, .two_mons
-	cp 3
-	jr z, .three_mons
-	cp 4
-	jr z, .four_mons
-	cp 5
-	jr z, .five_mons
-	cp 6
-	jr z, .six_mons
-;one_mon (shouldn't be possible)
-	ld a, 140
-	ld [wPartyMon1Happiness], a
-	jr .end
-.two_mons
-	ld a, 140
-	ld [wPartyMon2Happiness], a
-	jr .end
-.three_mons
-	ld a, 140
-	ld [wPartyMon3Happiness], a
-	jr .end
-.four_mons
-	ld a, 140
-	ld [wPartyMon4Happiness], a
-	jr .end
-.five_mons
-	ld a, 140
-	ld [wPartyMon5Happiness], a
-	jr .end
-.six_mons
-	ld a, 140
-	ld [wPartyMon6Happiness], a
-.end
+	ld hl, wPartyMon1Happiness
+	call _GetLastPartyMonAttribute
+	ld [hl], 140
+	
+; Caught Level
+	ld hl, wPartyMon1CaughtLevel
+	call _GetLastPartyMonAttribute
+	ld [hl], 18
+	
+; Caught Location
+	ld hl, wPartyMon1CaughtLocation
+	call _GetLastPartyMonAttribute
+	ld a, [wCurrentLandmark]
+	ld [hl], a
 	ret
 
 .NotGiven:
@@ -463,6 +310,185 @@ endr
 	db "CINDY@"
 .Nickname:
 	db "EGGY@"
+	
+DEF RIVAL_ID EQU 63474
+
+SpecialGiveRivalStarter:
+; Adding to the party.
+	xor a
+	ld [wMonType], a
+	
+; Rival's starter final evo stored in wSunsetLighthouseTrigger.
+	ld a, [wSunsetLighthouseTrigger]
+	ld [wCurPartySpecies], a
+	ld [wd265], a
+	ld a, 55
+	ld [wCurPartyLevel], a
+
+	predef TryAddMonToParty
+	jp nc, .NotGiven
+
+; Caught data.
+	lb bc, MALE, POKE_BALL
+	farcall SetGiftPartyMonCaughtData
+
+; Holding nothing.
+	ld hl, wPartyMon1Item
+	call _GetLastPartyMonAttribute
+	ld [hl], NO_ITEM
+
+; OT ID.
+	ld hl, wPartyMon1ID
+	call _GetLastPartyMonAttribute
+	ld a, RIVAL_ID / $100
+	ld [hli], a
+	ld [hl], RIVAL_ID % $100
+
+; DVs and personality.
+	ld hl, wPartyMon1DVs
+	call _GetLastPartyMonAttribute
+; Good IVs.
+rept 3
+	ld a, $bb
+	ld [hli], a
+endr
+	ld a, ABILITY_1 | HARDY
+	ld [hli], a
+	ld a, MALE
+	ld [hl], a
+
+; Recalculate stats after changing DVs and Nature
+	ld hl, wPartyMon1MaxHP
+	call _GetLastPartyMonAttribute
+	ld d, h
+	ld e, l
+	ld hl, wPartyMon1EVs - 1
+	call _GetLastPartyMonAttribute
+	ld b, TRUE
+	predef CalcPkmnStats
+	
+; Fill HP
+	call FillGiftMonHP
+
+; Nickname.
+	; ld a, [wPartyCount]
+	; dec a
+	; ld hl, wPartyMonNicknames
+	; call SkipNames
+	; ld de, .Nickname
+	; call CopyName2
+
+; OT.
+	ld a, [wPartyCount]
+	dec a
+	ld hl, wPartyMonOT
+	call SkipNames
+	ld de, .OT
+	call CopyName2
+
+	ld a, TRUE
+	ld [wScriptVar], a
+	
+; Happiness
+	ld hl, wPartyMon1Happiness
+	call _GetLastPartyMonAttribute
+	ld [hl], 70
+	
+; Caught Level
+	ld hl, wPartyMon1CaughtLevel
+	call _GetLastPartyMonAttribute
+	ld [hl], 5
+	
+; Caught Location
+	ld hl, wPartyMon1CaughtLocation
+	call _GetLastPartyMonAttribute
+	ld a, SUNSET_CAPE
+	ld [hl], a
+	
+; Moves
+	ld hl, wPartyMon1Moves
+	call _GetLastPartyMonAttribute
+	push hl
+	call GetRivalStarterMoves
+	pop hl
+	call WriteRivalStarterMoves
+	call GetPokemonName
+	ret
+
+.NotGiven:
+	xor a ; ld a, FALSE
+	ld [wScriptVar], a
+	ret
+
+.OT:
+	db "<RIVAL>@"
+	
+FillGiftMonHP:
+	ld hl, wPartyMon1MaxHP
+	call _GetLastPartyMonAttribute
+	push hl
+	ld hl, wPartyMon1HP
+	call _GetLastPartyMonAttribute
+	pop de
+	ld a, [de]
+	ld [hli], a
+	inc de
+	ld a, [de]
+	ld [hl], a
+	ret
+	
+GetRivalStarterMoves:
+	ld a, [wCurPartySpecies]
+	ld d, a
+	ld hl, RivalStarterMoves
+.loop
+	ld a, [hl]
+	cp -1
+	ret z
+	cp d
+	jr z, .got_it
+	inc hl
+	inc hl
+	inc hl
+	inc hl
+	inc hl
+	jr .loop
+.got_it
+	inc hl
+	ld e, l
+	ld d, h
+	ret
+	
+WriteRivalStarterMoves:
+	ld a, [de]
+	inc de
+	ld [hli], a
+	ld a, [de]
+	inc de
+	ld [hli], a
+	ld a, [de]
+	inc de
+	ld [hli], a
+	ld a, [de]
+	inc de
+	ld [hli], a
+	ret
+	
+RivalStarterMoves:
+	db VENUSAUR
+		db LEECH_SEED, GIGA_DRAIN, TOXIC, SLUDGE
+	db CHARIZARD
+		db FLAME_BURST, SAND_ATTACK_SMOKESCREEN_FLASH, AIR_SLASH, DRAGON_RAGE
+	db BLASTOISE
+		db BODY_SLAM, CALM_MIND, PETAL_DANCE, SYNTHESIS_MOONLIGHT_MORNING_SUN
+	db MEGANIUM
+		db BODY_SLAM, CALM_MIND, PETAL_DANCE, SYNTHESIS_MOONLIGHT_MORNING_SUN
+	db TYPHLOSION
+		db FLAMETHROWER, SAND_ATTACK_SMOKESCREEN_FLASH, FLAME_CHARGE, QUICK_ATTACK
+	db FERALIGATR
+		db ICE_FANG, SCARY_FACE_COTTON_SPORE_STRING_SHOT, AQUA_JET, CRUNCH
+	db -1
+	
 	
 Special_StartRanchRaceTimer: ; 11490
 	farjp StartRanchRaceTimer

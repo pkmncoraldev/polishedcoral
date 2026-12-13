@@ -65,7 +65,6 @@ LighthouseStartGetStarterScene:
 	special Special_StopRunning
 	special Special_FadeOutMusic
 	pause 5
-	dotrigger $1
 	playmusic MUSIC_SPRUCE
 	applymovement PLAYER, Movement_EnterLighthouse
 	spriteface PLAYER, UP
@@ -308,6 +307,7 @@ LighthouseGetStarterScene_part2:
 	waitsfx
 	waitbutton
 	closetext
+	dotrigger FERALIGATR	;load rival starter choice into map scene as it just needs to be non zero
 	jump .continueLighthouseGetStarterScene_part2
 .RivalSquirtleText
 	writetext RivalPicksChikoritaText
@@ -315,6 +315,7 @@ LighthouseGetStarterScene_part2:
 	waitsfx
 	waitbutton
 	closetext
+	dotrigger MEGANIUM		;load rival starter choice into map scene as it just needs to be non zero
 	jump .continueLighthouseGetStarterScene_part2
 .RivalBulbasaurText
 	writetext RivalPicksCyndaquilText
@@ -322,6 +323,7 @@ LighthouseGetStarterScene_part2:
 	waitsfx
 	waitbutton
 	closetext
+	dotrigger TYPHLOSION	;load rival starter choice into map scene as it just needs to be non zero
 	jump .continueLighthouseGetStarterScene_part2
 .RivalCyndaquilText
 	writetext RivalPicksSquirtleText
@@ -329,6 +331,7 @@ LighthouseGetStarterScene_part2:
 	waitsfx
 	waitbutton
 	closetext
+	dotrigger BLASTOISE		;load rival starter choice into map scene as it just needs to be non zero
 	jump .continueLighthouseGetStarterScene_part2
 .RivalTotodileText
 	writetext RivalPicksBulbasaurText
@@ -336,6 +339,7 @@ LighthouseGetStarterScene_part2:
 	waitsfx
 	waitbutton
 	closetext
+	dotrigger VENUSAUR		;load rival starter choice into map scene as it just needs to be non zero
 	jump .continueLighthouseGetStarterScene_part2
 .RivalChikoritaText
 	writetext RivalPicksCharmanderText
@@ -343,6 +347,7 @@ LighthouseGetStarterScene_part2:
 	waitsfx
 	waitbutton
 	closetext
+	dotrigger CHARIZARD		;load rival starter choice into map scene as it just needs to be non zero
 .continueLighthouseGetStarterScene_part2
 	applymovement LIGHTHOUSE_ABNER, Movement_AbnerLighthouseWalk3
 	spriteface LIGHTHOUSE_ABNER, DOWN

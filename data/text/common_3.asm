@@ -1056,6 +1056,26 @@ PollenPouchText::
 	line "@"
 	deciram wPollenSteps, 2, 4
 	db "@@"
+	
+ShinyCharmOnText::
+	text "SHINY CHARM is"
+	line "now on."
+	done
+	
+ShinyCharmOffText::
+	text "SHINY CHARM is"
+	line "now off."
+	done
+	
+ExpCharmOnText::
+	text "EXP CHARM is"
+	line "now on."
+	done
+	
+ExpCharmOffText::
+	text "EXP CHARM is"
+	line "now off."
+	done
 
 Text_RaiseThePPOfWhichMove::
 	text "Raise the PP of"

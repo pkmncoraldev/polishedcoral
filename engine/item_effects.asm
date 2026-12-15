@@ -123,8 +123,8 @@ ItemEffects: ; e73c
 	dw NoEffect         ; ORANGETICKET
 	dw NoEffect         ; MYSTICTICKET
 	dw NoEffect         ; OLD_SEA_MAP
-	dw NoEffect         ; SHINY_CHARM
-	dw NoEffect         ; OVAL_CHARM
+	dw ShinyCharm	    ; SHINY_CHARM
+	dw ExpCharm         ; EXP_CHARM
 	dw NoEffect         ; FLOWER_PETAL
 	dw RestoreHPTeaEffect  ; BLOSSOM_TEA
 	dw NoEffect         ; PAINTBRUSH
@@ -2754,6 +2754,50 @@ XItemEffect2:
 
 TapePlayer:
 	farjp TapePlayerFunction
+
+ShinyCharm:
+	ld a, [wShinyCharmOn]
+	and a
+	jr z, .turn_on
+	xor a
+	ld [wShinyCharmOn], a
+	ld hl, .offtext
+	jp MenuTextBoxWaitButton
+.turn_on
+	ld a, 1
+	ld [wShinyCharmOn], a
+	ld hl, .ontext
+	jp MenuTextBoxWaitButton
+	
+.ontext
+	text_jump ShinyCharmOnText
+	db "@"
+	
+.offtext
+	text_jump ShinyCharmOffText
+	db "@"
+	
+ExpCharm:
+	ld a, [wExpCharmOn]
+	and a
+	jr z, .turn_on
+	xor a
+	ld [wExpCharmOn], a
+	ld hl, .offtext
+	jp MenuTextBoxWaitButton
+.turn_on
+	ld a, 1
+	ld [wExpCharmOn], a
+	ld hl, .ontext
+	jp MenuTextBoxWaitButton
+	
+.ontext
+	text_jump ExpCharmOnText
+	db "@"
+	
+.offtext
+	text_jump ExpCharmOffText
+	db "@"
 
 CoinCase: ; f59a
 	ld hl, .coincasetext

@@ -126,8 +126,8 @@
 	const ROOM_104_KEY ; 6b
 	const SERVICE_KEY  ; 6c
 	const DRAGON_STONE ; 6d
-	const SHINY_CHARM  ; 6e - replace
-	const OVAL_CHARM   ; 6f - replace
+	const SHINY_CHARM  ; 6e
+	const EXP_CHARM    ; 6f
 	const FLOWER_PETAL ; 70
 	const BLOSSOM_TEA  ; 71
 
@@ -446,7 +446,7 @@
 	const NAM_OLD_SEA_MAP  ; 95
 	const NAM_ORAN_BERRY   ; 96
 	const NAM_ROOM_104_KEY ; 97
-	const NAM_OVAL_CHARM   ; 98
+	const NAM_EXP_CHARM    ; 98
 	const NAM_PARALYZEHEAL ; 99
 	const NAM_PARK_BALL    ; 9a
 	const NAM_Y_ROOM_KEY   ; 9b

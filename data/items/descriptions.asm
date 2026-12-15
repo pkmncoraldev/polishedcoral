@@ -109,7 +109,7 @@ ItemDescriptions:
 	dw ServiceKeyDesc
 	dw DragonStoneDesc
 	dw ShinyCharmDesc
-	dw OvalCharmDesc
+	dw ExpCharmDesc
 	dw FlowerPetalDesc
 	dw BlossomTeaDesc
 	dw PaintbrushDesc
@@ -664,9 +664,9 @@ ShinyCharmDesc:
 	db   "A charm for find-"
 	next "ing shiny #MON.@"
 
-OvalCharmDesc:
-	db   "A charm for find-"
-	next "ing EGGs.@"
+ExpCharmDesc:
+	db   "A charm for"
+	next "boosting EXP.@"
 
 FlowerPetalDesc:
 	db   "A fragrant, pink"

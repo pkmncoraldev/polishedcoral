@@ -221,15 +221,15 @@ DaycareStep:: ; 7282
 	; 3: Very compatible
 	lb bc, 70, 88
 .got_odds
-	ld a, OVAL_CHARM
-	ld [wCurItem], a
-	push bc
-	ld hl, wNumKeyItems
-	call CheckItem
-	pop bc
-	jr nc, .no_oval_charm
-	ld b, c
-.no_oval_charm
+	; ld a, OVAL_CHARM
+	; ld [wCurItem], a
+	; push bc
+	; ld hl, wNumKeyItems
+	; call CheckItem
+	; pop bc
+	; jr nc, .no_oval_charm
+	; ld b, c
+; .no_oval_charm
 	ld a, 100
 	call RandomRange
 	cp b

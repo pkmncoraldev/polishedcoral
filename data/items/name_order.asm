@@ -127,7 +127,7 @@ ItemNameOrder:
 	db NAM_MYSTICTICKET ; 8d
 	db NAM_OLD_SEA_MAP  ; 95
 	db NAM_SHINY_CHARM  ; d0
-	db NAM_OVAL_CHARM   ; 98
+	db NAM_EXP_CHARM   ; 98
 	db NAM_FLOWER_PETAL ; d3
 	db NAM_BLOSSOM_TEA  ; 06
 

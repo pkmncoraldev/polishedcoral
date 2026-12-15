@@ -7235,21 +7235,9 @@ LoadEnemyMon: ; 3e8eb
 	call BattleRandom
 	and a
 	jr nz, .not_shiny ; 255/256 not shiny
-	ld a, [wCurItem]
-	push af
-	ld a, SHINY_CHARM
-	ld [wCurItem], a
-	push hl
-	push bc
-	push de
-	ld hl, wNumKeyItems
-	call CheckItem
-	pop de
-	pop bc
-	pop hl
-	jr c, .shiny_charm
-	pop af
-	ld [wCurItem], a
+	ld a, [wShinyCharmOn]
+	and a
+	jr nz, .shiny;_charm
 	call BattleRandom
 	cp SHINY_NUMERATOR
 	jr nc, .not_shiny ; 240/256 still not shiny
@@ -7257,8 +7245,6 @@ LoadEnemyMon: ; 3e8eb
 	ld a, SHINY_MASK
 	jr .got_shininess
 .shiny_charm
-	pop af
-	ld [wCurItem], a
 	call BattleRandom
 	cp CHARMED_SHINY_NUMERATOR
 	jr c, .shiny ; 208/256 still not shiny
@@ -7901,11 +7887,12 @@ GiveExperiencePoints: ; 3ee3b
 	inc hl
 	ld a, [wPlayerID + 1]
 	cp [hl]
+	jr nz, .boosted
+	
+	ld a, [wExpCharmOn]
+	and a
 	ld a, 0 ; not xor a; preserve carry flag
 	jr z, .no_boost
-	ld a, [wInitialOptions]
-	bit TRADED_AS_OT_OPT, a
-	jr nz, .no_boost
 
 .boosted
 	call BoostExp

@@ -108,8 +108,8 @@ ItemIconPointers:
 	dba Room104KeyIcon
 	dba ServiceKeyIcon
 	dba DragonStoneIcon
-	dba NoItemIcon
-	dba NoItemIcon
+	dba CharmIcon
+	dba CharmIcon
 	dba FlowerPetalIcon
 	dba BlossomTeaIcon
 	dba PaintbrushIcon

@@ -109,7 +109,7 @@ ItemNames::
 	db "SERVICE KEY@"
 	db "DRAGON STONE@"
 	db "SHINY CHARM@"
-	db "OVAL CHARM@"
+	db "EXP CHARM@"
 	db "FLOWER PETAL@"
 	db "BLOSSOM TEA@"
 	db "PAINTBRUSH@"

@@ -1192,7 +1192,9 @@ wTourneyBracket15:: ds 1
 
 wTourneyRound1Results:: ds 1
 wTourneyRound23Results:: ds 1
-	ds 24 ; unused
+wExpCharmOn:: ds 1
+wShinyCharmOn:: ds 1
+	ds 22 ; unused
 	
 wSkateparkHighScore:: ds 1
 wSkateparkCurTrick:: ds 1

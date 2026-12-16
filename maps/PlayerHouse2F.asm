@@ -449,7 +449,9 @@ PlayerHouseDebugPoster:
 	setevent EVENT_SPRUCE_CALLED_ABOUT_BIRD
 	setevent EVENT_CAN_PICK_UP_BIKE
 	domaptrigger PLAYER_HOUSE_1F, $2
-	domaptrigger SUNSET_LIGHTHOUSE, FERALIGATR	;colby picked totodile
+;	checkmapscene SUNSET_LIGHTHOUSE, $0
+;	iffalse .return
+;	domaptrigger SUNSET_LIGHTHOUSE, FERALIGATR	;colby picked totodile
 	jump .return
 .mina
 	closewindow

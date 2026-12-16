@@ -1077,173 +1077,61 @@ UnknownText_MallPC::
 	para "It's just for"
 	line "display purposes!"
 	prompt
-	
-_OakPCText1::
-	text "Want to get your"
-	line "#DEX rated?"
-	done
 
-_OakPCText2::
-	text "Current #DEX"
-	line "completion level:"
-	prompt
-
-_OakPCText3::
+_OakPCText::
 	text_from_ram wStringBuffer3
 	text " #MON seen"
 	line "@"
 	text_from_ram wStringBuffer4
 	text " #MON owned"
-	done
+	prompt
 
 _OakRating01::
-	text "Look for #MON"
-	line "in grassy areas!"
+	text "RATING 1"
 	done
 
 _OakRating02::
-	text "Good. I see you"
-	line "understand how to"
-	cont "use # BALLS."
+	text "RATING 2"
 	done
 
 _OakRating03::
-	text "You're getting"
-	line "good at this."
-
-	para "But you have a"
-	line "long way to go."
+	text "RATING 3"
 	done
 
 _OakRating04::
-	text "You need to fill"
-	line "up the #DEX."
-
-	para "Catch different"
-	line "kinds of #MON!"
+	text "RATING 4"
 	done
 
 _OakRating05::
-	text "You're trying--I"
-	line "can see that."
-
-	para "Your #DEX is"
-	line "coming together."
+	text "RATING 5"
 	done
 
 _OakRating06::
-	text "To evolve, some"
-	line "#MON grow,"
-
-	para "others use the"
-	line "effects of STONES."
+	text "RATING 6"
 	done
 
 _OakRating07::
-	text "Have you gotten a"
-	line "fishing ROD? You"
-
-	para "can catch #MON"
-	line "by fishing."
+	text "RATING 7"
 	done
 
 _OakRating08::
-	text "Excellent! <WAIT_S>You"
-	line "seem to like col-"
-	cont "lecting things!"
+	text "RATING 8"
 	done
-
+	
 _OakRating09::
-	text "Some #MON only"
-	line "appear during"
-
-	para "certain times of"
-	line "the day."
-	done
-
-_OakRating10::
-	text "Your #DEX is"
-	line "filling up. Keep"
-	cont "up the good work!"
-	done
-
-_OakRating11::
-	text "I'm impressed."
-	line "You're evolving"
-
-	para "#MON, not just"
-	line "catching them."
-	done
-
-_OakRating12::
-	text "Make sure to use"
-	line "different BALLS."
+	text "Hold on…<WAIT_M>"
+	line "Does that mean?"
 	
-	para "It should really"
-	line "help."
-	done
-
-_OakRating13::
-	text "Wow. <WAIT_S>You've found"
-	line "over 150?"
-
-	para "Keep up the good"
-	line "work!"
-	done
-
-_OakRating14::
-	text "Are you trading"
-	line "your #MON?"
-
-	para "It's tough to do"
-	line "this alone!"
-	done
-
-_OakRating15::
-	text "Wow! <WAIT_S>"
-	line "You've hit 200!"
+	para "<WAIT_S>…It does!"
 	
-	para "Your #DEX is"
-	cont "looking great!"
-	done
-
-_OakRating16::
-	text "You've found so"
-	line "many #MON!"
-
-	para "You've really"
-	line "helped my studies!"
-	done
-
-_OakRating17::
-	text "Magnificent! <WAIT_S>You"
-	line "could become a"
-
-	para "#MON PROF."
-	line "yourself!"
-	done
-
-_OakRating18::
-	text "Your #DEX is"
-	line "amazing! <WAIT_S>You're"
-
-	para "ready to turn"
-	line "professional!"
-	done
-
-_OakRating19::
-	text "Whoa! <WAIT_S>A perfect"
-	line "#DEX!"
-
-	para "I've dreamt about"
+	para "You've completed"
+	line "the entire ONWA"
+	cont "#DEX!"
+	
+	para "Incredible!"
+	
+	para "You should take"
 	line "this!"
-	
-	para "Congratulations!"
-	done
-
-_OakPCText4::
-	text "The link to PROF."
-	line "SPRUCE's PC closed."
 	done
 
 UnknownText_0x1c1a5b::

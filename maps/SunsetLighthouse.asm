@@ -140,13 +140,7 @@ LighthousePokeMenu:
 	yesorno
 	iffalse DidntChooseStarterScript
 	setevent EVENT_GOT_CHARMANDER_FROM_SPRUCE
-	waitsfx
-	pokenamemem CHARMANDER, $0
-	writetext ReceivedStarterText
-	playsound SFX_CAUGHT_MON
-	waitsfx
-	waitbutton
-	givepoke CHARMANDER, PLAIN_FORM, 5
+	scall GetCharmander
 	closetext
 	setevent EVENT_GOT_A_POKEMON_FROM_SPRUCE
 	jump LighthouseGetStarterScene_part2
@@ -162,13 +156,7 @@ LighthousePokeMenu:
 	yesorno
 	iffalse DidntChooseStarterScript
 	setevent EVENT_GOT_SQUIRTLE_FROM_SPRUCE
-	waitsfx
-	pokenamemem SQUIRTLE, $0
-	writetext ReceivedStarterText
-	playsound SFX_CAUGHT_MON
-	waitsfx
-	buttonsound
-	givepoke SQUIRTLE, PLAIN_FORM, 5
+	scall GetSquirtle
 	closetext
 	setevent EVENT_GOT_A_POKEMON_FROM_SPRUCE
 	jump LighthouseGetStarterScene_part2
@@ -184,13 +172,7 @@ LighthousePokeMenu:
 	yesorno
 	iffalse DidntChooseStarterScript
 	setevent EVENT_GOT_BULBASAUR_FROM_SPRUCE
-	waitsfx
-	pokenamemem BULBASAUR, $0
-	writetext ReceivedStarterText
-	playsound SFX_CAUGHT_MON
-	waitsfx
-	buttonsound
-	givepoke BULBASAUR, PLAIN_FORM, 5
+	scall GetBulbasaur
 	closetext
 	setevent EVENT_GOT_A_POKEMON_FROM_SPRUCE
 	jump LighthouseGetStarterScene_part2
@@ -206,13 +188,7 @@ LighthousePokeMenu:
 	yesorno
 	iffalse DidntChooseStarterScript
 	setevent EVENT_GOT_CYNDAQUIL_FROM_SPRUCE
-	waitsfx
-	pokenamemem CYNDAQUIL, $0
-	writetext ReceivedStarterText
-	playsound SFX_CAUGHT_MON
-	waitsfx
-	buttonsound
-	givepoke CYNDAQUIL, PLAIN_FORM, 5
+	scall GetCyndaquil
 	closetext
 	setevent EVENT_GOT_A_POKEMON_FROM_SPRUCE
 	jump LighthouseGetStarterScene_part2
@@ -229,13 +205,7 @@ LighthousePokeMenu:
 	yesorno
 	iffalse DidntChooseStarterScript
 	setevent EVENT_GOT_TOTODILE_FROM_SPRUCE
-	waitsfx
-	pokenamemem TOTODILE, $0
-	writetext ReceivedStarterText
-	playsound SFX_CAUGHT_MON
-	waitsfx
-	buttonsound
-	givepoke TOTODILE, PLAIN_FORM, 5
+	scall GetTotodile
 	closetext
 	setevent EVENT_GOT_A_POKEMON_FROM_SPRUCE
 	jump LighthouseGetStarterScene_part2
@@ -252,6 +222,63 @@ LighthousePokeMenu:
 	yesorno
 	iffalse DidntChooseStarterScript
 	setevent EVENT_GOT_CHIKORITA_FROM_SPRUCE
+	scall GetChikorita
+	closetext
+	setevent EVENT_GOT_A_POKEMON_FROM_SPRUCE
+	jump LighthouseGetStarterScene_part2
+	end
+	
+GetCharmander:
+	waitsfx
+	pokenamemem CHARMANDER, $0
+	writetext ReceivedStarterText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	waitbutton
+	givepoke CHARMANDER, PLAIN_FORM, 5
+	end
+	
+GetSquirtle:
+	waitsfx
+	pokenamemem SQUIRTLE, $0
+	writetext ReceivedStarterText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	buttonsound
+	givepoke SQUIRTLE, PLAIN_FORM, 5
+	end
+	
+GetBulbasaur:
+	waitsfx
+	pokenamemem BULBASAUR, $0
+	writetext ReceivedStarterText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	buttonsound
+	givepoke BULBASAUR, PLAIN_FORM, 5
+	end
+	
+GetCyndaquil:
+	waitsfx
+	pokenamemem CYNDAQUIL, $0
+	writetext ReceivedStarterText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	buttonsound
+	givepoke CYNDAQUIL, PLAIN_FORM, 5
+	end
+	
+GetTotodile:
+	waitsfx
+	pokenamemem TOTODILE, $0
+	writetext ReceivedStarterText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	buttonsound
+	givepoke TOTODILE, PLAIN_FORM, 5
+	end
+	
+GetChikorita:
 	waitsfx
 	pokenamemem CHIKORITA, $0
 	writetext ReceivedStarterText
@@ -259,9 +286,6 @@ LighthousePokeMenu:
 	waitsfx
 	buttonsound
 	givepoke CHIKORITA, PLAIN_FORM, 5
-	closetext
-	setevent EVENT_GOT_A_POKEMON_FROM_SPRUCE
-	jump LighthouseGetStarterScene_part2
 	end
 	
 LighthousePokemonMenuData:
@@ -663,6 +687,11 @@ PostLeagueAbner:
 	farwritetext StdBlankText
 	pause 6
 	writetext PostLeagueAnywayText
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+	scall AbnerPickUpNoRoomRewards
+	writetext PostLeagueAbnerCheckDexText2
 	jump .check_dex
 .skip_keyring
 	writetext PostLeagueAbnerCheckDexText
@@ -670,8 +699,7 @@ PostLeagueAbner:
 	buttonsound
 	farwritetext StdBlankText
 	pause 6
-	special ProfOaksPCBoot
-	waitbutton
+	scall AbnerRateDex
 	closetext
 	end
 .explain_check_dex_first_time
@@ -715,16 +743,22 @@ PostLeagueAbnerCheckDexText:
 	para "Let me have a"
 	line "look at your"
 	cont "#DEX."
+	
+	para "Hmm…"
+	done
+	
+PostLeagueAbnerCheckDexText2:	
+	text "Let me have a"
+	line "look at your"
+	cont "#DEX."
+	
+	para "Hmm…"
 	done
 	
 PostLeagueAnywayText:
 	text "…"
 	
 	para "Anyway…"
-	
-	para "Let me have a"
-	line "look at your"
-	cont "#DEX."
 	done
 	
 PostLeagueAbnerOhYesText:
@@ -881,6 +915,403 @@ LighthouseKid2:
 	spriteface LIGHTHOUSE_KID2_2, LEFT
 	closetext
 	end
+	
+AbnerRateDexAsm:
+	farcall Rate
+	ret
+	
+AbnerPickUpNoRoomRewards:
+	checkevent EVENT_NO_ROOM_FOR_DEX_REWARD_1
+	iftrue .get_reward_1
+	checkevent EVENT_NO_ROOM_FOR_DEX_REWARD_3
+	iffalse .end
+;.get_reward_3
+	writetext AbnerRewardFromLastTimeText
+	waitbutton
+.return
+	checkcode VAR_PARTYCOUNT
+	ifnotequal PARTY_LENGTH, .skip_box_check1
+	callasm DexMilestoneCheckPCSpace
+	iffalse .no_room
+.skip_box_check1
+	changetextboxspeaker
+	farwritetext StdBlankText
+	pause 6
+	scall GetDexReward3
+	changetextboxspeaker TEXTBOX_ABNER
+	writetext AbnerExplainRewardText3
+	clearevent EVENT_NO_ROOM_FOR_DEX_REWARD_3
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+.end
+	end
+.get_reward_1
+	writetext AbnerRewardFromLastTimeText
+	waitbutton
+	checkcode VAR_PARTYCOUNT
+	ifnotequal PARTY_LENGTH, .skip_box_check2
+	callasm DexMilestoneCheckPCSpace
+	iffalse .no_room
+.skip_box_check2
+	changetextboxspeaker
+	farwritetext StdBlankText
+	pause 6
+	scall GetDexReward1
+	changetextboxspeaker TEXTBOX_ABNER
+	writetext AbnerExplainRewardText1
+	clearevent EVENT_NO_ROOM_FOR_DEX_REWARD_1
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+	checkevent EVENT_NO_ROOM_FOR_DEX_REWARD_3
+	iffalse .end
+	writetext AbnerOtherRewardText
+	waitbutton
+	jump .return
+.no_room
+	farwritetext StdBlankText
+	pause 6
+	writetext AbnerExplainRewardNoRoomText2
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+	end
+
+	
+AbnerRateDex:
+	callasm AbnerRateDexAsm
+	if_equal 1, .rate1	;0-9
+	if_equal 2, .rate2	;10-24
+	if_equal 3, .rate3	;25-49
+	if_equal 4, .rate4	;50-99
+	if_equal 5, .rate5	;100-149
+	if_equal 6, .rate6	;150-199
+	if_equal 7, .rate7	;200-249
+	if_equal 8, .rate8	;250-252
+;.perfect
+	scall CheckDexMilestone4
+	scall CheckDexMilestone3
+	scall CheckDexMilestone2
+	scall CheckDexMilestone1
+	farwritetext _OakRating09
+	waitbutton
+	special Diploma
+	writetext AbnerExplainDiplomaText
+	waitbutton
+	endtext
+.rate1
+	farwritetext _OakRating01
+	waitbutton
+	endtext
+.rate2
+	farwritetext _OakRating02
+	waitbutton
+	endtext
+.rate3
+	farwritetext _OakRating03
+	waitbutton
+	endtext
+.rate4
+	farwritetext _OakRating04
+	scall CheckDexMilestone1
+	waitbutton
+	endtext
+.rate5
+	farwritetext _OakRating05
+	scall CheckDexMilestone2
+	scall CheckDexMilestone1
+	waitbutton
+	endtext
+.rate6
+	farwritetext _OakRating06
+	scall CheckDexMilestone3
+	scall CheckDexMilestone2
+	scall CheckDexMilestone1
+	waitbutton
+	endtext
+.rate7
+	farwritetext _OakRating07
+	scall CheckDexMilestone4
+	scall CheckDexMilestone3
+	scall CheckDexMilestone2
+	scall CheckDexMilestone1
+	waitbutton
+	endtext
+.rate8
+	farwritetext _OakRating08
+	scall CheckDexMilestone4
+	scall CheckDexMilestone3
+	scall CheckDexMilestone2
+	scall CheckDexMilestone1
+	waitbutton
+	endtext
+	
+CheckDexMilestone1:
+	checkevent EVENT_DEX_REWARD_1
+	iftrue .end
+	writetext AbnerDexRewardText
+	scall DexMilestoneReward1
+.end
+	end
+	
+CheckDexMilestone2:
+	checkevent EVENT_DEX_REWARD_2
+	iftrue .end
+	buttonsound
+	writetext AbnerDexRewardText
+	scall DexMilestoneReward2
+	checkevent EVENT_DEX_REWARD_1
+	iftrue .end
+	writetext AbnerNextRewardText
+	scall DexMilestoneReward1
+.end
+	end
+	
+CheckDexMilestone3:
+	checkevent EVENT_DEX_REWARD_3
+	iftrue .check2
+	buttonsound
+	writetext AbnerDexRewardText
+	scall DexMilestoneReward3
+.check2
+	checkevent EVENT_DEX_REWARD_2
+	iftrue .end
+	writetext AbnerNextRewardText
+	scall DexMilestoneReward2
+	checkevent EVENT_DEX_REWARD_1
+	iftrue .end
+	writetext AbnerNextRewardText
+	scall DexMilestoneReward1
+.end
+	end
+	
+CheckDexMilestone4:
+	checkevent EVENT_DEX_REWARD_4
+	iftrue .check3
+	buttonsound
+	writetext AbnerDexRewardText
+	scall DexMilestoneReward4
+.check3
+	checkevent EVENT_DEX_REWARD_3
+	iftrue .check2
+	writetext AbnerNextRewardText
+	scall DexMilestoneReward3
+.check2
+	checkevent EVENT_DEX_REWARD_2
+	iftrue .end
+	writetext AbnerNextRewardText
+	scall DexMilestoneReward2
+	checkevent EVENT_DEX_REWARD_1
+	iftrue .end
+	writetext AbnerNextRewardText
+	scall DexMilestoneReward1
+.end
+	end
+	
+DexMilestoneReward1:
+	setevent EVENT_DEX_REWARD_1
+	buttonsound
+	checkcode VAR_PARTYCOUNT
+	ifnotequal PARTY_LENGTH, .skip_box_check
+	callasm DexMilestoneCheckPCSpace
+	iffalse .no_room
+.skip_box_check
+	changetextboxspeaker
+	farwritetext StdBlankText
+	pause 6
+	scall GetDexReward1
+	changetextboxspeaker TEXTBOX_ABNER
+	writetext AbnerExplainRewardText1
+	waitbutton
+	end
+.no_room
+	farwritetext StdBlankText
+	pause 6
+	writetext AbnerExplainRewardNoRoomText
+	waitbutton
+	setevent EVENT_NO_ROOM_FOR_DEX_REWARD_1
+	end
+	
+DexMilestoneReward2:
+	setevent EVENT_DEX_REWARD_2
+	buttonsound
+	changetextboxspeaker
+	farwritetext StdBlankText
+	pause 6
+	verbosegiveitem EXP_CHARM
+	changetextboxspeaker TEXTBOX_ABNER
+	writetext AbnerExplainRewardText2
+	waitbutton
+	end
+	
+DexMilestoneReward3:
+	setevent EVENT_DEX_REWARD_3
+	buttonsound
+	checkcode VAR_PARTYCOUNT
+	ifnotequal PARTY_LENGTH, .skip_box_check
+	callasm DexMilestoneCheckPCSpace
+	iffalse .no_room
+.skip_box_check
+	changetextboxspeaker
+	farwritetext StdBlankText
+	pause 6
+	scall GetDexReward3
+	changetextboxspeaker TEXTBOX_ABNER
+	writetext AbnerExplainRewardText3
+	waitbutton
+	end
+.no_room
+	farwritetext StdBlankText
+	pause 6
+	writetext AbnerExplainRewardNoRoomText
+	waitbutton
+	setevent EVENT_NO_ROOM_FOR_DEX_REWARD_3
+	end
+	
+DexMilestoneReward4:
+	setevent EVENT_DEX_REWARD_4
+	buttonsound
+	changetextboxspeaker
+	farwritetext StdBlankText
+	pause 6
+	verbosegiveitem SHINY_CHARM
+	changetextboxspeaker TEXTBOX_ABNER
+	writetext AbnerExplainRewardText4
+	waitbutton
+	end
+	
+DexMilestoneCheckPCSpace:
+	ld a, BANK(sBoxCount)
+	call GetSRAMBank
+	ld a, [sBoxCount]
+	cp MONS_PER_BOX
+	call CloseSRAM
+	ld a, 0
+	jr z, .finish
+	ld a, 1
+.finish
+	ld [wScriptVar], a
+	ret
+	
+GetDexReward1:
+	checkscene
+	ifequal VENUSAUR, GetCharmander
+	ifequal BLASTOISE, GetBulbasaur
+	ifequal CHARIZARD, GetSquirtle
+	ifequal MEGANIUM, GetCyndaquil
+	ifequal FERALIGATR, GetChikorita
+	ifequal TYPHLOSION, GetTotodile
+	end
+	
+GetDexReward3:
+	checkscene
+	ifequal VENUSAUR, GetChikorita
+	ifequal BLASTOISE, GetTotodile
+	ifequal CHARIZARD, GetCyndaquil
+	ifequal MEGANIUM, GetBulbasaur
+	ifequal FERALIGATR, GetSquirtle
+	ifequal TYPHLOSION, GetCharmander
+	end
+	
+AbnerRewardFromLastTimeText:
+	text "I still have your"
+	line "reward from last"
+	cont "time."
+	done
+	
+AbnerOtherRewardText:
+	text "…And your other"
+	line "reward, too!"
+	done
+	
+AbnerExplainDiplomaText:
+	text "You can hang that"
+	line "certificate in"
+	cont "your room."
+	
+	para "You should be"
+	line "proud of your"
+	cont "accomplishment."
+	
+	para "You are a true"
+	line "#MON master!"
+	done
+	
+AbnerExplainRewardNoRoomText:
+	text "But…"
+	
+	para "You have no room"
+	line "in your PC Box"
+	cont "for this #MON…"
+	
+	para "I'll hold onto it"
+	line "until you can make"
+	cont "some space."
+	done
+	
+AbnerExplainRewardNoRoomText2:
+	text "You still don't"
+	line "have room in your"
+	cont "PC Box for your"
+	cont "reward…"
+	
+	para "I'll hold onto it"
+	line "until you can make"
+	cont "some space."
+	done
+	
+AbnerNextRewardText:
+	text "<WAIT_S>Oh!<WAIT_S> You've done"
+	line "enough for another"
+	cont "reward!"
+	done
+	
+AbnerDexRewardText:
+	text "You've done enough"
+	line "for a reward!"
+	done
+	
+AbnerExplainRewardText1:
+	text "It's one of the"
+	line "#MON the PROF."
+	cont "sent for you kids"
+	cont "to pick from."
+	
+	para "Take good care of"
+	line "it!"
+	done
+	
+AbnerExplainRewardText2:
+	text "That charm will"
+	line "boost the amount"
+	cont "EXP. POINTS you"
+	cont "earn in battle!"
+	
+	para "You can turn its"
+	line "effect off and on"
+	cont "from your PACK."
+	done
+	
+AbnerExplainRewardText3:
+	text "It's the other"
+	line "#MON the PROF."
+	cont "sent."
+	
+	para "Take good care of"
+	line "it!"
+	done
+	
+AbnerExplainRewardText4:
+	text "That charm will"
+	line "boost the chance"
+	cont "of encountering a"
+	cont "SHINY #MON!"
+	
+	para "You can turn its"
+	line "effect off and on"
+	cont "from your PACK."
+	done
 	
 Movement_EnterLighthouse:
 	step_up

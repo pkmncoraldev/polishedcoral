@@ -76,8 +76,6 @@ PlayerHouse1FRivalStarter:
 	closetext
 	setevent EVENT_PLAYER_HOUSE_POKEBALL
 	clearevent EVENT_MOM_TALKS_ABOUT_RIVAL_STARTER
-	setevent EVENT_TALK_TO_ABNER_ABOUT_DEX
-	callasm SetUpAbnerDexStepsAsm
 	end
 .PartyFull
 	jumptext PlayerHouse1FPartyFullText
@@ -139,6 +137,8 @@ SunsetMomStopsYouPostLeague:
 	applymovement PLAYERHOUSE1F_MOM1, SunsetMomStopsYouReturn
 	playmapmusic
 	setevent EVENT_MOM_TALKS_ABOUT_RIVAL_STARTER
+	setevent EVENT_TALK_TO_ABNER_ABOUT_DEX
+	callasm SetUpAbnerDexStepsAsm
 	dotrigger $1
 	end
 	

@@ -126,11 +126,29 @@ SpruceLabSpruce:
 	warpcheck
 	end
 .alreadytalked
+	checkevent EVENT_BEAT_LEAGUE
+	iftrue .beat_league
 	checkevent EVENT_SNARE_ASLEEP
 	iftrue .snare_asleep
+	checkevent EVENT_GOT_HM08_ROCK_CLIMB
+	iftrue .got_rock_climb
 	jumptextfaceplayer TEXTBOX_SPRUCE, SpruceLabSpruceText18
 .snare_asleep
 	jumptextfaceplayer TEXTBOX_SPRUCE, SpruceLabSpruceText8
+.beat_league
+	checkevent EVENT_ABNER_CAN_CHECK_DEX
+	iffalse .talk_about_abner_dex
+.got_rock_climb
+	jumptextfaceplayer TEXTBOX_SPRUCE, SpruceLabSpruceText9
+.talk_about_abner_dex
+	checkevent EVENT_SPRUCE_CALLED_ABOUT_ABNER_DEX_STUFF_MORE_WORDS
+	iftrue .rexplain_abner_dex
+	setevent EVENT_SPRUCE_CALLED_ABOUT_ABNER_DEX_STUFF_MORE_WORDS
+	callasm ClearAbnerDexStepsAsm
+	specialphonecall SPECIALCALL_NONE
+	jumptextfaceplayer TEXTBOX_SPRUCE, SpruceLabSpruceText19
+.rexplain_abner_dex
+	jumptextfaceplayer TEXTBOX_SPRUCE, SpruceLabSpruceText20
 .tryorbagain
 	faceplayer
 	opentext TEXTBOX_SPRUCE
@@ -178,6 +196,13 @@ SpruceLabSpruce:
 	waitbutton
 	closetext
 	end
+	
+ClearAbnerDexStepsAsm:
+	ld a, $ff
+	ld [wBikeUpgradeSteps], a
+	ld a, $ff
+	ld [wBikeUpgradeSteps + 1], a
+	ret
 	
 SpruceLabComeBackInside:
 	setevent EVENT_ISLAND_BOATMAN
@@ -459,14 +484,13 @@ SpruceLabSpruceText8:
 	done
 	
 SpruceLabSpruceText9:
-	text "Feel free to"
-	line "return any time"
-	cont "you want your"
-	cont "#DEX reviewed."
-
-	para "Good luck on the"
-	line "rest of your"
-	cont "adventure."
+	text "Hello, <PLAYER>."
+	
+	para "What brings you"
+	line "by today?"
+	
+	para "Make yourself at"
+	line "home."
 	done
 	
 SpruceLabSpruceText10:
@@ -648,6 +672,56 @@ SpruceLabSpruceText18:
 	cont "sound actually"
 	cont "makes them MORE"
 	cont "sleepy!"
+	done
+	
+SpruceLabSpruceText19:
+	text "<PLAYER>!"
+	
+	para "Congratulations!"
+	
+	para "I was in the crowd"
+	line "cheering you on."
+	
+	para "To think one of"
+	line "you children would"
+	cont "be the next ONWA"
+	cont "LEAGUE CHAMPION!"
+	
+	para "Anyway, I know"
+	line "you're probably"
+	cont "busy, so I won't"
+	cont "keep you long."
+	
+	para "You remember old"
+	line "CAP'N ABNER, yes?"
+	
+	para "He should be at"
+	line "the lighthouse"
+	cont "where you got your"
+	cont "first #MON."
+	
+	para "Could you please"
+	line "pay him a visit"
+	cont "when you can?"
+	
+	para "I believe he has"
+	line "a favor to ask"
+	cont "you."
+	done
+	
+SpruceLabSpruceText20:
+	text "Please pay ABNER"
+	line "a visit when you"
+	cont "can."
+	
+	para "Surely you know"
+	line "where the light-"
+	cont "house is."
+	
+	para "It's just EAST"
+	line "of SUNSET BAY."
+	
+	para "Hurry along."
 	done
 	
 GiveMunchDollText:

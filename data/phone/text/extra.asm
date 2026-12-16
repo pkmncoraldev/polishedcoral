@@ -1,30 +1,45 @@
 AbnerStartDexText:
-	text "Hello, is this"
-	line "<PLAYER>?"
+	text "<PLAYER>!"
 	
-	para "Ah, good."
+	para "Congratulations!"
 	
-	para "I got your number"
-	line "from PROF. SPRUCE."
+	para "I was in the crowd"
+	line "cheering you on."
 	
-	para "I hope you don't"
-	line "mind."
+	para "To think one of"
+	line "you children would"
+	cont "be the next ONWA"
+	cont "LEAGUE CHAMPION!"
 	
-	para "Anyway, could you"
-	line "come see me at"
-	cont "the lighthouse?"
+	para "Anyway, I know"
+	line "you're probably"
+	cont "busy, so I won't"
+	cont "keep you long."
 	
-	para "I have something"
-	line "I need to speak"
-	cont "to you about."
+	para "You remember old"
+	line "CAP'N ABNER, yes?"
+	
+	para "He should be at"
+	line "the lighthouse"
+	cont "where you got your"
+	cont "first #MON."
+	
+	para "Could you please"
+	line "pay him a visit"
+	cont "when you can?"
+	
+	para "I believe he has"
+	line "a favor to ask"
+	cont "you."
 	prompt
 	
 AbnerStartDexText2:
 	text "Hello again,"
 	line "<PLAYER>."
 	
-	para "Please come see"
-	line "me when you can."
+	para "Please pay ABNER"
+	line "a visit when you"
+	cont "can."
 	
 	para "Surely you know"
 	line "where the light-"

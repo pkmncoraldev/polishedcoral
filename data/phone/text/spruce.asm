@@ -3,20 +3,6 @@ SprucePhoneNormalText:
 	
 	para "How are your"
 	line "travels?"
-	
-	para "While I have you,"
-	line "would you like to"
-	
-	para "have your #DEX"
-	line "progress reviewed?"
-	prompt
-	
-SprucePhoneNormalText2:
-	text "Feel free to"
-	line "call whenever"
-	
-	para "you want your"
-	line "#DEX reviewed."
 
 	para "Good luck on the"
 	line "rest of your"

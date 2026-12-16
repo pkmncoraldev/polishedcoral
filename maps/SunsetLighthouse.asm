@@ -664,8 +664,6 @@ LighthouseGetStarterScene_part2:
 	end	
 	
 PostLeagueAbner:
-	checkevent EVENT_TALK_TO_ABNER_ABOUT_DEX
-	iffalse .wow_you_really_made_me_add_this_backup_text_huh
 	faceplayer
 	opentext TEXTBOX_ABNER
 	checkevent EVENT_ABNER_CAN_CHECK_DEX
@@ -704,13 +702,7 @@ PostLeagueAbner:
 	end
 .explain_check_dex_first_time
 	setevent EVENT_ABNER_CAN_CHECK_DEX
-	checkevent EVENT_HAVE_ABNERS_NUMBER
-	iftrue .abner_called
-	writetext PostLeagueAbnerExplainCheckDexNotCalledText
-	jump .cont_explain_check_dex_first_time
-.abner_called
-	writetext PostLeagueAbnerExplainCheckDexCalledText
-.cont_explain_check_dex_first_time
+	writetext PostLeagueAbnerExplainCheckDexText0
 	buttonsound
 	farwritetext StdBlankText
 	pause 6
@@ -729,13 +721,6 @@ PostLeagueAbner:
 .explain_check_dex_first_time_end
 	waitbutton
 	endtext
-.wow_you_really_made_me_add_this_backup_text_huh
-	jumptextfaceplayer TEXTBOX_ABNER, LighthouseAbnerPostLeagueBackupText
-	
-LighthouseAbnerPostLeagueBackupText:
-	text "Congrats on your"
-	line "win, <PLAYER>!"
-	done
 	
 PostLeagueAbnerCheckDexText:
 	text "<PLAYER>!"
@@ -768,14 +753,9 @@ PostLeagueAbnerOhYesText:
 	line "while I have you…"
 	done
 	
-PostLeagueAbnerExplainCheckDexCalledText:
+PostLeagueAbnerExplainCheckDexText0:
 	text "Ah, <PLAYER>.<WAIT_S>"
 	line "Thanks for coming."
-	done
-	
-PostLeagueAbnerExplainCheckDexNotCalledText:
-	text "Ah, <PLAYER>.<WAIT_S>"
-	line "Perfect timing!"
 	done
 	
 PostLeagueAbnerExplainCheckDexText:
@@ -827,10 +807,6 @@ LighthouseAbner:
 	setevent EVENT_TALKED_TO_ABNER_ABOUT_ELEVATOR
 	faceplayer
 	opentext TEXTBOX_ABNER
-	writetext PostLeagueAbnerExplainCheckDexNotCalledText
-	buttonsound
-	farwritetext StdBlankText
-	pause 6
 	writetext LighthouseAbnerBeenToHouseText
 	scall LighthouseAbnerKeyring
 	end
@@ -850,8 +826,6 @@ LighthouseAbner:
 	setevent EVENT_SHOWED_LOST_KEYRING
 	jumptextfaceplayer TEXTBOX_ABNER, LighthouseAbnerKeyRingText
 .skip_keyring
-	checkevent EVENT_BEAT_LEAGUE
-	iftrue PostLeagueAbner
 	jumptextfaceplayer TEXTBOX_ABNER, LighthouseAbnerText
 	
 LighthouseAbnerKeyring:

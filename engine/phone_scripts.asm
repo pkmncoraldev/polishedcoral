@@ -143,21 +143,6 @@ WendyPhoneScript:
 .ride_repeat
 	farwritetext WendyPhoneText2Repeat
 	end
-AbnerPhoneScript:
-	checkcode VAR_SPECIALPHONECALL
-	if_equal SPECIALCALL_ABNERSTARTSRATINGDEX, .abner_start_dex
-	checkevent EVENT_TALK_TO_ABNER_ABOUT_DEX
-	iftrue .repeat_start_dex
-	end
-.repeat_start_dex
-	farwritetext AbnerStartDexText2
-	end
-.abner_start_dex
-	farwritetext AbnerStartDexText
-	specialphonecall SPECIALCALL_NONE
-	addcellnum PHONE_ABNER
-	setevent EVENT_HAVE_ABNERS_NUMBER
-	end
 	
 AutoPhoneScript:
 	checkcode VAR_SPECIALPHONECALL
@@ -304,6 +289,7 @@ MomPhoneScript: ; 0xbceaa
 
 SprucePhoneScript: ; 0xbd081
 	checkcode VAR_SPECIALPHONECALL
+	if_equal SPECIALCALL_ABNERSTARTSRATINGDEX, .abner_start_dex
 	if_equal SPECIALCALL_SPRUCEICETEMPLECALL, .icetemple
 	if_equal SPECIALCALL_GAVEANCIENTBALL, .ancientball
 	if_equal SPECIALCALL_SPRUCECALLABOUTBIRD, .bird
@@ -315,6 +301,9 @@ SprucePhoneScript: ; 0xbd081
 	
 	checkevent EVENT_SPRUCE_CAN_RECALL_ABOUT_ANCIENTBALL
 	iftrue .ancientball
+	
+	checkevent EVENT_TALK_TO_ABNER_ABOUT_DEX
+	iftrue .repeat_start_dex
 	
 	checkevent EVENT_POST_8_BADGE_PRE_LEAGUE_CALLS
 	iftrue .all_badges
@@ -339,8 +328,14 @@ SprucePhoneScript: ; 0xbd081
 
 .normal
 	farwritetext SprucePhoneNormalText
-	special ProfOaksPCBoot
-	farwritetext SprucePhoneNormalText2
+	end
+.abner_start_dex
+	farwritetext AbnerStartDexText
+	specialphonecall SPECIALCALL_NONE
+	setevent EVENT_SPRUCE_CALLED_ABOUT_ABNER_DEX_STUFF_MORE_WORDS
+	end
+.repeat_start_dex
+	farwritetext AbnerStartDexText2
 	end
 .cometoisland
 	farwritetext SprucePhoneComeToIslandText

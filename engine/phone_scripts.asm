@@ -335,6 +335,8 @@ SprucePhoneScript: ; 0xbd081
 	setevent EVENT_SPRUCE_CALLED_ABOUT_ABNER_DEX_STUFF_MORE_WORDS
 	end
 .repeat_start_dex
+	checkevent EVENT_ABNER_CAN_CHECK_DEX
+	iftrue .normal
 	farwritetext AbnerStartDexText2
 	end
 .cometoisland

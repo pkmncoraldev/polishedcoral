@@ -702,10 +702,9 @@ PostLeagueAbner:
 	end
 .explain_check_dex_first_time
 	setevent EVENT_ABNER_CAN_CHECK_DEX
-	writetext PostLeagueAbnerExplainCheckDexText0
-	buttonsound
-	farwritetext StdBlankText
-	pause 6
+	setevent EVENT_SPRUCE_CALLED_ABOUT_ABNER_DEX_STUFF_MORE_WORDS
+	callasm ClearAbnerDexStepsAsm
+	specialphonecall SPECIALCALL_NONE
 	writetext PostLeagueAbnerExplainCheckDexText
 	checkevent EVENT_TALKED_TO_ABNER_ABOUT_ELEVATOR
 	iftrue .explain_check_dex_first_time_end
@@ -721,6 +720,13 @@ PostLeagueAbner:
 .explain_check_dex_first_time_end
 	waitbutton
 	endtext
+	
+ClearAbnerDexStepsAsm2:
+	ld a, $ff
+	ld [wBikeUpgradeSteps], a
+	ld a, $ff
+	ld [wBikeUpgradeSteps + 1], a
+	ret
 	
 PostLeagueAbnerCheckDexText:
 	text "<PLAYER>!"
@@ -753,13 +759,11 @@ PostLeagueAbnerOhYesText:
 	line "while I have you…"
 	done
 	
-PostLeagueAbnerExplainCheckDexText0:
+PostLeagueAbnerExplainCheckDexText:
 	text "Ah, <PLAYER>.<WAIT_S>"
 	line "Thanks for coming."
-	done
 	
-PostLeagueAbnerExplainCheckDexText:
-	text "Now that you're"
+	para "Now that you're"
 	line "the #MON LEAGUE"
 	cont "CHAMPION,"
 	

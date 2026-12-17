@@ -750,7 +750,7 @@ AndrePic:                 INCBIN "gfx/trainers/andre.2bpp.lz"
 KogaPic:
 BrunoPic:
 KarenPic:
-ChampionPic:
+ChampionPic:              INCBIN "gfx/trainers/champion.2bpp.lz"
 RivalPic:                 INCBIN "gfx/trainers/rival.2bpp.lz"
 RivalSPic:                INCBIN "gfx/trainers/rival_s.2bpp.lz"
 YoungsterPic:             INCBIN "gfx/trainers/youngster.2bpp.lz"

@@ -308,7 +308,7 @@ ChampionGroup:
 ; ================
 
 	; CHAMPION
-	db "UNUSED@"
+	db "ANDRE@"
 	db TRAINERTYPE_NORMAL
 	; party
 	db 1, BULBASAUR

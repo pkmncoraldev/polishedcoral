@@ -219,6 +219,7 @@
 	const SPRITE_MANNEQUIN
 	const SPRITE_RUSS
 	const SPRITE_MISC_PALM
+	const SPRITE_ANDRE
 	
 	const_def $ed
 DEF SPRITE_POKEMON EQU const_value

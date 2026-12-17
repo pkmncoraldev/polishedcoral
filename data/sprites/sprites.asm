@@ -223,6 +223,7 @@ SpriteHeaders:
 	overworld_sprite MannequinSpriteGFX, STANDING_SPRITE, PAL_OW_BROWN
 	overworld_sprite RussSpriteGFX, WALKING_SPRITE, PAL_OW_BROWN
 	overworld_sprite MiscPalmSpriteGFX, STANDING_SPRITE, PAL_OW_SILVER
+	overworld_sprite AndreSpriteGFX, WALKING_SPRITE, PAL_OW_BROWN
 
 SpriteHeadersPlayers:
 	overworld_sprite CorySpriteGFX, WALKING_SPRITE, PAL_OW_RED

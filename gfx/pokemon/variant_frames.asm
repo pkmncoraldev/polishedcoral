@@ -43,6 +43,10 @@ Marowak_AFrames: INCLUDE "gfx/pokemon/marowak_a/frames.asm"
 GyaradossFrames:
 GyaradosFrames:  INCLUDE "gfx/pokemon/gyarados/frames.asm"
 
+DragonitesFrames:
+DragoniteFrames:  INCLUDE "gfx/pokemon/dragonite/frames.asm"
+Dragonite_DarkFrames:  INCLUDE "gfx/pokemon/dragonite/dark/frames.asm"
+
 SunflorasFrames:
 SunfloraFrames:  INCLUDE "gfx/pokemon/sunflora/frames.asm"
 Sunflora_SFrames: INCLUDE "gfx/pokemon/sunflora_s/frames.asm"

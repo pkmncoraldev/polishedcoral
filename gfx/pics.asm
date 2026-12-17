@@ -473,6 +473,7 @@ MagikarpBackpic:          INCBIN "gfx/pokemon/magikarp/back.2bpp.lz"
 GyaradosFrontpic:         INCBIN "gfx/pokemon/gyarados/front.2bpp.lz"
 GyaradosBackpic:          INCBIN "gfx/pokemon/gyarados/back.2bpp.lz"
 Gyarados_RGFrontpic:      INCBIN "gfx/pokemon/gyarados_rg/front.2bpp.lz"
+Dragonite_DarkFrontpic:   INCBIN "gfx/pokemon/dragonite/dark/front.2bpp.lz"
 
 SECTION "Pokemon Pics 41", ROMX
 

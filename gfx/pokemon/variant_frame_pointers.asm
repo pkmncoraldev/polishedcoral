@@ -48,6 +48,10 @@ GyaradosFramesPointers:
 	dw GyaradosFrames
 	dw Pidgey_RGFrames
 	
+DragoniteFramesPointers:
+	dw DragoniteFrames
+	dw Dragonite_DarkFrames
+	
 SunfloraFramesPointers:
 	dw SunfloraFrames
 	dw Sunflora_SFrames

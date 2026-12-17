@@ -31,6 +31,9 @@ Marowak_ABitmasks: INCLUDE "gfx/pokemon/marowak_a/bitmask.asm"
 
 GyaradosBitmasks:  INCLUDE "gfx/pokemon/gyarados/bitmask.asm"
 
+DragoniteBitmasks:  INCLUDE "gfx/pokemon/dragonite/bitmask.asm"
+Dragonite_DarkBitmasks:  INCLUDE "gfx/pokemon/dragonite/dark/bitmask.asm"
+
 SunfloraBitmasks:  INCLUDE "gfx/pokemon/sunflora/bitmask.asm"
 Sunflora_SBitmasks: INCLUDE "gfx/pokemon/sunflora_s/bitmask.asm"
 Sunflora_IntroBitmasks: INCLUDE "gfx/pokemon/sunflora_s/intro_bitmask.asm"

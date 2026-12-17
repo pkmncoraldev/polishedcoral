@@ -48,6 +48,10 @@ GyaradosBitmasksPointers:
 	dw GyaradosBitmasks
 	dw Pidgey_RGBitmasks
 	
+DragoniteBitmasksPointers:
+	dw DragoniteBitmasks
+	dw Dragonite_DarkBitmasks
+	
 SunfloraBitmasksPointers:
 	dw SunfloraBitmasks
 	dw Sunflora_SBitmasks

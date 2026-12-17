@@ -11,6 +11,7 @@ VariantPicPointerTable:
 	dbba EXEGGUTOR, ExeggutorPicPointers
 	dbba MAROWAK, MarowakPicPointers
 	dbba GYARADOS, GyaradosPicPointers
+	dbba DRAGONITE, DragonitePicPointers
 	dbba SUNFLORA, SunfloraPicPointers
 	dbba WOOPER, WooperPicPointers
 	dbba CORSOLA, CorsolaPicPointers

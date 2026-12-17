@@ -94,7 +94,7 @@ FramesPointers:
 	dw MoltresFrames
 	dw DratiniFrames
 	dw DragonairFrames
-	dw DragoniteFrames
+	dw -1 ; see  DragoniteFramesPointers
 	dw ChikoritaFrames
 	dw BayleefFrames
 	dw MeganiumFrames

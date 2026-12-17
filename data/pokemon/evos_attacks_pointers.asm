@@ -273,6 +273,7 @@ EvosAttacksPointers:: ; 0x425b1
 	dw Exeggutor_RGEvosAttacks
 	dw Marowak_AEvosAttacks
 	dw Gyarados_RGEvosAttacks
+	dw Dragonite_DarkEvosAttacks
 	dw SunfloraEvosAttacks
 	dw SunfloraEvosAttacks
 	dw Wooper_PEvosAttacks

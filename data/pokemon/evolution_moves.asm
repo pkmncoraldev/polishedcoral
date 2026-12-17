@@ -269,6 +269,7 @@ EvolutionMoves::
 	db NO_MOVE                              ; EXEGGUTOR_RG
 	db FLAME_CHARGE	                        ; MAROWAK_A
 	db NO_MOVE                              ; GYARADOS_RG
+	db NO_MOVE                              ; DRAGONITE_DARK
 	db NO_MOVE                              ; SUNFLORA_S
 	db NO_MOVE                              ; SUNFLORA_S
 	db NO_MOVE                              ; WOOPER_P

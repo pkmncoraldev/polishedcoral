@@ -74,6 +74,12 @@ GyaradosPicPointers::
 	dba Gyarados_RGFrontpic
 	dba GyaradosBackpic
 	
+DragonitePicPointers::
+	dba DragoniteFrontpic
+	dba DragoniteBackpic
+	dba Dragonite_DarkFrontpic
+	dba DragoniteBackpic
+	
 SunfloraPicPointers::
 	dba SunfloraFrontpic
 	dba SunfloraBackpic

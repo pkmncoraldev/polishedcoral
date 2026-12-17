@@ -48,6 +48,10 @@ GyaradosAnimationExtraPointers:
 	dw GyaradosAnimationExtra
 	dw Pidgey_RGAnimationExtra
 	
+DragoniteAnimationExtraPointers:
+	dw DragoniteAnimationExtra
+	dw Dragonite_DarkAnimationExtra
+	
 SunfloraAnimationExtraPointers:
 	dw SunfloraAnimationExtra
 	dw Sunflora_SAnimationExtra

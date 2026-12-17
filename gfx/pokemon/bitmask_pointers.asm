@@ -94,7 +94,7 @@ BitmasksPointers:
 	dw MoltresBitmasks
 	dw DratiniBitmasks
 	dw DragonairBitmasks
-	dw DragoniteBitmasks
+	dw -1 ; see  DragoniteBitmasksPointers
 	dw ChikoritaBitmasks
 	dw BayleefBitmasks
 	dw MeganiumBitmasks

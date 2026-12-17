@@ -94,7 +94,7 @@ AnimationPointers:
 	dw MoltresAnimation
 	dw DratiniAnimation
 	dw DragonairAnimation
-	dw DragoniteAnimation
+	dw -1 ; see  DragoniteAnimationPointers
 	dw ChikoritaAnimation
 	dw BayleefAnimation
 	dw MeganiumAnimation

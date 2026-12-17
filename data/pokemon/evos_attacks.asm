@@ -4532,3 +4532,10 @@ Gyarados_RGEvosAttacks:
 	db 1, DRAGON_RAGE
 	db 1, BITE
 	db 0 ; no more level-up moves
+	
+Dragonite_DarkEvosAttacks::
+	db 0 ; no more evolutions
+	db 1, TACKLE_SCRATCH_POUND
+	db 1, LEER_TAIL_WHIP
+	db 7, QUICK_ATTACK
+	db 0 ; no more level-up moves

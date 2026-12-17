@@ -43,6 +43,10 @@ Marowak_AAnimation: INCLUDE "gfx/pokemon/marowak_a/anim0.asm"
 GyaradosAnimations:
 GyaradosAnimation:  INCLUDE "gfx/pokemon/gyarados/anim0.asm"
 
+DragoniteAnimations:
+DragoniteAnimation:  INCLUDE "gfx/pokemon/dragonite/anim0.asm"
+Dragonite_DarkAnimation:  INCLUDE "gfx/pokemon/dragonite/dark/anim0.asm"
+
 SunfloraAnimations:
 SunfloraAnimation:  INCLUDE "gfx/pokemon/sunflora/anim0.asm"
 Sunflora_SAnimation: INCLUDE "gfx/pokemon/sunflora_s/anim0.asm"

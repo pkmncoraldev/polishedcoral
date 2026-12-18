@@ -1669,7 +1669,7 @@ CalcPkmnStats: ; e167
 	ld a, [wBattleType]
 	cp BATTLETYPE_PORYGON
 	jr nz, .not_porygon
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 5
 	jr z, .boss_boost
 	jr .no_boss_boost

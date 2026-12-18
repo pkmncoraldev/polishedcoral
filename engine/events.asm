@@ -1603,6 +1603,8 @@ PorygonEncounterScript:
 	startbattle
 	if_equal $1, .lose
 	special FadeOutPalettes
+	special Special_FadeOutMusic
+	pause 10
 	setevent EVENT_DONE_PORYGON_ENCOUNTER
 	setevent EVENT_UNIQUE_ENCOUNTER_PORYGON_BOSS
 	setevent EVENT_DOUBLE_LANDMARK_SIGN

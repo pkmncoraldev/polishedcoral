@@ -308,7 +308,7 @@ PokeBallEffect: ; e8a2
 	jr .room_in_party
 
 .check_porygon
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 5
 	jr z, .not_porygon
 .porygon

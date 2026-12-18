@@ -1,13 +1,13 @@
 PorygonPreEncounterMon::
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	inc a
-	ld [wWalkingOnBridge], a
+	ld [wPorygonEncounterNumber], a
 	ld a, [wBattleType]
 	ld [wTileDown], a
 	xor a
 	ld [wBattleEnded], a
 	call WaitSFX
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 1
 	jr z, .first_or_last_time
 	cp 5
@@ -26,7 +26,7 @@ PorygonPreEncounterMon::
 PorygonPreEncounterMon2::
 	call LoadTileMapToTempTileMap	
 	
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 1
 	jr z, .first_or_last_time
 	cp 5
@@ -46,9 +46,9 @@ PorygonPreEncounterMon2::
 	jp DelayFrames
 	
 PorygonEncounter::
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	inc a
-	ld [wWalkingOnBridge], a
+	ld [wPorygonEncounterNumber], a
 	ld a, [wBattleType]
 	ld [wTileDown], a
 	xor a
@@ -72,7 +72,7 @@ PorygonEncounter2::
 	jp DelayFrames
 
 DeterminePorygonEncounterMon:
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 1
 	jr z, .mon2
 	cp 2

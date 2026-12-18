@@ -228,6 +228,9 @@ BattleAnimClearHud: ; cc1a1
 ; cc1bb
 
 BattleAnimRestoreHuds: ; cc1bb
+	ld a, [wPorygonEncounterNumber]
+	cp 69
+	ret z		;hardcoded to skip restoring hud during porygon's appearance animation
 	ld a, [wOpportunistActivated]
 	and a
 	ret nz

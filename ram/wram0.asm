@@ -653,7 +653,8 @@ wCalculatingEnemyStats::
 wHoldOffOnActivationAbilities::
 wBeakBlastSkipAbilityText::
 wOpportunistActivated:: ds 1
-	ds 2
+wPorygonEncounterNumber:: ds 1
+	ds 1
 wPlayerBanefulBunkerActive:: ds 1
 wEnemyBanefulBunkerActive:: ds 1
 wPlayerBeakBlastActive:: ds 1

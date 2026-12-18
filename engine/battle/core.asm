@@ -2249,7 +2249,7 @@ HandleEnemyMonFaint:
 	ret
 	
 .porygon
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 5
 	jr nz, .return
 	ld c, 5					;this area gets called as many times as I have extra encounters and idk why
@@ -2378,7 +2378,7 @@ UpdateBattleStateAndExperienceAfterEnemyFaint: ; 3ce01
 	ld a, [wTileDown]
 	cp BATTLETYPE_PORYGON
 	jr nz, .do_it
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 1
 	jr z, .skip
 	cp 2
@@ -2428,7 +2428,7 @@ GiveExperiencePointsAfterCatch:
 	ld a, [wBattleType]
 	cp BATTLETYPE_PORYGON
 	ret nz
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 5
 	ret z
 	cp 4
@@ -3677,7 +3677,7 @@ Function_SetEnemyPkmnAndSendOutAnimation: ; 3d7c7
 	call Call_PlayBattleAnim
 	jr .cont
 .porygon_encounter
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 5
 	jr z, .porygon
 	cp 2
@@ -3706,6 +3706,8 @@ Function_SetEnemyPkmnAndSendOutAnimation: ; 3d7c7
 	call ForcePlayBattleAnim
 	jr .cont
 .porygon
+	ld a, 69	; used for hard coded check to skip hud refresh during appearance animation
+	ld [wPorygonEncounterNumber], a
 	ld de, MUSIC_NONE
 	call PlayMusic
 	ld a, 1
@@ -3714,6 +3716,8 @@ Function_SetEnemyPkmnAndSendOutAnimation: ; 3d7c7
 	ld [wKickCounter], a
 	ld de, SHARPEN_HOWL_MEDITATE
 	call ForcePlayBattleAnim
+	ld a, 5	; restore encounter number back to porygon
+	ld [wPorygonEncounterNumber], a
 	ld de, MUSIC_WILD_BOSS_BATTLE
 	call PlayMusic
 	jr .return
@@ -5109,7 +5113,7 @@ endr
 	hlcoord 8, 1
 	ld [hl], a
 
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	and a
 	jr nz, .unknown_level
 	ld a, [wBattleType]
@@ -7817,7 +7821,7 @@ GiveExperiencePoints: ; 3ee3b
 	ld a, [wBattleType]
 	cp BATTLETYPE_PORYGON
 	jr nz, .not_porygon
-	ld a, [wWalkingOnBridge]
+	ld a, [wPorygonEncounterNumber]
 	cp 5
 	jr z, .legendary_boost
 	jr .not_legendary

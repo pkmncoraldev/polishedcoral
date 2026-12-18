@@ -80,7 +80,7 @@ DragonEncounter::
 	ld de, MUSIC_RIVAL_BATTLE_2
 	call PlayMusic
 	ld a, 1
-	ld [wWalkingOnBridge], a
+	ld [wPorygonEncounterNumber], a
 	farcall BattleAnimRestoreHuds
 	ld hl, DragonEncounterText4
 	call StdBattleTextBox

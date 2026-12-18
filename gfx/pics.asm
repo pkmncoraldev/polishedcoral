@@ -483,14 +483,6 @@ PelipperFrontpic:         INCBIN "gfx/pokemon/pelipper/front.2bpp.lz"
 PelipperBackpic:          INCBIN "gfx/pokemon/pelipper/back.2bpp.lz"
 ArticunoFrontpic:         INCBIN "gfx/pokemon/articuno/front.2bpp.lz"
 ArticunoBackpic:          INCBIN "gfx/pokemon/articuno/back.2bpp.lz"
-ZapdosFrontpic:           INCBIN "gfx/pokemon/zapdos/front.2bpp.lz"
-ZapdosBackpic:            INCBIN "gfx/pokemon/zapdos/back.2bpp.lz"
-MoltresFrontpic:          INCBIN "gfx/pokemon/moltres/front.2bpp.lz"
-MoltresBackpic:           INCBIN "gfx/pokemon/moltres/back.2bpp.lz"
-ShroomishFrontpic:        INCBIN "gfx/pokemon/shroomish/front.2bpp.lz"
-ShroomishBackpic:         INCBIN "gfx/pokemon/shroomish/back.2bpp.lz"
-BreloomFrontpic:          INCBIN "gfx/pokemon/breloom/front.2bpp.lz"
-BreloomBackpic:           INCBIN "gfx/pokemon/breloom/back.2bpp.lz"
 
 SECTION "Pokemon Pics 42", ROMX
 
@@ -502,12 +494,6 @@ AggronFrontpic:           INCBIN "gfx/pokemon/aggron/front.2bpp.lz"
 AggronBackpic:            INCBIN "gfx/pokemon/aggron/back.2bpp.lz"
 MedititeFrontpic:         INCBIN "gfx/pokemon/meditite/front.2bpp.lz"
 MedititeBackpic:          INCBIN "gfx/pokemon/meditite/back.2bpp.lz"
-MedichamFrontpic:         INCBIN "gfx/pokemon/medicham/front.2bpp.lz"
-MedichamBackpic:          INCBIN "gfx/pokemon/medicham/back.2bpp.lz"
-CarvanhaFrontpic:         INCBIN "gfx/pokemon/carvanha/front.2bpp.lz"
-CarvanhaBackpic:          INCBIN "gfx/pokemon/carvanha/back.2bpp.lz"
-SharpedoFrontpic:         INCBIN "gfx/pokemon/sharpedo/front.2bpp.lz"
-SharpedoBackpic:          INCBIN "gfx/pokemon/sharpedo/back.2bpp.lz"
 
 SECTION "Pokemon Pics 43", ROMX
 
@@ -585,8 +571,6 @@ MamoswineFrontpic:        INCBIN "gfx/pokemon/mamoswine/front.2bpp.lz"
 MamoswineBackpic:         INCBIN "gfx/pokemon/mamoswine/back.2bpp.lz"
 PorygonZFrontpic:         INCBIN "gfx/pokemon/porygon_z/front.2bpp.lz"
 PorygonZBackpic:          INCBIN "gfx/pokemon/porygon_z/back.2bpp.lz"
-GalladeFrontpic:       	  INCBIN "gfx/pokemon/gallade/front.2bpp.lz"
-GalladeBackpic:       	  INCBIN "gfx/pokemon/gallade/back.2bpp.lz"
 
 SECTION "Pokemon Pics 48", ROMX
 
@@ -632,14 +616,6 @@ TirtougaFrontpic:         INCBIN "gfx/pokemon/tirtouga/front.2bpp.lz"
 TirtougaBackpic:          INCBIN "gfx/pokemon/tirtouga/back.2bpp.lz"
 CarracostaFrontpic:       INCBIN "gfx/pokemon/carracosta/front.2bpp.lz"
 CarracostaBackpic:        INCBIN "gfx/pokemon/carracosta/back.2bpp.lz"
-ArchenFrontpic:           INCBIN "gfx/pokemon/archen/front.2bpp.lz"
-ArchenBackpic:            INCBIN "gfx/pokemon/archen/back.2bpp.lz"
-ArcheopsFrontpic:         INCBIN "gfx/pokemon/archeops/front.2bpp.lz"
-ArcheopsBackpic:          INCBIN "gfx/pokemon/archeops/back.2bpp.lz"
-MinccinoFrontpic:         INCBIN "gfx/pokemon/minccino/front.2bpp.lz"
-MinccinoBackpic:          INCBIN "gfx/pokemon/minccino/back.2bpp.lz"
-CinccinoFrontpic:         INCBIN "gfx/pokemon/cinccino/front.2bpp.lz"
-CinccinoBackpic:          INCBIN "gfx/pokemon/cinccino/back.2bpp.lz"
 
 SECTION "Pokemon Pics 51", ROMX
 
@@ -736,6 +712,37 @@ SlitherWingFrontpic:      INCBIN "gfx/pokemon/slither_wing/front.2bpp.lz"
 SlitherWingBackpic:       INCBIN "gfx/pokemon/slither_wing/back.2bpp.lz"
 EggPic:                   INCBIN "gfx/pokemon/egg/front.2bpp.lz"
 
+SECTION "Pokemon Pics 57", ROMX
+
+ZapdosFrontpic:           INCBIN "gfx/pokemon/zapdos/front.2bpp.lz"
+ZapdosBackpic:            INCBIN "gfx/pokemon/zapdos/back.2bpp.lz"
+MoltresFrontpic:          INCBIN "gfx/pokemon/moltres/front.2bpp.lz"
+MoltresBackpic:           INCBIN "gfx/pokemon/moltres/back.2bpp.lz"
+ShroomishFrontpic:        INCBIN "gfx/pokemon/shroomish/front.2bpp.lz"
+ShroomishBackpic:         INCBIN "gfx/pokemon/shroomish/back.2bpp.lz"
+BreloomFrontpic:          INCBIN "gfx/pokemon/breloom/front.2bpp.lz"
+BreloomBackpic:           INCBIN "gfx/pokemon/breloom/back.2bpp.lz"
+
+SECTION "Pokemon Pics 58", ROMX
+
+MedichamFrontpic:         INCBIN "gfx/pokemon/medicham/front.2bpp.lz"
+MedichamBackpic:          INCBIN "gfx/pokemon/medicham/back.2bpp.lz"
+CarvanhaFrontpic:         INCBIN "gfx/pokemon/carvanha/front.2bpp.lz"
+CarvanhaBackpic:          INCBIN "gfx/pokemon/carvanha/back.2bpp.lz"
+SharpedoFrontpic:         INCBIN "gfx/pokemon/sharpedo/front.2bpp.lz"
+SharpedoBackpic:          INCBIN "gfx/pokemon/sharpedo/back.2bpp.lz"
+
+SECTION "Pokemon Pics 59", ROMX
+
+ArchenFrontpic:           INCBIN "gfx/pokemon/archen/front.2bpp.lz"
+ArchenBackpic:            INCBIN "gfx/pokemon/archen/back.2bpp.lz"
+ArcheopsFrontpic:         INCBIN "gfx/pokemon/archeops/front.2bpp.lz"
+ArcheopsBackpic:          INCBIN "gfx/pokemon/archeops/back.2bpp.lz"
+MinccinoFrontpic:         INCBIN "gfx/pokemon/minccino/front.2bpp.lz"
+MinccinoBackpic:          INCBIN "gfx/pokemon/minccino/back.2bpp.lz"
+CinccinoFrontpic:         INCBIN "gfx/pokemon/cinccino/front.2bpp.lz"
+CinccinoBackpic:          INCBIN "gfx/pokemon/cinccino/back.2bpp.lz"
+
 
 SECTION "Trainer Pics 1", ROMX
 
@@ -748,15 +755,6 @@ LeilaniPic:               INCBIN "gfx/trainers/leilani.2bpp.lz"
 RockyPic:                 INCBIN "gfx/trainers/rocky.2bpp.lz"
 DarcyPic:                 INCBIN "gfx/trainers/darcy.2bpp.lz"
 AndrePic:                 INCBIN "gfx/trainers/andre.2bpp.lz"
-KogaPic:
-BrunoPic:
-KarenPic:
-ChampionPic:              INCBIN "gfx/trainers/champion.2bpp.lz"
-RivalPic:                 INCBIN "gfx/trainers/rival.2bpp.lz"
-RivalSPic:                INCBIN "gfx/trainers/rival_s.2bpp.lz"
-RivalEndPic:              INCBIN "gfx/trainers/rival_end.2bpp.lz"
-YoungsterPic:             INCBIN "gfx/trainers/youngster.2bpp.lz"
-BugCatcherPic:            INCBIN "gfx/trainers/bug_catcher.2bpp.lz"
 
 
 
@@ -770,15 +768,6 @@ BirdKeeperPic:            INCBIN "gfx/trainers/bird_keeper.2bpp.lz"
 HikerPic:                 INCBIN "gfx/trainers/hiker.2bpp.lz"
 GruntmPic:                INCBIN "gfx/trainers/grunt_m.2bpp.lz"
 GruntfPic:                INCBIN "gfx/trainers/grunt_f.2bpp.lz"
-KagePic:				  INCBIN "gfx/trainers/kage.2bpp.lz"
-PokefanmPic:              INCBIN "gfx/trainers/pokefan_m.2bpp.lz"
-PokefanfPic:              INCBIN "gfx/trainers/pokefan_f.2bpp.lz"
-OfficerPic:               INCBIN "gfx/trainers/officer.2bpp.lz"
-PoliceCaptainPic:         INCBIN "gfx/trainers/police_captain.2bpp.lz"
-PokemaniacPic:            INCBIN "gfx/trainers/pokemaniac.2bpp.lz"
-SuperNerdPic:			  INCBIN "gfx/trainers/super_nerd.2bpp.lz"
-LassPic:                  INCBIN "gfx/trainers/lass.2bpp.lz"
-BeautyPic:                INCBIN "gfx/trainers/beauty.2bpp.lz"
 
 
 SECTION "Trainer Pics 3", ROMX
@@ -790,13 +779,6 @@ PsychicTPic:              INCBIN "gfx/trainers/psychic_t.2bpp.lz"
 CouplePic:                INCBIN "gfx/trainers/couple.2bpp.lz"
 GentlemanPic:             INCBIN "gfx/trainers/gentleman.2bpp.lz"
 LadyPic:                  INCBIN "gfx/trainers/lady.2bpp.lz"
-SailorPic:                INCBIN "gfx/trainers/sailor.2bpp.lz"
-SwimmermPic:              INCBIN "gfx/trainers/swimmer_m.2bpp.lz"
-SwimmerfPic:              INCBIN "gfx/trainers/swimmer_f.2bpp.lz"
-BurglarPic:               INCBIN "gfx/trainers/burglar.2bpp.lz"
-ScientistPic:			  INCBIN "gfx/trainers/scientist.2bpp.lz"
-BoarderPic:               INCBIN "gfx/trainers/boarder.2bpp.lz"
-SnareBossPic:             INCBIN "gfx/trainers/snare_boss.2bpp.lz"
 
 
 SECTION "Trainer Pics 4", ROMX
@@ -831,13 +813,6 @@ DelinquentfPic:			  INCBIN "gfx/trainers/delinquent_f.2bpp.lz"
 FrankiePic:				  INCBIN "gfx/trainers/frankie.2bpp.lz"
 SkaterPic:				  INCBIN "gfx/trainers/skater.2bpp.lz"
 MallCopPic:				  INCBIN "gfx/trainers/mall_cop.2bpp.lz"
-LockePic:				  INCBIN "gfx/trainers/locke.2bpp.lz"
-SpaTrainerPic:			  INCBIN "gfx/trainers/spa_trainer.2bpp.lz"
-SpaTrainerFPic:			  INCBIN "gfx/trainers/spa_trainer_f.2bpp.lz"
-AromaLadyPic:			  INCBIN "gfx/trainers/aroma_lady.2bpp.lz"
-TuberPic:				  INCBIN "gfx/trainers/tuber.2bpp.lz"
-BattleGirlPic:			  INCBIN "gfx/trainers/battle_girl.2bpp.lz"
-DojoMasterPic:			  INCBIN "gfx/trainers/dojo_master.2bpp.lz"
 
 SECTION "Trainer Pics 6", ROMX
 
@@ -859,6 +834,50 @@ RedPic:					  INCBIN "gfx/trainers/cory.2bpp.lz"
 LeafPic:				  INCBIN "gfx/trainers/cora.2bpp.lz"
 GoldPic:				  INCBIN "gfx/trainers/cory.2bpp.lz"
 KrisPic:				  INCBIN "gfx/trainers/cora.2bpp.lz"
+
+SECTION "Trainer Pics 7", ROMX
+
+KogaPic:
+BrunoPic:
+KarenPic:
+ChampionPic:              INCBIN "gfx/trainers/champion.2bpp.lz"
+RivalPic:                 INCBIN "gfx/trainers/rival.2bpp.lz"
+RivalSPic:                INCBIN "gfx/trainers/rival_s.2bpp.lz"
+RivalEndPic:              INCBIN "gfx/trainers/rival_end.2bpp.lz"
+YoungsterPic:             INCBIN "gfx/trainers/youngster.2bpp.lz"
+BugCatcherPic:            INCBIN "gfx/trainers/bug_catcher.2bpp.lz"
+
+SECTION "Trainer Pics 8", ROMX
+
+LockePic:				  INCBIN "gfx/trainers/locke.2bpp.lz"
+SpaTrainerPic:			  INCBIN "gfx/trainers/spa_trainer.2bpp.lz"
+SpaTrainerFPic:			  INCBIN "gfx/trainers/spa_trainer_f.2bpp.lz"
+AromaLadyPic:			  INCBIN "gfx/trainers/aroma_lady.2bpp.lz"
+TuberPic:				  INCBIN "gfx/trainers/tuber.2bpp.lz"
+BattleGirlPic:			  INCBIN "gfx/trainers/battle_girl.2bpp.lz"
+DojoMasterPic:			  INCBIN "gfx/trainers/dojo_master.2bpp.lz"
+
+SECTION "Trainer Pics 9", ROMX
+
+KagePic:				  INCBIN "gfx/trainers/kage.2bpp.lz"
+PokefanmPic:              INCBIN "gfx/trainers/pokefan_m.2bpp.lz"
+PokefanfPic:              INCBIN "gfx/trainers/pokefan_f.2bpp.lz"
+OfficerPic:               INCBIN "gfx/trainers/officer.2bpp.lz"
+PoliceCaptainPic:         INCBIN "gfx/trainers/police_captain.2bpp.lz"
+PokemaniacPic:            INCBIN "gfx/trainers/pokemaniac.2bpp.lz"
+SuperNerdPic:			  INCBIN "gfx/trainers/super_nerd.2bpp.lz"
+LassPic:                  INCBIN "gfx/trainers/lass.2bpp.lz"
+BeautyPic:                INCBIN "gfx/trainers/beauty.2bpp.lz"
+
+SECTION "Trainer Pics 10", ROMX
+
+SailorPic:                INCBIN "gfx/trainers/sailor.2bpp.lz"
+SwimmermPic:              INCBIN "gfx/trainers/swimmer_m.2bpp.lz"
+SwimmerfPic:              INCBIN "gfx/trainers/swimmer_f.2bpp.lz"
+BurglarPic:               INCBIN "gfx/trainers/burglar.2bpp.lz"
+ScientistPic:			  INCBIN "gfx/trainers/scientist.2bpp.lz"
+BoarderPic:               INCBIN "gfx/trainers/boarder.2bpp.lz"
+SnareBossPic:             INCBIN "gfx/trainers/snare_boss.2bpp.lz"
 
 
 SECTION "Painting Pics", ROMX

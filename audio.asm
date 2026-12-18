@@ -71,10 +71,6 @@ INCLUDE "audio/music/brillosongbad.asm"
 INCLUDE "audio/music/oasis.asm"
 INCLUDE "audio/music/bar.asm"
 INCLUDE "audio/music/darkness.asm"
-INCLUDE "audio/music/snes_zelda.asm"
-INCLUDE "audio/music/snes_earthbound.asm"
-INCLUDE "audio/music/snes_fzero.asm"
-INCLUDE "audio/music/snes_metroid.asm"
 
 
 SECTION "Music 6", ROMX
@@ -83,12 +79,6 @@ INCLUDE "audio/music/gymbattle.asm"
 INCLUDE "audio/music/gymleadervictory.asm"
 INCLUDE "audio/music/halloffame.asm"
 INCLUDE "audio/music/credits.asm"
-INCLUDE "audio/music/postcredits.asm"
-INCLUDE "audio/music/sprucelab.asm"
-INCLUDE "audio/music/clefairydance.asm"
-INCLUDE "audio/music/crystalball.asm"
-INCLUDE "audio/music/spambuilding.asm"
-INCLUDE "audio/music/tourneybracket.asm"
 
 
 SECTION "Music 7", ROMX
@@ -159,95 +149,20 @@ INCLUDE "audio/music/pokemonleague2.asm"
 
 
 SECTION "Music 14", ROMX
-
-
-
-
-SECTION "RBY Music 1", ROMX
-
-
-
-SECTION "RBY Music 2", ROMX
-
-
-
-SECTION "RSE Music 1", ROMX
-
-
-
-SECTION "RSE Music 2", ROMX
-
-
-
-SECTION "DPPt Music 1", ROMX
-
-
-
-SECTION "DPPt Music 2", ROMX
-
-
-
-SECTION "HGSS Music 1", ROMX
-
-
-
-SECTION "HGSS Music 2", ROMX
-
-
-
-SECTION "BW Music 1", ROMX
-
-
-
-SECTION "BW Music 2", ROMX
-
-
-
-SECTION "B2W2 Music 1", ROMX
-
-
-
-SECTION "B2W2 Music 2", ROMX
-
-
-SECTION "XY Music 1", ROMX
-
-
-
-SECTION "XY Music 2", ROMX
-
-
-
-SECTION "XY Music 3", ROMX
-
-
-
-SECTION "ORAS Music 1", ROMX
-
-
-
-SECTION "ORAS Music 2", ROMX
-
-
-
-SECTION "SM Music 1", ROMX
-
-
-
-SECTION "SM Music 2", ROMX
-
-
-
-SECTION "Prism Music", ROMX
-
-
-
-SECTION "Go Music", ROMX
-
-
-
-SECTION "Stadium Music", ROMX
-
+INCLUDE "audio/music/snes_zelda.asm"
+INCLUDE "audio/music/snes_earthbound.asm"
+INCLUDE "audio/music/snes_fzero.asm"
+INCLUDE "audio/music/snes_metroid.asm"
+
+
+
+SECTION "Music 15", ROMX
+INCLUDE "audio/music/postcredits.asm"
+INCLUDE "audio/music/sprucelab.asm"
+INCLUDE "audio/music/clefairydance.asm"
+INCLUDE "audio/music/crystalball.asm"
+INCLUDE "audio/music/spambuilding.asm"
+INCLUDE "audio/music/tourneybracket.asm"
 
 
 SECTION "Encounter Music", ROMX

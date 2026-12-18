@@ -2717,7 +2717,7 @@ RevertFlowerGift:
 	ld hl, FlowerGiftTransformedText
 	jp StdBattleTextBox
 	
-PlayMonAnimAfterFormChange:
+PlayMonAnimAfterFormChange::
 	call CheckMonAnimations
 	jr c, .cry_no_anim
 	
@@ -2744,8 +2744,10 @@ PlayMonAnimAfterFormChange:
 	ld bc, wTempEnemyMonSpecies
 	hlcoord 12, 0
 	predef AnimateFrontpic
-	farcall BattleAnimRestoreHuds
 	eventflagreset EVENT_SILENT_BATTLE_ANIMATION
+	eventflagcheck EVENT_START_DRAGON_ENCOUNTER
+	ret nz
+	farcall BattleAnimRestoreHuds
 	ret
 .cry_no_anim
 	ld a, $f

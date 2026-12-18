@@ -6353,3 +6353,4 @@ SECTION "Coral Data 9", ROMX
 	
 SECTION "Coral Data 10", ROMX
 	INCLUDE "data/text/battle.asm"
+	INCLUDE "engine/battle/dragon_encounter.asm"

@@ -2666,10 +2666,13 @@ WinTrainerBattle: ; 3cfa4
 	ld a, [wMonStatusFlags]
 	bit 0, a
 	jr nz, .skip_win_loss_text
+	eventflagcheck EVENT_START_DRAGON_ENCOUNTER
+	jp nz, .dragon
 	call PrintWinLossText
-
 .skip_win_loss_text
 	jp .GiveMoney
+.dragon
+	farjp DragonEncounter
 
 .battle_tower
 	call BattleWinSlideInEnemyTrainerFrontpic
@@ -5106,15 +5109,10 @@ endr
 	hlcoord 8, 1
 	ld [hl], a
 
-	ld a, [wBattleType]
-	cp BATTLETYPE_PORYGON
-	jr nz, .not_porygon
 	ld a, [wWalkingOnBridge]
 	and a
 	jr nz, .unknown_level
-	jr .normal_level
-	
-.not_porygon
+	ld a, [wBattleType]
 	cp BATTLETYPE_LEGENDARY ; or BATTLETYPE_LEGENDARY_2
 	jr nc, .unknown_level
 
@@ -7531,7 +7529,7 @@ CheckSleepingTreeMon: ; 3eb38
 
 INCLUDE "data/wild/treemons_asleep.asm"
 
-FinalPkmnAnimation:
+FinalPkmnAnimation::
 	; if this is not a link battle...
 	ld a, [wLinkMode]
 	and a
@@ -7553,6 +7551,10 @@ FinalPkmnAnimation:
 	call BattleWinSlideInEnemyTrainerFrontpic
 	farcall WriteFinalPkmnText
 	pop af
+	call FinalPkmnAnimationSlideOut
+	jr BattleWinSlideInEnemyTrainerFrontpic.outer_loop
+	
+FinalPkmnAnimationSlideOut::
 	ld [wTempEnemyMonSpecies], a
 	; ...and return the Pokémon
 	call EmptyBattleTextBox
@@ -7564,11 +7566,25 @@ FinalPkmnAnimation:
 	call GetMonFrontpic
 	hlcoord 19, 0
 	ld c, 0
+	ld b, 9
+	ret
+
+BattleWinSlideInEnemyTrainerFrontpic::
+	xor a
+	ld [wTempEnemyMonSpecies], a
+	call FinishBattleAnim
+	ld a, [wOtherTrainerClass]
+	ld [wTrainerClass], a
+	ld de, VTiles2
+	farcall GetTrainerPic
+	hlcoord 19, 0
+	ld c, 0
+	ld b, 7
 
 .outer_loop
 	inc c
 	ld a, c
-	cp 9
+	cp b
 	ret z
 	xor a
 	ldh [hBGMapMode], a
@@ -7618,70 +7634,6 @@ FinalPkmnAnimation:
 	pop de
 	pop hl
 	ret
-
-
-BattleWinSlideInEnemyTrainerFrontpic: ; 3ebd8
-	xor a
-	ld [wTempEnemyMonSpecies], a
-	call FinishBattleAnim
-	ld a, [wOtherTrainerClass]
-	ld [wTrainerClass], a
-	ld de, VTiles2
-	farcall GetTrainerPic
-	hlcoord 19, 0
-	ld c, 0
-
-.outer_loop
-	inc c
-	ld a, c
-	cp 7
-	ret z
-	xor a
-	ldh [hBGMapMode], a
-	ldh [hBGMapHalf], a
-	ld d, $0
-	push bc
-	push hl
-
-.inner_loop
-	call .CopyColumn
-	inc hl
-	ld a, 7
-	add d
-	ld d, a
-	dec c
-	jr nz, .inner_loop
-
-	ld a, $1
-	ldh [hBGMapMode], a
-	ld c, 4
-	call DelayFrames
-	pop hl
-	pop bc
-	dec hl
-	jr .outer_loop
-; 3ec1a
-
-.CopyColumn: ; 3ec1a
-	push hl
-	push de
-	push bc
-	ld e, 7
-
-.loop
-	ld [hl], d
-	ld bc, SCREEN_WIDTH
-	add hl, bc
-	inc d
-	dec e
-	jr nz, .loop
-
-	pop bc
-	pop de
-	pop hl
-	ret
-; 3ec2c
-
 
 _LoadBattleFontsHPBar: ; 3ed9f
 	farjp LoadBattleFontsHPBar
@@ -9053,7 +9005,7 @@ InitEnemyTrainer: ; 3f594
 	jr .partyloop
 ; 3f607
 
-InitEnemyWildmon: ; 3f607
+InitEnemyWildmon::
 	ld a, WILD_BATTLE
 	ld [wBattleMode], a
 	call LoadEnemyMon

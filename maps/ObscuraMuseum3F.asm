@@ -41,7 +41,7 @@ ObscuraMuseum3F_MapScriptHeader:
 	person_event SPRITE_RAINBOW_SILVER_WING, 10, 10, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, (1 << 3) | PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, ObscuraMuseum3FSilverWing, EVENT_HIDE_OW_OBJECTS_PURPLE
 	person_event SPRITE_RAINBOW_SILVER_WING, 10, 10, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, (1 << 3) | PAL_OW_TEAL, PERSONTYPE_SCRIPT, 0, ObscuraMuseum3FSilverWing, EVENT_HIDE_OW_OBJECTS_TEAL
 	person_event SPRITE_ARTIFACTS,  5,  7, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_BROWN, PERSONTYPE_SCRIPT, 0, ObscuraMuseum3FPot, EVENT_MUSEUM_NO_CLAY_POT
-	person_event SPRITE_ARTIFACTS,  1,  9, SPRITEMOVEDATA_DEALER_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_SILVER, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_MUSEUM_NO_DRAGON_STONE
+	person_event SPRITE_ANDRE,  1,  9, SPRITEMOVEDATA_DEALER_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_SILVER, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_MUSEUM_NO_DRAGON_STONE
 	
 	
 	const_def 1 ; object constants
@@ -54,6 +54,11 @@ ObscuraMuseum3F_MapScriptHeader:
 	const OBSCURA_MUSEUM_3F_BLACK_PEARL_TEAL
 	
 ObscuraMuseum3FCallback:
+	checkevent EVENT_RETURNED_DRAGON_STONE
+	iffalse .skip_stone
+	changeblock $8, $0, $b1
+	changeblock $8, $2, $74
+.skip_stone
 	checkevent EVENT_GAVE_ABIE_BLACK_PEARL
 	iftrue .skip_pearl
 	moveperson OBSCURA_MUSEUM_3F_BLACK_PEARL_PURPLE, -5, -5
@@ -217,6 +222,8 @@ ObscuraMuseum3FDragonStoneScene:
 	dotrigger $2
 	domaptrigger OBSCURA_CITY, $1
 	clearevent EVENT_MUSEUM_GUARD
+	setevent EVENT_MUSEUM_2F_ROCKY_GONE
+	setevent EVENT_MUSEUM_BARRIER_DOWN
 	clearevent EVENT_OBSCURA_CITY_ROCKY_GONE
 	setevent EVENT_MUSEUM_SNARE_GUY_GONE
 	warpfacing LEFT, OBSCURA_CITY, $17, $0e
@@ -531,7 +538,26 @@ ObscuraMuseumGymSign:
 	
 ObscuraMuseumDragonStoneSignText:
 	text "DRAGON STONE"
-	line "ERROR!!"		;TODO come up with description
+	
+	para "This jade stone is"
+	line "the center of an"
+	cont "ancient ONWAN"
+	cont "legend."
+	
+	para "It is said that"
+	line "if a chosen hero"
+	cont "brings it to the"
+	cont "top of AUREOLE"
+	cont "MOUNTAIN,"
+	
+	para "a great and power-"
+	line "ful dragon will"
+	cont "appear and recog-"
+	cont "nize his strength."
+	
+	para "The origins of the"
+	line "stone are unknown,"
+	cont "and hotly debated."
 	done
 	
 ObscuraMuseumClayPotSignText:

@@ -156,17 +156,71 @@ ObscuraGymRocky:
 	end
 
 .GotTMFromRocky:
-	checkevent EVENT_LUMINA_TOWN_UNDER_ATTACK
-	iftrue .underattack
+	checkevent EVENT_MUSIC_RIVAL_BATTLE_2
+	iffalse .havent_returned_stone
+.speechloop
 	writetext ObscuraGymRockyTextLoop
 	waitbutton
 	closetext
 	end
-.underattack
+.havent_returned_stone
+	checkitem DRAGON_STONE
+	iffalse .check_tape
+	writetext ObscuraGymRockyReturnStoneText1
+	waitbutton
+	changetextboxspeaker
+	writetext ObscuraGymRockyReturnStoneText2
+	takeitem DRAGON_STONE
+	playsound SFX_LEVEL_UP 
+	waitsfx
+	setevent EVENT_RETURNED_DRAGON_STONE
+	setevent EVENT_MUSEUM_GUARD
+	changetextboxspeaker TEXTBOX_ROCKY
+	writetext ObscuraGymRockyReturnStoneText3
+	buttonsound
+	farwritetext StdBlankText
+	pause 6
+.check_tape
+	writetext ObscuraGymRockyReturnStoneText4
+	waitbutton
+	callasm GiveRivalBattle2TapeAsm
+	iffalse .no_player
+	endtext
+.under_attack
 	writetext ObscuraGymRockyTextLoop2
 	waitbutton
-	closetext
-	end
+	endtext
+.no_player
+	writetext ObscuraGymNoPlayerText
+	waitbutton
+	endtext
+	
+GiveRivalBattle2TapeAsm:
+	ld de, EVENT_GOT_TAPE_PLAYER
+	farcall CheckEventFlag
+	jr z, .no_player
+	ld a, MUSIC_RIVAL_BATTLE_2
+	ld c, a
+	ld hl, wUnlockedSongs
+	ld b, SET_FLAG
+	ld d, 0
+	predef FlagPredef
+	ld a, $1
+	ld [wScriptVar], a
+	ret
+	
+.no_player
+	xor a
+	ld [wScriptVar], a
+	ret
+	
+ObscuraGymNoPlayerText:
+	text "You don't have a"
+	line "TAPE PLAYER?"
+	
+	para "Come back when"
+	line "you do!"
+	done
 	
 ObscuraGymRockyTextBeforeBattle:
 	text "Alright then,"
@@ -208,11 +262,53 @@ ObscuraGymRockyTextTMSpeech:
 	cont "does connect!"
 	done
 	
+ObscuraGymRockyReturnStoneText1:
+	text "How did it go?"
+	
+	para "Actually, I"
+	line "already know."
+	
+	para "DARCY filled"
+	line "me in."
+	
+	para "You got the stone"
+	line "back, right?"
+	
+	para "Hand it here, and"
+	line "we'll get it back"
+	cont "on display."
+	done
+	
+ObscuraGymRockyReturnStoneText2:
+	text "<PLAYER> handed"
+	line "over DRAGON STONE."
+	done
+	
+ObscuraGymRockyReturnStoneText3:
+	text "Great."
+	
+	para "I'll get this back"
+	line "to the third floor"
+	cont "where it belongs."
+	done
+	
+ObscuraGymRockyReturnStoneText4:
+	text "I guess you want a"
+	line "reward for your"
+	cont "effort, huh."
+	
+	para "It's only fair."
+	done
+	
 ObscuraGymRockyTextLoop:
 	text "Thanks for your"
 	line "help with things"
 	cont "here and at the"
 	cont "DRAGON SHRINE."
+	
+	para "The DRAGON STONE"
+	line "is back on display"
+	cont "upstairs."
 	done
 	
 ObscuraGymRockyTextDoll:

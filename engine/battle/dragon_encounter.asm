@@ -79,8 +79,8 @@ DragonEncounter::
 	call StdBattleTextBox
 	ld de, MUSIC_RIVAL_BATTLE_2
 	call PlayMusic
-	ld a, 1
-	ld [wPorygonEncounterNumber], a
+	ld a, 70
+	ld [wPorygonEncounterNumber], a	;used to draw ?? instead of level
 	farcall BattleAnimRestoreHuds
 	ld hl, DragonEncounterText4
 	call StdBattleTextBox

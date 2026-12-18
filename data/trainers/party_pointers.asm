@@ -23,6 +23,7 @@ TrainerGroups: ; 0x39999
 	dba ChampionGroup
 	dba RivalGroup
 	dba RivalSGroup
+	dba RivalEndGroup
 	dba YoungsterGroup
 	dba BugCatcherGroup
 	dba CamperGroup

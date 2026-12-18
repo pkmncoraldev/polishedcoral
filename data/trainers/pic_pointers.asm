@@ -21,6 +21,7 @@ TrainerPicPointers::
 	dba ChampionPic
 	dba RivalPic
 	dba RivalSPic
+	dba RivalEndPic
 	dba YoungsterPic
 	dba BugCatcherPic
 	dba CamperPic

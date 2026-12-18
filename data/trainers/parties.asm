@@ -970,6 +970,31 @@ RivalSGroup:
 ; ================
 ; ================================
 
+RivalEndGroup:
+; ================================
+; ================
+
+	; RIVAL_END
+	db "<RIVAL>@"
+	db TRAINERTYPE_ITEM | TRAINERTYPE_EVS | TRAINERTYPE_DVS | TRAINERTYPE_PERSONALITY | TRAINERTYPE_MOVES
+	; party
+	db 52, GRANBULL, NO_ITEM, 48, $99, $99, $99, ABILITY_1 | HARDY, FEMALE
+		db FAKE_OUT, CURSE, THUNDER_FANG, PLAY_ROUGH
+	db 54, SCIZOR, NO_ITEM, 48, $d9, $d9, $9d, ABILITY_1 | HARDY, MALE
+		db BULLET_PUNCH, X_SCISSOR, NIGHT_SLASH, FOCUS_ENERGY
+	db 53, FROSLASS, NO_ITEM, 48, $ee, $ee, $ee, HIDDEN_ABILITY | HARDY, FEMALE
+		db WILL_O_WISP, SHADOW_BALL, CONFUSE_RAY, ICE_BEAM
+	db 54, PIKACHU, NO_ITEM, 48, $77, $77, $77, ABILITY_1 | HARDY, GENDERLESS
+		db BUBBLE_BEAM, POWER_GEM, COSMIC_POWER, PSYBEAM
+	db 54, HOUNDOOM, NO_ITEM, 48, $77, $77, $77, ABILITY_1 | HARDY, MALE
+		db FIRE_FANG, FEINT_ATTACK, ROAR_WHIRLWIND, CRUNCH
+	db 25, DRATINI, NO_ITEM, 0, $77, $77, $77, ABILITY_1 | HARDY, MALE
+		db TACKLE_SCRATCH_POUND, AGILITY_ROCK_POLISH, TWISTER, DRAGONBREATH
+	db -1 ; end
+
+; ================
+; ================================
+
 YoungsterGroup:
 ; ================================
 ; ================

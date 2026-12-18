@@ -21,6 +21,7 @@ TrainerClassNames::
 	db "CHAMPION@"         ; CHAMPION
 	db "RIVAL@"            ; RIVAL
 	db "SNARE EXEC@"	   ; RIVAL_S
+	db "RIVAL@"            ; RIVAL_END
 	db "YOUNGSTER@"        ; YOUNGSTER
 	db "BUG CATCHER@"      ; BUG_CATCHER
 	db "CAMPER@"           ; CAMPER

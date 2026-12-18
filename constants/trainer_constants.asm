@@ -101,6 +101,8 @@ DEF PLAYER_F EQU __enum__
 	const RIVAL_S_3_4
 	const RIVAL_S_3_5
 	const RIVAL_S_3_6
+	
+	trainerclass RIVAL_END
 
 	trainerclass YOUNGSTER
 	const JOEY

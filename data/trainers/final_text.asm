@@ -47,6 +47,7 @@ FinalTextClassList:
 	dbw DARCY, .FinalText_Darcy
 	dbw RIVAL, .FinalText_Rival
 	dbw RIVAL_S, .FinalText_Rival_S
+	dbw RIVAL_END, .FinalText_Rival_End
 	dbw KAGE, .FinalText_Kage
 	dbw LOCKE, .FinalText_Locke
 	dbw FRANKIE, .FinalText_Frankie
@@ -160,6 +161,9 @@ FinalTextClassList:
 	dw Rival_S_3_FinalPkmnText
 	dw Rival_S_3_FinalPkmnText
 	dw Rival_S_3_FinalPkmnText
+	
+.FinalText_Rival_End
+	dw Rival_End_FinalPkmnText
 
 .FinalText_Kage:
 	dw Kage_SunbeamFinalPkmnText
@@ -232,6 +236,13 @@ Rival_S_3_FinalPkmnText:
 	
 	para "NOW!<WAIT_S>"
 	line "SHOW YOURSELF!"
+	prompt
+	
+Rival_End_FinalPkmnText:
+	text "Heh."
+	
+	para "Same as it"
+	line "always is."
 	prompt
 	
 Stanley_FirstBattleFinalPkmnText:

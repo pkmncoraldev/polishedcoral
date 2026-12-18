@@ -46,6 +46,7 @@ SetOrderTrainers:
 	db LOCKE
 	db DOJO_MASTER
 	db SNARE_BOSS
+	db RIVAL_END
 	db -1
 	
 IsBossTrainer:

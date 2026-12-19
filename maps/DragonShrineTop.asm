@@ -27,10 +27,11 @@ DragonShrineTop_MapScriptHeader:
 	bg_event 11,  7, SIGNPOST_JUMPTEXT, DragonShrineTopViewDownText
 	bg_event 12,  7, SIGNPOST_JUMPTEXT, DragonShrineTopViewDownText
 
-	db 3 ; object events
+	db 4 ; object events
 	object_event  9,  8, SPRITE_GENERAL_VARIABLE_1, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, ObjectEvent, -1
 	person_event SPRITE_PLAYER_CUTSCENE,  9,  9, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_SILVER, PERSONTYPE_SCRIPT, 0, -1, EVENT_PLAYER_CUTSCENE_SILVER
 	object_event  9,  8, SPRITE_BALL_CUT_FRUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_RED, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_ALWAYS_SET
+	object_event  9,  8, SPRITE_COLBY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, DragonShrineTopFinalColby, EVENT_DRAGON_SHRINE_TOP_FINAL_COLBY
 	
 	
 DragonShrineTopTrigger0:
@@ -38,10 +39,159 @@ DragonShrineTopTrigger1:
 	end
 	
 DragonShrineTopCallback:
+	checkevent EVENT_BEAT_LEAGUE
+	iftrue .end
 	variablesprite SPRITE_GENERAL_VARIABLE_1, SPRITE_COLBY
 	setevent EVENT_LIGHTNING_ACTIVE
 	loadvar wLightningCooldown, 60
+.end
 	return
+	
+DragonShrineTopFinalColby:
+	opentext TEXTBOX_RIVAL
+	writetext DragonShrineTopFinalColbyText1
+	waitbutton
+	closetext
+	pause 10
+	checkcode VAR_FACING
+	if_equal UP, .YouAreFacingUp
+	if_equal LEFT, .YouAreFacingLeft
+	applyonemovement 4, turn_step_left
+	jump .cont
+.YouAreFacingUp
+	applyonemovement 4, turn_step_down
+	jump .cont
+.YouAreFacingLeft
+	applyonemovement 4, turn_step_right
+.cont
+	applyonemovement PLAYER, remove_fixed_facing
+	pause 20
+	opentext TEXTBOX_RIVAL
+	writetext DragonShrineTopFinalColbyText2
+	waitbutton
+	closetext
+	setevent EVENT_START_DRAGON_ENCOUNTER
+	winlosstext DragonShrineTopFinalRivalWinText, 0
+	setlasttalked 1
+	loadtrainer RIVAL_END, 1
+	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
+	startbattle
+	dontrestartmapmusic
+	pause 5
+	setevent EVENT_DONT_ADJUST_CRY_VOLUME
+	loadvar wVolume, $33
+	cry DRAGONITE
+	waitsfx
+	loadvar wVolume, $77
+	clearevent EVENT_DONT_ADJUST_CRY_VOLUME
+	opentext
+	writetext DragonShrineTopFinalColbyText3
+	waitbutton
+	closetext
+	pause 20
+	opentext TEXTBOX_RIVAL
+	writetext DragonShrineTopFinalColbyText4
+	waitbutton
+	closetext
+	setevent EVENT_DONE_FINAL_COLBY
+	warpmod 1, LUMINA_GYM
+	checkcode VAR_FACING
+	if_equal UP, .YouAreFacingUp2
+	applymovement 4, Movement_DragonShrineTopFinalRivalWalkAway1
+	disappear 4
+	end
+.YouAreFacingUp2
+	applymovement 4, Movement_DragonShrineTopFinalRivalWalkAway2
+	disappear 4
+	end
+	
+DragonShrineTopFinalRivalWinText:
+	text "Even the dragon's"
+	line "power wasn't"
+	cont "enough to stop"
+	cont "you."
+	done
+	
+DragonShrineTopFinalColbyText1:
+	text "Hey, <PLAYER>."
+	
+	para "Surprised to see"
+	line "me?"
+	done
+
+DragonShrineTopFinalColbyText2:	
+	text "To be honest, I"
+	line "have no idea how"
+	cont "I'm still here."
+	
+	para "I was falling,"
+	line "but I think some-"
+	cont "thing caught me"
+	cont "in the air."
+	
+	para "Next thing I know,"
+	line "I'm safely back"
+	cont "on the ground."
+	
+	para "I guess something"
+	line "was watching out"
+	cont "for me."
+	
+	para "…"
+	
+	para "I've been"
+	line "thinking."
+	
+	para "About who I am,"
+	line "and why I'm a"
+	cont "#MON TRAINER."
+	
+	para "I'm done trying"
+	line "to prove myself"
+	cont "to the dragon."
+	
+	para "Or MR. ELI,"
+	line "or my father…"
+	
+	para "…"
+	
+	para "Or anybody!"
+	
+	para "<PLAYER>!"
+	
+	para "For just me and"
+	line "my #MON,"
+	
+	para "I'd like to"
+	line "battle you one"
+	cont "more time."
+	done
+	
+DragonShrineTopFinalColbyText3:
+	text "With a satisfied"
+	line "roar, DRAGONITE"
+	cont "flew away."
+	done
+	
+DragonShrineTopFinalColbyText4:
+	text "I'm going to"
+	line "keep getting"
+	cont "stronger."
+	
+	para "For myself and"
+	line "my #MON."
+	
+	para "And no one"
+	line "else…"
+	
+	para "Watch your back,"
+	line "<PLAYER>."
+	
+	para "Because someday,"
+	line "I'll surpass you."
+	
+	para "I know it."
+	done
 	
 DragonShrineTopScene1:
 	applyonemovement PLAYER, remove_fixed_facing
@@ -549,6 +699,16 @@ Movement_DragonShrineTopColbyStepBack:
 	fix_facing
 	slow_half_step_back
 	remove_fixed_facing
+	step_end
+	
+Movement_DragonShrineTopFinalRivalWalkAway2:
+	step_right
+Movement_DragonShrineTopFinalRivalWalkAway1:
+	step_down
+	step_down
+	step_down
+	step_down
+	step_down
 	step_end
 	
 DragonShrineTopViewDownText:

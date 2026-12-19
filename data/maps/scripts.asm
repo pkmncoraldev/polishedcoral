@@ -538,7 +538,6 @@ INCLUDE "maps/LuminaHealerHouse.asm"
 INCLUDE "maps/LuminaEldersHouse.asm"
 INCLUDE "maps/DragonShrineInterior.asm"
 INCLUDE "maps/LuminaTownCave.asm"
-INCLUDE "maps/DragonShrineTop.asm"
 
 SECTION "Misc Map Scripts", ROMX
 INCLUDE "maps/ObscuraGym.asm"
@@ -571,6 +570,7 @@ INCLUDE "maps/LuminaHouse1.asm"
 INCLUDE "maps/LuminaRussHouse.asm"
 INCLUDE "maps/LuminaAdminHouse.asm"
 INCLUDE "maps/NettBuildingTop.asm"
+INCLUDE "maps/DragonShrineTop.asm"
 
 SECTION "Misc Map Scripts 5", ROMX
 INCLUDE "maps/ObscuraFortuneHouse.asm"

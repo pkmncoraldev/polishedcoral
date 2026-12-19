@@ -158,3 +158,5 @@
 	tilecoll WALL, WALL, DOOR, WALL ; 9d
 	tilecoll WALL, WALL, WALL, WALL ; 9e
 	tilecoll WALL, WALL, WALL, WALL ; 9f
+	tilecoll WALL, WALL, WALL, DOOR ; a0
+	tilecoll WALL, WALL, DOOR, WALL ; a1

@@ -27,6 +27,18 @@ DragonShrineInterior_MapScriptHeader:
 
 DragonShrineInteriorCallback:
 	clearevent EVENT_LIGHTNING_ACTIVE
+	checkevent EVENT_BEAT_LEAGUE
+	iffalse .not_endgame
+	checkevent EVENT_RETURNED_DRAGON_STONE
+	iffalse .not_endgame
+	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_4
+	changeblock $06, $00, $a0
+	changeblock $08, $00, $a1
+	checkevent EVENT_DONE_FINAL_COLBY
+	iftrue .end
+	clearevent EVENT_DRAGON_SHRINE_TOP_FINAL_COLBY
+	return
+.not_endgame
 	checkevent EVENT_DRAGON_SHRINE_DONE
 	iffalse .end
 	changeblock $06, $00, $9e
@@ -35,11 +47,15 @@ DragonShrineInteriorCallback:
 	return
 
 DragonShrineInteriorDoor:
+	checkevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_4
+	iftrue .door_open
 	checkevent EVENT_DRAGON_SHRINE_DONE
 	iftrue .done
 	jumptext DragonShrineInteriorDoorText1
 .done
 	jumptext DragonShrineInteriorDoorText2
+.door_open
+	jumptext DragonShrineInteriorDoorText3
 
 DragonShrineInteriorDoorText1:
 	text "It looks like"
@@ -51,6 +67,15 @@ DragonShrineInteriorDoorText2:
 	text "The ruined door"
 	line "has been boarded"
 	cont "up."
+	done
+	
+DragonShrineInteriorDoorText3:
+	text "Looks like the"
+	line "mess has been"
+	cont "cleaned up."
+	
+	para "The door is"
+	line "wide open."
 	done
 	
 DragonShrineInteriorBigStatue:

@@ -92,13 +92,7 @@ DragonEncounter::
 	ret
 	
 RivalFakeOutEndingText:
-	text "Of course.<WAIT_L>"
-	line "But it's ok."
-	
-	para "The outcome didn't"
-	line "matter this time."
-	
-	para "I think I finally"
+	text "I think I finally"
 	line "get what you have,"
 	cont "that I lack."
 	

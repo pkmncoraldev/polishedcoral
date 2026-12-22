@@ -30,6 +30,51 @@ BossWildInfo:
 	db MOLTRES, PLAIN_FORM, 60, 60, 60, 60, 60, ANCIENTPOWER, FLAME_BURST, SAFEGUARD, AIR_SLASH
 	db -1
 	
+BossWildAbilities:
+	db LEDIAN, HIDDEN_ABILITY
+	db MAGMAR, HIDDEN_ABILITY
+	db ELECTABUZZ, HIDDEN_ABILITY
+	db SUDOWOODO, ABILITY_2
+	db SNORLAX, ABILITY_2
+	db SPIRITOMB, ABILITY_1
+	db MAMOSWINE, HIDDEN_ABILITY
+	db MUK, ABILITY_1
+	db PORYGON, HIDDEN_ABILITY
+	db VOLCARONA, ABILITY_1
+	db MIMIKYU, ABILITY_1
+	db CLEFABLE, ABILITY_2
+	db DRAKLOAK, HIDDEN_ABILITY
+	db MAROWAK, HIDDEN_ABILITY
+	db NOIVERN, ABILITY_2
+	db DITTO, HIDDEN_ABILITY
+	db CURSOLA, ABILITY_1
+	db LAPRAS, HIDDEN_ABILITY
+	db VILEPLUME, HIDDEN_ABILITY
+	db ARTICUNO, ABILITY_1
+	db ZAPDOS, ABILITY_1
+	db MOLTRES, ABILITY_1
+	db -1
+	
+FindBossWildAbility::
+	ld a, [wTempEnemyMonSpecies]
+	ld hl, BossWildAbilities
+	ld de, 2
+    call IsInArray
+    jr nc, .default
+	ld a, b
+	ld bc, 2
+	ld hl, BossWildAbilities
+	inc hl
+	call AddNTimes
+	ld a, [hl]
+	jr .load
+	
+.default
+	ld a, ABILITY_1
+.load
+	ld [wBuffer1], a
+	ret
+	
 BoostStatLevels::
 	push hl
 	push de

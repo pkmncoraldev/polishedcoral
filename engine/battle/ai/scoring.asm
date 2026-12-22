@@ -2869,6 +2869,7 @@ UsefulMoves: ; 39301
 	db FIERY_DANCE
 	db TWIN_BEAM
 	db PSYSHIELD_BASH
+	db BEAK_BLAST
 	db $ff
 ; 39315
 

@@ -888,6 +888,7 @@ MagnetonEvosAttacks:
 	db 13, THUNDER_WAVE
 	db 25, SCREECH
 	db 35, HYPER_VOICE
+	db 42, FLASH_CANNON
 	db 49, ZAP_CANNON
 	db 53, LOCK_ON_MIND_READER
 	db 0 ; no more level-up moves

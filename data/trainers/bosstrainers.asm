@@ -52,6 +52,7 @@ SetOrderTrainers:
 	db ROCKY_TOURNEY
 	db DARCY_TOURNEY
 	db LEDIAN_RANGER_TOURNEY
+	db CHAMPION
 	db RIVAL_END
 	db -1
 	

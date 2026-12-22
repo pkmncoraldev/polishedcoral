@@ -36,7 +36,6 @@ SnareTrainers:
 SetOrderTrainers:
 	db STANLEY
 	db RODNEY
-	db WENDY
 	db CHARLIE
 	db POLLY
 	db LEILANI
@@ -46,6 +45,13 @@ SetOrderTrainers:
 	db LOCKE
 	db DOJO_MASTER
 	db SNARE_BOSS
+	db STANLEY_TOURNEY
+	db CHARLIE_TOURNEY
+	db POLLY_TOURNEY
+	db LEILANI_TOURNEY
+	db ROCKY_TOURNEY
+	db DARCY_TOURNEY
+	db LEDIAN_RANGER_TOURNEY
 	db RIVAL_END
 	db -1
 	

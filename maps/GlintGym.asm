@@ -443,20 +443,19 @@ GlintGymBookText2:
 	
 	para "No one is quite"
 	line "sure where the"
-	cont "word #MON comes"
-	cont "from."
+	cont "word “#MON”"
+	cont "comes from."
 	
-	para "Some scholars be-"
-	line "lieve the word has"
-	cont "origins in a"
-	cont "foreign word"
-	cont "“boku” for “I” or"
-	cont "“my”, and “man”."
+	para "Scholars believe"
+	line "it has origins in"
+	cont "a foreign word"
+	cont "“boku”, <WAIT_S>for “I” or"
+	cont "“my”, <WAIT_S>and the word"
+	cont "“man”."
 	
-	para "The word would"
-	line "essentially mean"
-	cont "“my man”, or"
-	cont "“friend”."
+	para "Essentially, it"
+	line "would mean “my"
+	cont "man”, or “friend”."
 	done
 	
 GlintGymBookText3:
@@ -478,8 +477,6 @@ GlintGymBookText4:
 	
 	para "…"
 	
-	para "…"
-	
 	para "This is far too"
 	line "detailed…"
 	done
@@ -493,11 +490,11 @@ GlintGymBookText5:
 	done
 	
 GlintGymBookText6:
-	text "“ONWA ANCIENT"
+	text "“ANCIENT ONWAN"
 	line "CIVILIZATIONS”"
 	
-	para "BY: PROFESSOR"
-	line "HILL"
+	para "BY: PROFESSOR HILL"
+	line "and DR. ABIEGAIL"
 	done
 	
 GlintGymBookText7:
@@ -521,11 +518,14 @@ GlintGymBookText9:
 	done
 	
 GlintGymBookText10:
-	text "A book called"
-	line "“OVERCOMING"
-	cont "SHYNESS”."
+	text "A travel magezine."
 	
-	para "Seems useful!"
+	para "“Visit the beauti-"
+	line "ful ONWA KEYS."
+	
+	para "Just off the"
+	line "SOUTHWEST coast of"
+	cont "mainland ONWA”."
 	done
 	
 GlintGymBookText11:
@@ -548,9 +548,6 @@ GlintGymBookText12:
 	line "detected by eyes"
 	cont "or machines."
 	
-	para "Some can be"
-	line "missed."
-	
 	para "Wet from blue"
 	line "in a sea of pink."
 	
@@ -558,30 +555,38 @@ GlintGymBookText12:
 	line "smiling woods."
 	
 	para "Dark hallway in"
-	line "an arid shrine."
+	line "a dry place."
 	
-	para "Beneath the lady"
-	line "of the fallen"
+	para "Behind the lady"
+	line "by the fallen"
 	cont "leaves."
 	
 	para "Good luck.”"
 	done
 	
 GlintGymBookText13:
-	text "A story about a"
-	line "young boy being"
-	cont "saved from drown-"
-	cont "ing by a CORSOLA."
+	text "A story from an"
+	line "old newspaper."
 	
-	para "“Some people treat"
-	line "them like simple"
-	cont "creatures,"
+	para "“A young boy"
+	line "almost drowned"
+	cont "in the water near"
+	cont "SUNBEAM ISLAND."
 	
-	para "but I think #-"
-	line "MON can have just"
-	cont "as much heart as"
-	cont "us if you give"
-	cont "them the chance.”"
+	para "He was swept under"
+	line "the current after"
+	cont "falling from his"
+	cont "father's sailboat."
+	
+	para "Eyewitnesses say"
+	line "he was carried to"
+	cont "shore by a rare,"
+	cont "blue CORSOLA."
+	
+	para "The boy is fine,"
+	line "and the two have"
+	cont "quickly become"
+	cont "best friends!”"
 	done
 	
 GlintGymBookText14:

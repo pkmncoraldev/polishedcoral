@@ -1151,6 +1151,7 @@ StatUpAbility:
 .done
 	xor a
 	ld [wOpportunistActivated], a
+	ld [wFailedMessage], a
 	pop af
 	ld [wAttackMissed], a
 	jp EnableAnimations

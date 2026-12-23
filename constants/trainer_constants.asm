@@ -199,7 +199,6 @@ DEF PLAYER_F EQU __enum__
 	const KEITH
 	const PHILLIP
 	const BRAD
-	const CRAIG
 	const BRUCE
 	const JOE
 	
@@ -445,7 +444,7 @@ DEF PLAYER_F EQU __enum__
 	const SAL
 	const HERBERT
 	const MARTIN
-	const MARTY
+	const CRAIG
 
 
 	trainerclass BOARDER

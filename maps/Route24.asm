@@ -63,7 +63,7 @@ Route24Trainer1:
 	done
 	
 Route24Trainer2:
-	generictrainer SCIENTIST, MARTY, EVENT_BEAT_ROUTE_24_TRAINER_2, .SeenText, .BeatenText
+	generictrainer SCIENTIST, CRAIG, EVENT_BEAT_ROUTE_24_TRAINER_2, .SeenText, .BeatenText
 
 	text "My colleague went"
 	line "ahead to the"

@@ -1849,15 +1849,6 @@ HikerGroup:
 ; ================
 
 	; HIKER
-	db "CRAIG@"
-	db TRAINERTYPE_NORMAL
-	; party
-	db 1, BULBASAUR
-	db -1 ; end
-
-; ================
-
-	; HIKER
 	db "BRUCE@"
 	db TRAINERTYPE_MOVES
 	; party
@@ -2622,9 +2613,12 @@ PokefanFGroup:
 
 	; POKEFANF
 	db "BERTHA@"
-	db TRAINERTYPE_NORMAL
+	db TRAINERTYPE_MOVES
 	; party
-	db 1, BULBASAUR
+	db 43, MINCCINO
+		db DOUBLE_KICK, CHARM_FEATHER_DANCE, DOUBLE_HIT, SING_HYPNOSIS
+	db 42, CINCCINO
+		db DOUBLE_KICK, CHARM_FEATHER_DANCE, DOUBLE_HIT, SING_HYPNOSIS
 	db -1 ; end
 
 ; ================
@@ -3464,7 +3458,8 @@ GentlemanGroup:
 	db "EUGENE@"
 	db TRAINERTYPE_NORMAL
 	; party
-	db 1, BULBASAUR
+	db 43, SEADRA
+	db 42, GLIGAR
 	db -1 ; end
 
 ; ================
@@ -3875,10 +3870,13 @@ ScientistGroup:
 ; ================
 
 	; SCIENTIST
-	db "MARTY@"
+	db "CRAIG@"
 	db TRAINERTYPE_NORMAL
 	; party
-	db 1, BULBASAUR
+	db 41, MAGNEMITE
+	db 41, MAGNEMITE
+	db 41, MAGNEMITE
+	db 44, MAGNETON
 	db -1 ; end
 
 ; ================

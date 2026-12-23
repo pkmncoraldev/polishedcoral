@@ -342,17 +342,18 @@ SunsetLighthouseTopDrawerText3:
 	cont "the money and"
 	cont "power like I was."
 	
-	para "I needed you,<WAIT_S>"
-	line "ELI."
-	
-	para "You were always"
-	line "the best of us."
+	para "I needed you."
 	
 	para "I'm sorry I"
 	line "didn't-”"
 	
 	para "The rest is"
 	line "blank."
+	
+	para "Next to the letter"
+	line "is a photo of a"
+	cont "young boy with"
+	cont "a blue CORSOLA."
 	done
 	
 SunsetLighthouseTopDrawerText4:

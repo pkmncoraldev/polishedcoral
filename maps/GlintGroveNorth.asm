@@ -11,7 +11,7 @@ GlintGroveNorth_MapScriptHeader:
 	db 0 ; coord events
 
 	db 1 ; bg events
-	signpost  7,  2, SIGNPOST_IFNOTSET, GlintGroveSecret
+	signpost  3,  3, SIGNPOST_IFNOTSET, GlintGroveSecret
 
 	db 1 ; object events
 	itemball_event  4, 12, REPEL, 1, EVENT_GLINT_GROVE_NORTH_POKE_BALL

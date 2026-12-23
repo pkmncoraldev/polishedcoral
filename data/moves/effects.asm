@@ -478,6 +478,28 @@ DizzyPunch:
 Psybeam:
 Dynamicpunch:
 WaterPulse:
+	checkobedience
+	usedmovetext
+	doturn
+	pressure
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	hittarget
+	failuretext
+	checkfaint
+	criticaltext
+	supereffectivetext
+	postfainteffects
+	posthiteffects
+	effectchance
+	confusetarget
+	pickpocket
+	endmove
+	
 Hurricane:
 	checkobedience
 	usedmovetext
@@ -488,6 +510,7 @@ Hurricane:
 	damagecalc
 	stab
 	damagevariation
+	thunderaccuracy
 	checkhit
 	hittarget
 	failuretext

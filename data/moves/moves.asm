@@ -244,7 +244,7 @@ Moves:: ; 41afb
 	move METAL_CLAW,               EFFECT_ATTACK_UP_HIT,      50, STEEL,      95, 35,  10, PHYSICAL
 	move AURA_SPHERE,              EFFECT_ALWAYS_HIT,         80, FIGHTING,  100, 20,   0, SPECIAL
 	move SYNTHESIS_MOONLIGHT_MORNING_SUN, EFFECT_HEALING_LIGHT,       0, NORMAL,    100,  5,   0, STATUS
-	move HURRICANE,                EFFECT_CONFUSE_HIT,       110, FLYING,     70, 10,  30, SPECIAL
+	move HURRICANE,                EFFECT_HURRICANE,       110, FLYING,     70, 10,  30, SPECIAL
 	move KNOCK_OFF,                EFFECT_KNOCK_OFF,          65, DARK,      100, 20, 100, PHYSICAL
 	move SUPERPOWER,               EFFECT_SUPERPOWER,        120, FIGHTING,  100,  5,   0, PHYSICAL
 	move CROSS_CHOP,               EFFECT_NORMAL_HIT,        100, FIGHTING,   80,  5,   0, PHYSICAL

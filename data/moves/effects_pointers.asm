@@ -170,3 +170,4 @@ MoveEffectsPointers:
 	dw ConditionalBoostHit
 	dw ConditionalBoostHit
 	dw ParalyzeHit
+	dw Hurricane

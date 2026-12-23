@@ -458,6 +458,7 @@ AI_Smart: ; 386be
 	dbw EFFECT_STOMP,             AI_Smart_Stomp
 	dbw EFFECT_SOLAR_BEAM,        AI_Smart_SolarBeam
 	dbw EFFECT_THUNDER,           AI_Smart_Thunder
+	dbw EFFECT_HURRICANE,         AI_Smart_Hurricane
 	dbw EFFECT_FLY,               AI_Smart_Fly
 	dbw EFFECT_ROOST,             AI_Smart_Roost
 	dbw EFFECT_FALSE_SWIPE,		  AI_Smart_FalseSwipe
@@ -465,15 +466,39 @@ AI_Smart: ; 386be
 	dbw EFFECT_STUN_SPORE,        AI_Smart_StunSpore
 	dbw EFFECT_SLEEP_POWDER,      AI_Smart_Sleep
 	dbw EFFECT_SURF,			  AI_Smart_Surf
-	dbw EFFECT_TOXIC_SPIKES,	  AI_Smart_Toxic_Spikes
+	dbw EFFECT_TOXIC_SPIKES,	  AI_Smart_ToxicSpikes
 	dbw EFFECT_HEX,				  AI_Smart_Hex
 	dbw EFFECT_VENOSHOCK,		  AI_Smart_Venoshock
 	dbw EFFECT_ACROBATICS,		  AI_Smart_Acrobatics
 	dbw EFFECT_BURN,			  AI_Smart_Burn
 	dbw EFFECT_LOCK_ON,			  AI_Smart_LockOn
 	dbw EFFECT_ZAP_CANNON,	 	  AI_Smart_ZapCannon
+	dbw EFFECT_COTTON_GUARD,	  AI_Smart_CottonGuard
 	db $ff
 ; 387e3
+
+AI_Smart_CottonGuard:
+	; Discourage this move if enemy's HP is lower than 50%.
+	call AICheckEnemyHalfHP
+	jr nc, .asm_38b10
+
+; Discourage this move if enemy's defense level is higher than +2.
+	ld a, [wEnemyDefLevel]
+	cp $a
+	jp nc, AIDiscourageMove	;dismiss
+
+; greatly encourage this move if
+; enemy's Defense level is lower than +2.
+	cp $9
+	ret nc
+
+.asm_38b09
+	dec [hl]
+	ret
+
+.asm_38b10
+	inc [hl]
+	ret
 
 AI_Smart_LockOn:
 ; hard coded case. if the user has zap cannon and the foe isn't immune,
@@ -567,7 +592,7 @@ AI_Smart_Venoshock:
 	dec [hl]
 	ret
 
-AI_Smart_Toxic_Spikes:
+AI_Smart_ToxicSpikes:
 	ld a, [wPlayerScreens]
 	and SCREENS_TOXIC_SPIKES
 	cp (SCREENS_TOXIC_SPIKES / 3) * 2
@@ -2325,6 +2350,10 @@ AI_Smart_BatonPass: ; 39062
 ; +1: Don't bother
 ; 0 or less: Good idea
 	push hl
+	farcall IsSetOrderTrainerTrainer
+	pop hl
+	jr c, .set_order
+	push hl
 	farcall AIWantsSwitchCheck
 	pop hl
 	inc [hl]
@@ -2342,6 +2371,19 @@ AI_Smart_BatonPass: ; 39062
 	ret z
 	jr .loop
 
+.set_order
+	push hl
+	farcall CheckAnyOtherAliveEnemyMons
+	pop hl
+	jp z, AIDiscourageMove	;dismiss
+	ld a, [wEnemyDefLevel]
+	cp $a
+	jp c, AIDiscourageMove	;dismiss
+	
+	dec [hl]
+	dec [hl]
+	dec [hl]
+	ret
 
 AI_Smart_Pursuit: ; 39072
 ; 50% chance to greatly encourage this move if player's HP is below 25%.
@@ -2432,20 +2474,31 @@ AI_Smart_HiddenPower: ; 3909e
 
 AI_Smart_RainDance: ; 390cb
 
-; Greatly discourage this move if it would favour the player type-wise.
-; Particularly, if the player is a Water-type.
-;	ld a, [wBattleMonType1]
+	ld a, [wBattleMonType1]
 ;	cp WATER
 ;	jr z, AIBadWeatherType
-;	cp FIRE
-;	jr z, AIGoodWeatherType
+	cp FIRE
+	jr z, AIGoodWeatherType
 
-;	ld a, [wBattleMonType2]
+	ld a, [wBattleMonType2]
 ;	cp WATER
 ;	jr z, AIBadWeatherType
-;	cp FIRE
-;	jr z, AIGoodWeatherType
+	cp FIRE
+	jr z, AIGoodWeatherType
 
+; hard coded stuff to make Leilani's Cottonee work right
+	ld a, [wTrainerClass]
+	cp LEILANI_TOURNEY
+	jr nz, .not_tourney_leilani
+	ld a, [wEnemyMon]
+	cp WHIMSICOTT
+	jr nz, .not_tourney_leilani
+	push hl
+	farcall CheckAnyOtherAliveEnemyMons
+	pop hl
+	ret nz
+	
+.not_tourney_leilani
 	push hl
 	ld hl, RainDanceMoves
 	jr AI_Smart_WeatherMove
@@ -2461,25 +2514,24 @@ RainDanceMoves: ; 390e7
 	db WATER_GUN
 	db WATERFALL
 	db WEATHER_BALL
+	db HURRICANE
 	db $ff
 ; 390f3
 
 
 AI_Smart_SunnyDay: ; 390f3
 
-; Greatly discourage this move if it would favour the player type-wise.
-; Particularly, if the player is a Fire-type.
-;	ld a, [wBattleMonType1]
+	ld a, [wBattleMonType1]
 ;	cp FIRE
 ;	jr z, AIBadWeatherType
-;	cp WATER
-;	jr z, AIGoodWeatherType
+	cp WATER
+	jr z, AIGoodWeatherType
 
-;	ld a, [wBattleMonType2]
+	ld a, [wBattleMonType2]
 ;	cp FIRE
 ;	jr z, AIBadWeatherType
-;	cp WATER
-;	jr z, AIGoodWeatherType
+	cp WATER
+	jr z, AIGoodWeatherType
 
 ; Essentially force use of sunny day if cpu is holding CHLOROPHIAL
 	ld a, [wEnemyMonItem]
@@ -2511,9 +2563,9 @@ AI_Smart_WeatherMove: ; 3910d
 	pop hl
 	jr nc, AIBadWeatherType
 
-; Greatly discourage this move if player's HP is below 50%.
-;	call AICheckPlayerHalfHP
-;	jr nc, AIBadWeatherType
+; Don't encourage this move if player's HP is below 50%.
+	call AICheckPlayerHalfHP
+	ret nc
 
 ; 50% chance to encourage this move otherwise.
 ;	call AI_50_50
@@ -2693,7 +2745,8 @@ AI_Smart_SolarBeam: ; 3920b
 ; 39225
 
 
-AI_Smart_Thunder: ; 39225
+AI_Smart_Thunder:
+AI_Smart_Hurricane:
 ; 90% chance to discourage this move when it's sunny.
 
 	ld a, [wWeather]

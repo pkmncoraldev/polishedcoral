@@ -169,3 +169,4 @@ MoveEffectsPointers:
 	dw ConditionalBoostHit
 	dw ConditionalBoostHit
 	dw ConditionalBoostHit
+	dw ParalyzeHit

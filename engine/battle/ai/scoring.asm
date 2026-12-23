@@ -91,7 +91,7 @@ AI_Setup: ; 385e0
 ; 50% chance to greatly encourage stat-up moves during the first turn of enemy's Pokemon.
 ; 50% chance to greatly encourage stat-down moves during the first turn of player's Pokemon.
 ; Almost 90% chance to greatly discourage stat-modifying moves otherwise.
-; Also 50% change to greatly encourage Leech Seed if it is either the player or enemy Pokemon's first turn in battle and the player isn't grasss type.
+; Also 50% change to greatly encourage Leech Seed if it is either the player or enemy Pokemon's first turn in battle and the player isn't grass type.
 
 	ld hl, wBuffer1 - 1
 	ld de, wEnemyMonMoves
@@ -441,6 +441,7 @@ AI_Smart: ; 386be
 	dbw EFFECT_ROLLOUT,           AI_Smart_Rollout
 	dbw EFFECT_SWAGGER,           AI_Smart_Swagger
 	dbw EFFECT_ATTRACT,           AI_Smart_Attract
+	dbw EFFECT_TAUNT,  	          AI_Smart_Taunt
 	dbw EFFECT_SAFEGUARD,         AI_Smart_Safeguard
 	dbw EFFECT_MAGNITUDE,         AI_Smart_Magnitude
 	dbw EFFECT_BATON_PASS,        AI_Smart_BatonPass
@@ -469,8 +470,57 @@ AI_Smart: ; 386be
 	dbw EFFECT_VENOSHOCK,		  AI_Smart_Venoshock
 	dbw EFFECT_ACROBATICS,		  AI_Smart_Acrobatics
 	dbw EFFECT_BURN,			  AI_Smart_Burn
+	dbw EFFECT_LOCK_ON,			  AI_Smart_LockOn
+	dbw EFFECT_ZAP_CANNON,	 	  AI_Smart_ZapCannon
 	db $ff
 ; 387e3
+
+AI_Smart_LockOn:
+; hard coded case. if the user has zap cannon and the foe isn't immune,
+; 80% chance to greatly encourage lock on.
+; zap cannon is greatly encouraged when lock on is in effect.
+	ld a, [wPlayerSubStatus2]
+	bit SUBSTATUS_LOCK_ON, a
+	jp nz, AIDiscourageMove
+	push hl
+	ld hl, ZapCannonMoves
+	call AIHasMoveInArray
+	pop hl
+	ret nc
+;zap cannon
+	
+	push hl
+	ld a, ELECTRIC
+	ld [wEnemyMoveStructType], a
+	ld a, 1
+	ldh [hBattleTurn], a
+	farcall BattleCheckTypeMatchup
+	pop hl
+
+; 60% chance to discourage this move if not very effective.
+	ld a, [wd265]
+	and a
+	jp z, AIDiscourageMove	;dismiss
+	cp 10 ; 1.0
+	jr c, .not_very_effective
+	call AI_80_20
+	ret c
+.encourage
+	dec [hl]
+	dec [hl]
+	ret
+.not_very_effective
+; if zap cannon its not very effective, but player isnt paralyzed, go for it anyway
+	ld a, [wBattleMonStatus]
+	bit PAR, a
+	jr z, .encourage
+.discourage
+	inc [hl]
+	ret
+	
+ZapCannonMoves:
+	db ZAP_CANNON
+	db $ff
 
 AI_Smart_Burn:
 	call AI_50_50
@@ -620,7 +670,7 @@ AI_Smart_FakeOut:
 	ld [hl], a
 	ret
 
-AI_Smart_Sleep: ; 387e3
+AI_Smart_Sleep:
 ; Greatly encourage sleep inducing moves if the enemy has Dream Eater.
 ; 50% chance to greatly encourage sleep inducing moves otherwise.
 
@@ -634,8 +684,16 @@ AI_Smart_Sleep: ; 387e3
 	dec [hl]
 	dec [hl]
 	ret
-; 387f7
 
+AI_Smart_ZapCannon:
+; encourage Zap Cannon if enemy is Locked On to player.
+	ld a, [wPlayerSubStatus2]
+	bit SUBSTATUS_LOCK_ON, a
+	ret z
+	
+	dec [hl]
+	dec [hl]
+	ret
 
 AI_Smart_LeechHit: ; 387f7
 	push hl
@@ -1064,6 +1122,8 @@ AI_Smart_Roost:
 
 	ld a, [wTrainerClass]
 	cp LEDIAN_RANGER
+	jr z, AI_Smart_LedianRangerRoost
+	cp LEDIAN_RANGER_TOURNEY
 	jr z, AI_Smart_LedianRangerRoost
 
 	call AICheckEnemyQuarterHP
@@ -1697,6 +1757,11 @@ AI_Smart_MeanLook: ; 38dfb
 	ld a, [wPlayerSubStatus1]
 	and 1<<SUBSTATUS_IN_LOVE | 1<<SUBSTATUS_ROLLOUT | 1<<SUBSTATUS_IDENTIFIED
 	jr nz, .asm_38e26
+	
+; 80% chance to greatly encourage this move if the enemy has perish song
+	ld b, EFFECT_PERISH_SONG
+	call AIHasMoveEffect
+	jr nc, .asm_38e26
 
 ; Otherwise, discourage this move unless the player only has not very effective moves against the enemy.
 	push hl
@@ -1713,7 +1778,6 @@ AI_Smart_MeanLook: ; 38dfb
 .asm_38e26
 	call AI_80_20
 	ret c
-	dec [hl]
 	dec [hl]
 	dec [hl]
 	ret
@@ -1852,6 +1916,10 @@ AI_Smart_Protect: ; 38ed2
 	ld a, [wPlayerSubStatus2]
 	bit SUBSTATUS_LOCK_ON, a
 	jr nz, .asm_38f14
+	
+	ld a, [wCurMove]
+	cp BANEFUL_BUNKER
+	jr z, .asm_38f0d
 
 	ld a, [wPlayerFuryCutterCount]
 	cp 3
@@ -2138,9 +2206,26 @@ AI_Smart_Rollout:
 	ret
 ; 39026
 
+AI_Smart_Taunt:
+; 50% chance to greatly encourage during the first turn of enemy's Pokemon.
+; 50% chance to greatly encourage during the first turn of player's Pokemon.
+	ld a, [wPlayerTurnsTaken]
+	cp 0
+	jr z, .encourage
+	ld a, [wEnemyTurnsTaken]
+	cp 0
+	ret nz
+.encourage
+	call AI_50_50
+	ret c
+
+	dec [hl]
+	dec [hl]
+	dec [hl]
+	ret
 
 AI_Smart_Swagger:
-AI_Smart_Attract: ; 39026
+AI_Smart_Attract:
 ; 80% chance to encourage this move during the first turn of player's Pokemon.
 ; 80% chance to discourage this move otherwise.
 
@@ -2171,7 +2256,6 @@ AI_Smart_Safeguard: ; 3903a
 	ret c
 	inc [hl]
 	ret
-; 39044
 
 
 AI_Smart_Magnitude:

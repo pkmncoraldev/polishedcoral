@@ -201,7 +201,7 @@ Moves:: ; 41afb
 	move MUD_SLAP,                 EFFECT_ACCURACY_DOWN_HIT,  20, GROUND,    100, 10, 100, SPECIAL
 	move SHELL_SMASH,              EFFECT_SHELL_SMASH,         0, NORMAL,    100, 15,   0, STATUS
 	move SPIKES,                   EFFECT_SPIKES,              0, GROUND,    100, 20,   0, STATUS
-	move ZAP_CANNON,               EFFECT_PARALYZE_HIT,      120, ELECTRIC,   50,  5, 100, SPECIAL
+	move ZAP_CANNON,               EFFECT_ZAP_CANNON,      120, ELECTRIC,   50,  5, 100, SPECIAL
 	move FORESIGHT_ODOR_SLEUTH_MIRACLE_EYE,    EFFECT_FORESIGHT,           0, NORMAL,    100, 40,   0, STATUS
 	move DESTINY_BOND,             EFFECT_DESTINY_BOND,        0, GHOST,     100,  5,   0, STATUS
 	move PERISH_SONG,              EFFECT_PERISH_SONG,         0, NORMAL,    100,  5,   0, STATUS

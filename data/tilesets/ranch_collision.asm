@@ -214,7 +214,7 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; d5
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; d6
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; d7
-	tilecoll WALL, WALL, HEADBUTT_TREE, HEADBUTT_TREE ; d8
+	tilecoll FLOOR, FLOOR, WALL, FLOOR ; d8
 	tilecoll TALL_GRASS, WALL, WALL, WALL ; d9
 	tilecoll WALL, FLOOR, WALL, FLOOR ; da
 	tilecoll WALL, FLOOR, WALL, WALL ; db

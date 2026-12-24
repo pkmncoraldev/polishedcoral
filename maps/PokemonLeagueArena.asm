@@ -824,9 +824,9 @@ RockyTourneyText:
 	cont "“chosen one”."
 	
 	para "You really came"
-	line "through at both"
-	cont "the museum and"
-	cont "the shrine."
+	line "through at the"
+	cont "museum and the"
+	cont "shrine."
 	
 	para "I should thank"
 	line "you."
@@ -1045,8 +1045,8 @@ LeilaniTourneyWinText:
 	done
 	
 RockyTourneyWinText:
-	text "Impressive"
-	line "as usual."
+	text "You've definitely"
+	line "earned my respect!"
 	done
 	
 DarcyTourneyWinText:
@@ -1139,9 +1139,6 @@ RodneyTourneyText2:
 	para "Just like an"
 	line "unstoppable"
 	cont "tsunami."
-	
-	para "You've really"
-	line "earned my respect!"
 	done
 	
 WendyTourneyText2:

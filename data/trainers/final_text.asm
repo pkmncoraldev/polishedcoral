@@ -57,63 +57,68 @@ FinalTextClassList:
 	dbw LEDIAN_RANGER, .FinalText_LedianRanger
 	dbw POLICE_CAPTAIN, .FinalText_PoliceCaptain
 	dbw SNARE_BOSS, .FinalText_SnareBoss
+	dbw STANLEY_TOURNEY, .FinalText_Stanley2
+	dbw RODNEY_TOURNEY, .FinalText_Rodney2
+	dbw WENDY_TOURNEY, .FinalText_Wendy2
+	dbw CHARLIE_TOURNEY, .FinalText_Charlie2
+	dbw POLLY_TOURNEY, .FinalText_Polly2
+	dbw LEILANI_TOURNEY, .FinalText_Leilani2
+	dbw ROCKY_TOURNEY, .FinalText_Rocky2
+	dbw DARCY_TOURNEY, .FinalText_Darcy2
+	dbw MINA_TOURNEY, .FinalText_Mina
+	dbw FRANKIE_TOURNEY, .FinalText_Frankie
+	dbw DOJO_MASTER_TOURNEY, .FinalText_DojoMaster
+	dbw ERIKA_TOURNEY, .FinalText_Erika
+	dbw LEDIAN_RANGER_TOURNEY, .FinalText_LedianRanger
+	dbw POLICE_CAPTAIN_TOURNEY, .FinalText_PoliceCaptain
 	db -1
 
 .FinalText_Stanley:
 	dw Stanley_FirstBattleFinalPkmnText
-	dw Stanley_RematchFinalPkmnText
-	dw Stanley_RematchFinalPkmnText
-	dw Stanley_RematchFinalPkmnText
-	dw Stanley_RematchFinalPkmnText
-	dw Stanley_RematchFinalPkmnText
-	dw Stanley_RematchFinalPkmnText
+	
+.FinalText_Stanley2:
 	dw Stanley_RematchFinalPkmnText
 	
 .FinalText_Rodney:
 	dw Rodney_FirstBattleFinalPkmnText
-	dw Rodney_RematchFinalPkmnText
-	dw Rodney_RematchFinalPkmnText
-	dw Rodney_RematchFinalPkmnText
-	dw Rodney_RematchFinalPkmnText
-	dw Rodney_RematchFinalPkmnText
+	
+.FinalText_Rodney2:
 	dw Rodney_RematchFinalPkmnText
 	
 .FinalText_Wendy:
 	dw Wendy_FirstBattleFinalPkmnText
-	dw Wendy_RematchFinalPkmnText
-	dw Wendy_RematchFinalPkmnText
-	dw Wendy_RematchFinalPkmnText
-	dw Wendy_RematchFinalPkmnText
+	
+.FinalText_Wendy2:
 	dw Wendy_RematchFinalPkmnText
 	
 .FinalText_Charlie:
 	dw Charlie_FirstBattleFinalPkmnText
-	dw Charlie_RematchFinalPkmnText
-	dw Charlie_RematchFinalPkmnText
-	dw Charlie_RematchFinalPkmnText
-	dw Charlie_RematchFinalPkmnText
+	
+.FinalText_Charlie2:
 	dw Charlie_RematchFinalPkmnText
 	
 .FinalText_Polly:
 	dw Polly_FirstBattleFinalPkmnText
-	dw Polly_RematchFinalPkmnText
-	dw Polly_RematchFinalPkmnText
-	dw Polly_RematchFinalPkmnText
+	
+.FinalText_Polly2:
 	dw Polly_RematchFinalPkmnText
 	
-.FinalText_Leilani
+.FinalText_Leilani:
 	dw Leilani_FirstBattleFinalPkmnText
-	dw Leilani_RematchFinalPkmnText
-	dw Leilani_RematchFinalPkmnText
+	
+.FinalText_Leilani2:
 	dw Leilani_RematchFinalPkmnText
 	
 .FinalText_Rocky:
 	dw Rocky_FirstBattleFinalPkmnText
-	dw Rocky_RematchFinalPkmnText
+	
+.FinalText_Rocky2:
 	dw Rocky_RematchFinalPkmnText
 	
 .FinalText_Darcy:
 	dw Darcy_FirstBattleFinalPkmnText
+	
+.FinalText_Darcy2:
 	dw Darcy_RematchFinalPkmnText
 
 .FinalText_Rival:
@@ -174,6 +179,9 @@ FinalTextClassList:
 	dw Locke_TrainFinalPkmnText
 	dw Locke_MuseumFinalPkmnText
 	dw Locke_NettFinalPkmnText
+	
+.FinalText_Mina
+	dw Mina_FinalPkmnText
 	
 .FinalText_Frankie:
 	dw Frankie_FinalPkmnText
@@ -304,9 +312,13 @@ Leilani_RematchFinalPkmnText:
 	prompt
 	
 Rocky_FirstBattleFinalPkmnText:
-Rocky_RematchFinalPkmnText:
 	text "You really are"
 	line "something, huh?"
+	prompt
+	
+Rocky_RematchFinalPkmnText:
+	text "Impressive"
+	line "as usual."
 	prompt
 	
 Darcy_FirstBattleFinalPkmnText:
@@ -363,6 +375,12 @@ Locke_MuseumFinalPkmnText:
 Locke_NettFinalPkmnText:
 	text "Just! Go!"
 	line "Down!"
+	prompt
+	
+Mina_FinalPkmnText:
+	text "Even if I lose,"
+	line "battling you is"
+	cont "always a fun time."
 	prompt
 	
 Frankie_FinalPkmnText:

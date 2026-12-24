@@ -22,4 +22,5 @@ Route33_MapScriptHeader:
 
 	db 0 ; bg events
 
-	db 0 ; object events
+	db 1 ; object events
+	tmhmball_event 30, 10, TM_SOLAR_BEAM, EVENT_TM22

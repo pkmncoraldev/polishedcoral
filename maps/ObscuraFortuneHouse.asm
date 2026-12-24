@@ -393,7 +393,7 @@ ObscuraFortuneHouseTellerBallText:
 	done
 	
 ObscuraFortuneHouseTellerSetupTMsAsm:
-	ld a, 63 ;number of tracked TMHMs + 1
+	ld a, 64 ;number of tracked TMHMs + 1
 	ld hl, TM_FLAGS_START
 	jr ObscuraFortuneHouseTellerAsm
 	
@@ -458,7 +458,7 @@ ObscuraFortuneHouseTellerAsm:
 	pop hl
 	jr nz, .loop2
 	ld a, [wCurBattleMon]
-	cp 63 ;number of tracked TMHMs + 1
+	cp 64 ;number of tracked TMHMs + 1
 	jr z, .tms
 	cp 18 ;number of tracked decos + 1
 	jr z, .decos
@@ -656,7 +656,7 @@ TellerTMText:
 	dw TM19Text
 ;	dw TM20Text
 	dw TM21Text
-;	dw TM22Text
+	dw TM22Text
 	dw TM23Text
 	dw TM24Text
 	dw TM25Text
@@ -858,6 +858,13 @@ TM21Text:
 	line "frozen lake EAST"
 	cont "of TWINKLE TOWN."
 	prompt
+	
+TM22Text:
+	text "It's on ROUTE 33."
+	
+	para "It's on the shore,"
+	line "but you have to"
+	cont "SURF to get it."
 
 TM23Text:
 	text "It's in a house in"
@@ -1045,7 +1052,7 @@ TM47Text:
 	text "It's on the airport"
 	line "runway."
 	
-	para "Now if you sneak"
+	para "Now, if you sneak"
 	line "out there, I take"
 	cont "no responsibility!"
 	prompt

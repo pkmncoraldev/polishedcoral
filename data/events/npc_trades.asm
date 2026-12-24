@@ -7,7 +7,7 @@ NPCTrades:
 	db "JAKE@@@@", $00
 ; TRADE_WITH_PAUL_FOR_PONYTA on Sunbeam Island
 	db 1, SLOWPOKE,       PONYTA,     "SLOW RIDE@@"
-	db $DD, $DD, $DD, ABILITY_2 | HASTY, MALE,   POKE_BALL,   RAWST_BERRY
+	db $DD, $DD, $DD, ABILITY_2 | HASTY, MALE,   POKE_BALL,   LUM_BERRY
 	dw 15832
 	db "PAULIE@@", $00
 ; TRADE_WITH_ALICE_FOR_GLIGAR in Twinkle Town
@@ -17,7 +17,7 @@ NPCTrades:
 	db "ALICE@@@", $00
 ; TRADE_WITH_EMY_FOR_SCRAGGY in Luster City Residential
 	db 3, CROAGUNK,       SCRAGGY,   "SHAGGY@@@@@"
-	db $DD, $DD, $DD, ABILITY_2 | JOLLY, MALE,   POKE_BALL,   SHED_SHELL
+	db $DD, $DD, $DD, ABILITY_2 | JOLLY, MALE,   POKE_BALL,   LUM_BERRY
 	dw 37351
 	db "EMY@@@@@", $00
 ; TRADE_WITH_TABBY_FOR_HOUNDOUR in Luster City Business
@@ -32,12 +32,12 @@ NPCTrades:
 	db "CARRIE@@", $00
 ; TRADE_WITH_MARTY_FOR_MIENFOO in Komore Village
 	db 6, GIRAFARIG,  MIENFOO,     "KURIRIN@@@@"
-	db $DD, $DD, $DD, ABILITY_2 | LONELY, MALE, POKE_BALL,    BLACK_BELT
+	db $DD, $DD, $DD, ABILITY_2 | LONELY, MALE, POKE_BALL,    MACHO_BRACE
 	dw 50082
 	db "MARTY@@@", $00
 ; TRADE_WITH_BEV_FOR_VOLTORB in Radiant Town
 	db 7, SUNKERN, VOLTORB,      "BOOMER@@@@@"
-	db $DD, $DD, $DD, HIDDEN_ABILITY | LAX,   MALE,   POKE_BALL,    MACHO_BRACE
+	db $DD, $DD, $DD, HIDDEN_ABILITY | LAX,   MALE,   POKE_BALL,    LUM_BERRY
 	dw 63426
 	db "BEV@@@@@", $00
 ; TRADE_WITH_BILL_FOR_FLITTLE in Route 11 Gate

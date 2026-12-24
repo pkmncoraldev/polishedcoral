@@ -178,7 +178,7 @@ ItemIconPointers:
 	dba EvioliteIcon
 	dba ExpertBeltIcon
 	dba FocusSashIcon
-	dba GripClawIcon
+	dba NoItemIcon
 	dba LifeOrbIcon
 	dba LightClayIcon
 	dba MetronomeIIcon

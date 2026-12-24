@@ -19,10 +19,10 @@ AI_SwitchOrTryItem: ; 38000
 	and a
 	ret nz
 
-	farcall GetEnemyItem
-	ld a, b
-	cp HELD_SHED_SHELL
-	jr z, .can_switch
+;	farcall GetEnemyItem
+;	ld a, b
+;	cp HELD_SHED_SHELL
+;	jr z, .can_switch
 
 	; check if we're trapped by an ability
 	ldh a, [hBattleTurn]

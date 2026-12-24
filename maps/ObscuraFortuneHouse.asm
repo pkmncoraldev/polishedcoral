@@ -1306,7 +1306,7 @@ TellerTapeText:
 	dw Music_DragonShrine
 	dw Music_SnareLeaderBattleText
 	dw Music_RBYWildBattleText
-	dw Music_Unused
+	dw Music_PokemonLeague
 	dw Music_Unused
 	dw Music_Unused
 	dw Music_Unused
@@ -1803,13 +1803,20 @@ Music_BarText:
 	prompt
 	
 Music_CyclingText:
-	text "CYCLING"
-	line "TODO"
+	text "You're zooming"
+	line "along a highway."
+	
+	para "I see it on the"
+	line "side of the road."
 	prompt
 	
-Music_RivalBattle2Text:
- 	text "RIVAL BATTLE 2"
-	line "TODO"
+Music_RivalBattle2Text:	
+ 	text "The GYM LEADER in"
+	line "this very town…"
+	
+	para "You must give him"
+	line "something in"
+	cont "exchange."
 	prompt
 	
 Music_AutumnText:
@@ -1887,8 +1894,11 @@ Music_LuminaText:
 	prompt
 	
 Music_DragonShrine:
-	text "DRAGON SHRINE"
-	line "TODO"
+	text "A village ELDER…"
+	
+	para "He gives it to"
+	line "you for a job"
+	cont "well done."
 	prompt
 	
 Music_SnareLeaderBattleText:
@@ -1898,7 +1908,16 @@ Music_SnareLeaderBattleText:
 	prompt
 	
 Music_RBYWildBattleText:
- 	text "LEGENDARY BIRDS"
+ 	text "You catch 3 great"
+	line "#MON."
+	
+	para "You should return"
+	line "to the one who"
+	cont "told you of them."
+	prompt
+	
+Music_PokemonLeague:
+	text "#MON LEAGUE"
 	line "TODO"
 	prompt
 	

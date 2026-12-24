@@ -147,6 +147,7 @@ AbilityNames:
 	dw Triage
 	dw Defeatist
 	dw Opportunist
+	dw Protosynthesis
 
 NoAbility:     db "-","-","-","@"
 Stench:        db "STENCH@"
@@ -296,6 +297,7 @@ FlowerGift:	   db "FLOWER GIFT@"
 Triage:        db "TRIAGE@"
 Defeatist:	   db "DEFEATIST@"
 Opportunist:   db "OPPORTUNIST@"
+Protosynthesis:  db "PROTOSYNTHESIS@"
 
 
 AbilityDescriptions:
@@ -447,6 +449,7 @@ AbilityDescriptions:
 	dw TriageDescription
 	dw DefeatistDescription
 	dw OpportunistDescription
+	dw ProtosynthesisDescription
 
 NoAbilityDescription:
 	db    "Abilities are"
@@ -1023,3 +1026,7 @@ DefeatistDescription:
 OpportunistDescription:
 	db    "Copies the foe's"
 	next1 "stat increases.@"
+	
+ProtosynthesisDescription:
+	db    "Boosts its ATTACK"
+	next1 "in sunshine.@"

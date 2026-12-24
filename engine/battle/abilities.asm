@@ -1653,8 +1653,9 @@ OffensiveDamageAbilities:
 	dbw PIXILATE, PixilateAbility
 	dbw STRONG_JAW,	StrongJawAbility
 	dbw REFRIGERATE, RefrigerateAbility
-	dbw FLOWER_GIFT, SolarPowerAbility
+	dbw FLOWER_GIFT, FlowerGiftAbilityOffense
 	dbw DEFEATIST, DefeatistAbility
+	dbw PROTOSYNTHESIS, ProtosynthesisAbility
 	dbw -1, -1
 
 DefensiveDamageAbilities:
@@ -1789,6 +1790,22 @@ SolarPowerAbility:
 	ret nz
 	ld a, $32
 	jp ApplySpecialAttackDamageMod
+	
+FlowerGiftAbilityOffense:
+; 150% attack in sun
+	call GetWeatherAfterCloudNine
+	cp WEATHER_SUN
+	ret nz
+	ld a, $32
+	jp ApplyPhysicalAttackDamageMod
+	
+ProtosynthesisAbility:
+; 130% attack in sun
+	call GetWeatherAfterCloudNine
+	cp WEATHER_SUN
+	ret nz
+	ld a, $da
+	jp ApplyPhysicalAttackDamageMod
 
 IronFistAbility:
 ; 150% damage for punching moves

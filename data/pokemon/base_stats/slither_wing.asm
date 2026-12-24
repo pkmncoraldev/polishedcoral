@@ -8,9 +8,9 @@
 	db NO_ITEM ; item 2
 	dn GENDERLESS, 3 ; gender, step cycles to hatch
 	dn 7, 7 ; frontpic dimensions
-	db NO_ABILITY;PROTOSYNTHESIS ; ability 1
-	db NO_ABILITY;PROTOSYNTHESIS ; ability 2
-	db NO_ABILITY;PROTOSYNTHESIS ; hidden ability
+	db PROTOSYNTHESIS ; ability 1
+	db PROTOSYNTHESIS ; ability 2
+	db PROTOSYNTHESIS ; hidden ability
 	db SLOW ; growth rate
 	dn NO_EGGS, NO_EGGS ; egg groups
 

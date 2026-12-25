@@ -33,8 +33,6 @@ LusterApartment3_2F_NPC:
 	waitbutton
 	closetext
 	end
-
-	jumptextfaceplayer LusterApartment3_2F_NPC_Text
 	
 LusterApartment3_2F_NPC_Text1:
 	text "Not only do #-"

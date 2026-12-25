@@ -91,7 +91,7 @@ TrainerRoute15_1:
 	cont "island for months!"
 	
 	para "My wife and child"
-	line "must be so worried!"
+	line "must be worried!"
 	done
 
 .BeatenText:

@@ -48,6 +48,7 @@ Marts: ; 160a9
 	dw LuminaBar
 	dw LusterMallPosters
 	dw LusterMallDoll
+	dw BeaconMart
 MartsEnd:
 
 
@@ -576,8 +577,26 @@ ObscuraMart:
 	db GREAT_BALL
 	db ULTRA_BALL
 	db HYPER_POTION
+	db MAX_POTION
 	db REVIVE
 	db ESCAPE_ROPE
+	db MAX_REPEL
+	db FULL_HEAL
+	db X_ATTACK
+	db X_DEFEND
+	db X_SPEED
+	db X_SPCL_ATK
+	db X_SPCL_DEF
+	db -1
+	
+BeaconMart:
+	db 14 ; # items
+	db POKE_BALL
+	db ULTRA_BALL
+	db HYPER_POTION
+	db MAX_POTION
+	db FULL_RESTORE
+	db REVIVE
 	db SUPER_REPEL
 	db MAX_REPEL
 	db FULL_HEAL

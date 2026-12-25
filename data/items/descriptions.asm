@@ -931,8 +931,8 @@ LightClayDesc:
 	next "of barrier moves.@"
 
 MetronomeIDesc:
-	db   "Powers up moves"
-	next "used again. (HOLD)@"
+	db   "Boosts repeatedly"
+	next "used moves. (HOLD)@"
 
 RockyHelmetDesc:
 	db   "Damages foe on"

@@ -16,7 +16,7 @@ MtOnwaB1F_MapScriptHeader:
 
 	db 0 ; bg events
 
-	db 10 ; object events
+	db 12 ; object events
 	tmhmball_event  2, 4, TM_FLAME_CHARGE, EVENT_TM65
 	itemball_event 32, 7, RARE_CANDY, 1, EVENT_MT_ONWA_B1F_POKE_BALL_2
 	itemball_event 10,18, GREAT_BALL, 1, EVENT_MT_ONWA_B1F_POKE_BALL_3
@@ -27,6 +27,8 @@ MtOnwaB1F_MapScriptHeader:
 	person_event SPRITE_ROCKER, 21, 19, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, (1 << 3) | PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, LavaCaveBF1NPC2, -1
 	tapeball_event 21,  6, MUSIC_LAVA, 1, EVENT_MUSIC_LAVA
 	smashrock_event  4,  6
+	tmhmball_event  5,  2, TM_FLAMETHROWER, EVENT_TM35
+	strengthboulder_event  4,  3, -1
 	
 LavaCaveBF1Trainer1:
 	generictrainer FIREBREATHER, MORT, EVENT_BEAT_MT_ONWA_B1F_TRAINER_1, .SeenText, .BeatenText

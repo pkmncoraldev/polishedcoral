@@ -32,7 +32,7 @@ NPCTrades:
 	db "CARRIE@@", $00
 ; TRADE_WITH_MARTY_FOR_MIENFOO in Komore Village
 	db 6, GIRAFARIG,  MIENFOO,     "KURIRIN@@@@"
-	db $DD, $DD, $DD, ABILITY_2 | LONELY, MALE, POKE_BALL,    MACHO_BRACE
+	db $DD, $DD, $DD, ABILITY_2 | LONELY, MALE, POKE_BALL,    MUSCLE_BAND
 	dw 50082
 	db "MARTY@@@", $00
 ; TRADE_WITH_BEV_FOR_VOLTORB in Radiant Town
@@ -42,6 +42,6 @@ NPCTrades:
 	db "BEV@@@@@", $00
 ; TRADE_WITH_BILL_FOR_FLITTLE in Route 11 Gate
 	db 8, DROWZEE, FLITTLE,      "CLEO@@@@@@@"
-	db $DD, $DD, $DD, ABILITY_2 | MODEST,   FEMALE,   POKE_BALL,    ABILITY_CAP
+	db $DD, $DD, $DD, ABILITY_1 | MODEST,   FEMALE,   POKE_BALL,    WISE_GLASSES
 	dw 39821
 	db "BILL@@@@", $00

@@ -185,40 +185,44 @@ LusterMart:
 	db -1
 	
 LusterMallElectronics:
-	db 5 ; # items
+	db 6 ; # items
 	db UP_GRADE
 	db LINK_CABLE
 	db WIDE_LENS
 	db ZOOM_LENS
+	db SCOPE_LENS
 	db LIGHT_BALL
 	db -1
 	
 LusterMallElectronics2:
-	db 6 ; # items
-	db UP_GRADE
-	db LINK_CABLE
-	db WIDE_LENS
-	db ZOOM_LENS
-	db LIGHT_BALL
-	db ELECTIRIZER
-	db -1
-	
-LusterMallElectronics3:
-	db 6 ; # items
-	db UP_GRADE
-	db LINK_CABLE
-	db WIDE_LENS
-	db ZOOM_LENS
-	db LIGHT_BALL
-	db MAGMARIZER
-	db -1
-	
-LusterMallElectronics4:
 	db 7 ; # items
 	db UP_GRADE
 	db LINK_CABLE
 	db WIDE_LENS
 	db ZOOM_LENS
+	db SCOPE_LENS
+	db LIGHT_BALL
+	db ELECTIRIZER
+	db -1
+	
+LusterMallElectronics3:
+	db 7 ; # items
+	db UP_GRADE
+	db LINK_CABLE
+	db WIDE_LENS
+	db ZOOM_LENS
+	db SCOPE_LENS
+	db LIGHT_BALL
+	db MAGMARIZER
+	db -1
+	
+LusterMallElectronics4:
+	db 8 ; # items
+	db UP_GRADE
+	db LINK_CABLE
+	db WIDE_LENS
+	db ZOOM_LENS
+	db SCOPE_LENS
 	db LIGHT_BALL
 	db ELECTIRIZER
 	db MAGMARIZER

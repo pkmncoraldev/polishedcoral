@@ -970,14 +970,13 @@ TM34Text:
 	prompt
 
 TM35Text:
-	text "It's on ROUTE 26."
+	text "It's deep inside"
+	line "MT. ONWA near a"
+	cont "different TM."
 	
-	para "Head NORTH and"
-	line "climb a great"
-	cont "waterfall."
-	
-	para "You'll find it"
-	line "there."
+	para "You must push a"
+	line "heavy boulder to"
+	cont "reach it."
 	prompt
 
 TM36Text:

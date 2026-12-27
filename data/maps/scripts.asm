@@ -17,6 +17,7 @@ INCLUDE "maps/DuskPokeCenter.asm"
 INCLUDE "maps/KomorePokeCenter.asm"
 INCLUDE "maps/BrightPokeCenter.asm"
 INCLUDE "maps/ObscuraPokeCenter.asm"
+INCLUDE "maps/BeaconPokeCenter.asm"
 
 
 SECTION "Pokemon Mart Scripts 1", ROMX
@@ -34,6 +35,7 @@ INCLUDE "maps/DuskMart.asm"
 INCLUDE "maps/KomoreMart.asm"
 INCLUDE "maps/BrightMart.asm"
 INCLUDE "maps/ObscuraMart.asm"
+INCLUDE "maps/BeaconMart.asm"
 
 
 SECTION "Dungeon Scripts", ROMX
@@ -593,6 +595,8 @@ INCLUDE "maps/BorealIslet.asm"
 INCLUDE "maps/TempestIslet.asm"
 INCLUDE "maps/EmberIslet.asm"
 INCLUDE "maps/Route33House.asm"
+INCLUDE "maps/BeaconHouse1.asm"
+INCLUDE "maps/BeaconHouse2.asm"
 
 SECTION "League Scripts", ROMX
 INCLUDE "maps/PokemonLeagueInside.asm"

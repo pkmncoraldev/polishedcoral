@@ -62,8 +62,8 @@
 	tilecoll WALL, WALL, WALL, WALL ; 3d
 	tilecoll WALL, WALL, WALL, WALL ; 3e
 	tilecoll WALL, WALL, WALL, WALL ; 3f
-	tilecoll SKATE, WALL, SKATE, SKATE ; 40
-	tilecoll WALL, DOOR, SKATE, SKATE ; 41
+	tilecoll SKATE, SKATE, SKATE, SKATE ; 40
+	tilecoll SKATE, SKATE, SKATE, SKATE ; 41
 	tilecoll DOOR, WALL, SKATE, SKATE ; 42
 	tilecoll SKATE, SKATE, SKATE, SKATE ; 43
 	tilecoll FLOOR, FLOOR, WALL, HEADBUTT_TREE ; 44
@@ -118,16 +118,16 @@
 	tilecoll HEADBUTT_TREE, FLOOR, SKATE, SKATE ; 75
 	tilecoll WALL, WALL, WALL, WALL ; 76
 	tilecoll WALL, WALL, WALL, WALL ; 77
-	tilecoll GRIND, GRIND, GRIND, WALL ; 78
-	tilecoll GRIND, GRIND, WALL, GRIND ; 79
+	tilecoll SKATE, SKATE, GRIND, GRIND ; 78
+	tilecoll SKATE, SKATE, GRIND, GRIND ; 79
 	tilecoll SKATE, SKATE, HEADBUTT_TREE, SKATE ; 7a
 	tilecoll SKATE, SKATE, SKATE, HEADBUTT_TREE ; 7b
-	tilecoll GRIND, WALL, GRIND, GRIND ; 7c
-	tilecoll WALL, GRIND, GRIND, GRIND ; 7d
+	tilecoll GRIND, WALL, GRIND, WALL ; 7c
+	tilecoll WALL, GRIND, WALL, GRIND ; 7d
 	tilecoll SKATE, WALL, SKATE, WALL ; 7e
 	tilecoll WALL, SKATE, WALL, SKATE ; 7f
-	tilecoll SKATE, SKATE, SKATE, WALL ; 80
-	tilecoll SKATE, SKATE, WALL, SKATE ; 81
+	tilecoll GRIND, GRIND, SKATE, SKATE ; 80
+	tilecoll GRIND, GRIND, SKATE, SKATE ; 81
 	tilecoll HEADBUTT_TREE, SKATE, HEADBUTT_TREE, SKATE ; 82
 	tilecoll SKATE, HEADBUTT_TREE, SKATE, HEADBUTT_TREE ; 83
 	tilecoll SKATE, WALL, SKATE, SKATE ; 84
@@ -164,3 +164,4 @@
 	tilecoll PUDDLE, FLOOR, PUDDLE, PUDDLE ; a3
 	tilecoll DIVE, DIVE, DIVE, DIVE ; a4
 	tilecoll FLOOR, WALL, PUDDLE, PUDDLE ; a5
+	tilecoll SKATE, SKATE, WALL, SKATE ; a6

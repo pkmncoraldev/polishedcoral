@@ -92,7 +92,8 @@ PokemonLeagueInsideGuard2:
 	
 PokemonLeagueInsideClerkText1:
 	text "Welcome to the"
-	line "tourney!"
+	line "#MON LEAGUE"
+	cont "TOURNAMENT!"
 	
 	para "Please have your"
 	line "ticket ready and-"
@@ -101,7 +102,7 @@ PokemonLeagueInsideClerkText1:
 	line "Wait a sec!"
 	
 	para "You're a"
-	line "competetor, not"
+	line "competitor, not"
 	cont "a spectator!"
 	
 	para "Congratulations"
@@ -109,11 +110,11 @@ PokemonLeagueInsideClerkText1:
 	
 	para "Make sure you and"
 	line "your #MON are"
-	cont "ready to go,"
+	cont "ready to go."
 	
-	para "before entering"
-	line "the door on the"
-	cont "right."
+	para "Then talk to the"
+	line "man by the door"
+	cont "on the right."
 	
 	para "Good luck!"
 	done

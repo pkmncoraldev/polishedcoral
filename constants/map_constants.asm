@@ -491,7 +491,7 @@ DEF MAP_NONE   EQU 0
 	map_const OBSCURA_MACHO_BRACE_HOUSE,				   4,  4 ; 10
 	map_const OBSCURA_GYM_SPEECH_HOUSE,					   4,  4 ; 11
 	map_const OBSCURA_MUSICIAN_HOUSE,					   4,  4 ; 12
-	map_const POKEMON_LEAGUE_OUTSIDE,					  21, 16 ; 13
+	map_const POKEMON_LEAGUE_OUTSIDE,					  21, 13 ; 13
 	map_const OBSCURA_MUSEUM_RESEARCH,					   4,  3 ; 14
 	
 	newgroup													 ; 25
@@ -542,6 +542,10 @@ DEF MAP_NONE   EQU 0
 	map_const TEMPEST_ISLET,							  10, 15 ; 4
 	map_const EMBER_ISLET,								  10, 15 ; 5
 	map_const ROUTE_33_HOUSE,			  		       	   4,  4 ; 6
+	map_const BEACON_MART,                                 6,  4 ; 7
+	map_const BEACON_POKECENTER,               	           6,  4 ; 8
+	map_const BEACON_HOUSE_1,                              4,  4 ; 9
+	map_const BEACON_HOUSE_2,                              4,  4 ; 10
 	
 	newgroup													 ; EVO LOCATIONS GROUP
 	map_const ICE_CAVE_ICE_ROCK_ROOM,					   5,  5 ; 1

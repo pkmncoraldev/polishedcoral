@@ -957,7 +957,7 @@ LoadSpecialMapPalette: ; 494ac
 	call LoadSingleBGPal
 .beacon_cont
 	ld a, [wXCoord]
-	cp $11
+	cp $12
 	jp nc, .do_nothing
 	ld a, [wYCoord]
 	cp $0f

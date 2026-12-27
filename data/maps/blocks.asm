@@ -17,6 +17,7 @@ DuskPokeCenter_BlockData:
 KomorePokeCenter_BlockData:
 BrightPokeCenter_BlockData:
 ObscuraPokeCenter_BlockData:
+BeaconPokeCenter_BlockData:
 	INCBIN "maps/PokeCenter.ablk.lz"
 
 GlintMart_BlockData:
@@ -32,6 +33,7 @@ DuskMart_BlockData:
 KomoreMart_BlockData:
 BrightMart_BlockData:
 ObscuraMart_BlockData:
+BeaconMart_BlockData:
 GenericMart_BlockData:: ; used by tilesets/palettes.asm:LoadSpecialMapPalette
 	INCBIN "maps/Mart.ablk.lz"
 	
@@ -89,6 +91,7 @@ DuskHouse1_BlockData:
 BrightHouse3_BlockData:
 Route11House_BlockData:
 ObscuraGymSpeechHouse_BlockData:
+BeaconHouse1_BlockData:
 	INCBIN "maps/NormalHouse1.ablk.lz"
 	
 SunsetGengarHouse_BlockData:
@@ -112,6 +115,7 @@ DuskHouse3_BlockData:
 BrightHouse2_BlockData:
 RadiantHouse_BlockData:
 ObscuraMusicianHouse_BlockData:
+BeaconHouse2_BlockData:
 	INCBIN "maps/NormalHouse3.ablk.lz"
 	
 DuskHouse2_BlockData:

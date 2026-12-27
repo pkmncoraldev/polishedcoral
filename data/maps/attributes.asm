@@ -886,3 +886,7 @@ ENDM
 	map_attributes PokemonLeagueArena, POKEMON_LEAGUE_ARENA, 0, 0
 	map_attributes PokemonLeagueWaitingRoom, POKEMON_LEAGUE_WAITING_ROOM, 0, 0
 	map_attributes GlintGroveNorth, GLINT_GROVE_NORTH, $11, 0
+	map_attributes BeaconMart, BEACON_MART, 0, 0
+	map_attributes BeaconPokeCenter, BEACON_POKECENTER, 0, 0
+	map_attributes BeaconHouse1, BEACON_HOUSE_1, 0, 0
+	map_attributes BeaconHouse2, BEACON_HOUSE_2, 0, 0

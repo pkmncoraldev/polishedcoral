@@ -135,7 +135,7 @@ KomoreHouse3NPC3Volcarona:
 	iffalse KomoreHouse3NPC3No
 	if_not_equal VOLCARONA, KomoreHouse3NPC3Wrong
 	writetext KomoreHouse3NPC3Text6
-;	setevent EVENT_DECO_VOLCARONA_DOLL
+	setevent EVENT_DECO_VOLCARONA_DOLL
 	writetext GiveVolcaronaDollText
 	playsound SFX_ITEM
 	waitsfx
@@ -153,7 +153,7 @@ KomoreHouse3NPC3Cursola:
 	iffalse KomoreHouse3NPC3No
 	if_not_equal CURSOLA, KomoreHouse3NPC3Wrong
 	writetext KomoreHouse3NPC3Text6
-;	setevent EVENT_DECO_JUMBO_CURSOLA_DOLL
+	setevent EVENT_DECO_CURSOLA_DOLL
 	writetext GiveCursolaDollText
 	playsound SFX_ITEM
 	waitsfx
@@ -218,7 +218,8 @@ PutAwayMagbyDollText:
 	
 GiveMamoswineDollText:
 	text "<PLAYER> received"
-	line "BIG MAMOSWINE DOLL!"
+	line "BIG MAMOSWINE"
+	cont "DOLL!"
 	done
 	
 PutAwayMamoswineDollText:
@@ -240,11 +241,11 @@ PutAwayVolcaronaDollText:
 	
 GiveCursolaDollText:
 	text "<PLAYER> received"
-	line "JUMBO CURSOLA DOLL!"
+	line "CURSOLA DOLL!"
 	done
 	
 PutAwayCursolaDollText:
-	text "JUMBO CURSOLA DOLL"
+	text "CURSOLA DOLL"
 	line "was sent to the PC"
 	cont "in <PLAYER>'s room."
 	done
@@ -256,22 +257,27 @@ KomoreHouse3NPC1Text:
 	
 	para "We don't even"
 	line "have wild PIKACHU"
-	cont "around here!"
+	cont "around here…"
+	
+	para "I think she's"
+	line "making up stories"
+	cont "so we'll buy her"
+	cont "new toys!"
 	done
 	
 KomoreHouse3NPC2Text:
-	text "Our little girl's"
-	line "dolls keep going"
-	cont "missing."
+	text "Our little girl"
+	line "loves #MON."
 	
-	para "She keeps making"
-	line "up tall tales"
-	cont "about a PIKACHU"
-	cont "taking them."
+	para "She collects dolls"
+	line "of many different"
+	cont "kinds of #MON."
 	
-	para "I think she just"
-	line "wants us to buy"
-	cont "her new toys!"
+	para "Recently, she has"
+	line "even started"
+	cont "mimicking them."
+	
+	para "She's not half bad!"
 	done
 	
 KomoreHouse3NPC3Text1:
@@ -283,7 +289,7 @@ KomoreHouse3NPC3Text1:
 	para "It's true!"
 	
 	para "PIKACHU usually"
-	line "sounds like,"
+	line "sounds like:"
 	done
 	
 KomoreHouse3NPC3Text2:
@@ -313,7 +319,7 @@ KomoreHouse3NPC3Text4:
 	
 	para "If you show me"
 	line "a #MON that"
-	cont "sounds like,"
+	cont "sounds like:"
 	done
 	
 KomoreHouse3NPC3Text5:

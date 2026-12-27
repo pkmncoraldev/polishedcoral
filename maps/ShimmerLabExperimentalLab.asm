@@ -74,7 +74,7 @@ ShimmerLabExperimentalLabBook:
 	farwritetext StdBlankText
 	pause 6
 	writetext ShimmerLabExperimentalLabBookTextWhich
-	loadmenudata CoverDomeMenuDataHeader
+	loadmenudata CoverPlumeMenuDataHeader
 	verticalmenu
 	closewindow
 	if_equal $1, .cover
@@ -153,7 +153,7 @@ ShimmerLabFossilCutscene:
 	jump .maybe_later
 
 .own_cover_and_plume
-	loadmenu CoverDomeMenuDataHeader
+	loadmenu CoverPlumeMenuDataHeader
 	verticalmenu
 	closewindow
 	ifequal $1, ResurrectCoverFossil
@@ -173,7 +173,7 @@ ShimmerLabFossilCutscene:
 	spriteface SHIMMER_LAB_EXPERIMENTAL_LAB_SCIENTIST, UP
 	end
 
-CoverDomeMenuDataHeader:
+CoverPlumeMenuDataHeader:
 	db $40 ; flags
 	db 04, 00 ; start coords
 	db 11, 15 ; end coords
@@ -184,7 +184,7 @@ CoverDomeMenuDataHeader:
 	db $80 ; flags
 	db 3 ; items
 	db "COVER FOSSIL@"
-	db "DOME FOSSIL@"
+	db "PLUME FOSSIL@"
 	db "CANCEL@"
 	
 ResurrectCoverFossil:

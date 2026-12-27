@@ -288,7 +288,7 @@ Route10MinaText5:
 	
 Route10MinaText6:
 	text "“A Gentle"
-	cont "Snowfall”."
+	line "Snowfall”."
 	done
 	
 Route10MinaText7:

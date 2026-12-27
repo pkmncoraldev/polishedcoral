@@ -421,7 +421,7 @@ LedianRanger_FinalPkmnText:
 	prompt
 
 PoliceCaptain_FinalPkmnText:
-	text "NO! <WAIT_S>NO! <WAIT_S>NO! <WAIT_S>NO! <WAIT_S>NO!"
+	text "NO! <WAIT_S>NO! <WAIT_S>NO! <WAIT_S>NO!"
 	
 	para "Respect my"
 	line "authority!"

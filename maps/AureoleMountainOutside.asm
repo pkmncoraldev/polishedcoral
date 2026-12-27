@@ -244,7 +244,7 @@ AureoleMountainOutsideWellText1:
 	
 AureoleMountainOutsideWellText2:
 	text "<PLAYER> tossed"
-	line "down the @"
+	line "down @"
 	text_from_ram wStringBuffer1
 	text "."
 	done

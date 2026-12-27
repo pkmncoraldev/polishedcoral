@@ -289,7 +289,8 @@ LusterSpamBuilding_RightRoom_NPC4Text2:
 	line "You win."
 	
 	para "I'll take you off"
-	line "call list, geez!"
+	line "the call list,"
+	cont "geez!"
 	
 	para "You know, it"
 	line "wouldn't hurt you"

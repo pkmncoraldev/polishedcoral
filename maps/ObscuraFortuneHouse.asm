@@ -332,7 +332,7 @@ ObscuraFortuneHouseTellerText1:
 	
 	para "Welcome to AUNTIE"
 	line "ENIGMA'S DISCOUNT"
-	cont "HOUSE 'O FORTUNES!"
+	cont "HOUSE O' FORTUNES!"
 	
 	para "You see my ad on"
 	line "ROUTE 22?"
@@ -368,7 +368,7 @@ ObscuraFortuneHouseTellerText2:
 ObscuraFortuneHouseTellerText3:
 	text "Welcome to AUNTIE"
 	line "ENIGMA'S DISCOUNT"
-	cont "HOUSE 'O FORTUNES!"
+	cont "HOUSE O' FORTUNES!"
 	
 	para "You want your"
 	line "fortune told?"
@@ -865,6 +865,7 @@ TM22Text:
 	para "It's on the shore,"
 	line "but you have to"
 	cont "SURF to get it."
+	prompt
 
 TM23Text:
 	text "It's in a house in"
@@ -1753,8 +1754,8 @@ Music_DarknessText:
 	prompt
 	
 Music_ShimmerCityText:
- 	text "It's in SHIMMER"
-	line "CITY."
+ 	text "It's in PORT"
+	line "SHIMMER."
 	
 	para "It's in a dark,"
 	line "wet place."

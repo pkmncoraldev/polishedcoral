@@ -110,7 +110,7 @@ GlintTeaHouseTeaLadyText3:
 	done
 	
 GlintTeaHouseTeaLadyText4:
-	text "Sorry sweetie…"
+	text "Sorry, sweetie…"
 	
 	para "I need 4 FLOWER"
 	line "PETALS to make"

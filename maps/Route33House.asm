@@ -412,9 +412,10 @@ Route33HouseNPCZapdosText1:
 	para "It used to roost"
 	line "on TEMPEST ISLET."
 	
-	para "That's the southern-"
-	line "most islet in the"
-	cont "ROUTE 33 lagoon."
+	para "That's the"
+	line "southernmost islet"
+	cont "in the ROUTE 33"
+	cont "lagoon."
 	done
 	
 Route33HouseNPCZapdosText2:
@@ -445,8 +446,8 @@ Route33HouseNPCZapdosText3:
 	
 Route33HouseNPCArticunoText1:
 	text "ARTICUNO, the bird"
-	line "they say chills the"
-	cont "very air itself!"
+	line "they say chills"
+	cont "the air itself!"
 	
 	para "It used to roost"
 	line "on BOREAL ISLET."

@@ -102,7 +102,7 @@ GlintApt22FNpc2Text2:
 GlintApt22FNpc2TextNoRoom:
 	text "Oh!<WAIT_M>"
 	line "You seem to be"
-	line "carrying too much!"
+	cont "carrying too much!"
 	done
 	
 GlintApt22FNpc2Text3:

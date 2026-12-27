@@ -34,6 +34,6 @@ DecorationNames:
 	db "#BALL POSTER@"
 	db "TOWN MAP@"
 	db "MINA's PAINTING@"
-	db "MUSUEM PHOTO@"
+	db "MUSEUM PHOTO@"
 	db "WOOPER DOLL@"
 	db "CURSOLA DOLL@"

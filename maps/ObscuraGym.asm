@@ -295,7 +295,7 @@ ObscuraGymRockyReturnStoneText3:
 ObscuraGymRockyReturnStoneText4:
 	text "I guess you want a"
 	line "reward for your"
-	cont "effort, huh."
+	cont "effort, huh?"
 	
 	para "It's only fair."
 	done

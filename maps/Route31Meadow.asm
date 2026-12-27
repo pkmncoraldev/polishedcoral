@@ -543,9 +543,9 @@ Route31MinaMinaWinText:
 	done
 	
 Route31MinaDozeOffText:
-	text "<PLAYER> drifted off"
-	line "while MINA kept"
-	cont "blabbering on…"
+	text "<PLAYER> drifted"
+	line "off while MINA"
+	cont "kept blabbering…"
 	done
 	
 Route31Easel:

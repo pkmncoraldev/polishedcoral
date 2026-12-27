@@ -260,7 +260,7 @@ WestTrainCabEngineerText6:
 	
 	para "Why don't we keep"
 	line "this between you"
-	cont "and me."
+	cont "and me?"
 	
 	para "You will, <WAIT_S>won't"
 	line "you?"

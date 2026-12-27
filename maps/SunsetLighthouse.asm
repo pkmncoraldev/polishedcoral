@@ -1263,8 +1263,8 @@ AbnerExplainRewardText1:
 AbnerExplainRewardText2:
 	text "That charm will"
 	line "boost the amount"
-	cont "EXP. POINTS you"
-	cont "earn in battle!"
+	cont "of EXP. POINTS"
+	cont "you earn!"
 	
 	para "You can turn its"
 	line "effect off and on"

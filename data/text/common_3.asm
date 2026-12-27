@@ -1052,7 +1052,7 @@ UnknownText_0x1c5c7b::
 	db "@@"
 	
 PollenPouchText::
-	text "POLLEN PUFFS:"
+	text "POLLEN PUFFs:"
 	line "@"
 	deciram wPollenSteps, 2, 4
 	db "@@"

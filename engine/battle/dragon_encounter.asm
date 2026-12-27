@@ -93,7 +93,7 @@ DragonEncounter::
 	
 RivalFakeOutEndingText:
 	text "I think I finally"
-	line "get what you have,"
+	line "get what you have"
 	cont "that I lack."
 	
 	para "What separates a"
@@ -121,7 +121,7 @@ DragonEncounterText2:
 	done
 	
 DragonEncounterText3:
-	text "<RIVAL>:…<WAIT_L><WAIT_M>I think"
+	text "<RIVAL>: …<WAIT_L><WAIT_M>I think"
 	line "I understand."
 	
 	para "Ok, <PLAYER>!"

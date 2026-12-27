@@ -191,7 +191,7 @@ RadiantOrphanage1FErikaText2:
 	done
 	
 RadiantOrphanage1FErikaText3:
-	text "Oh, hello"
+	text "Oh, hello,"
 	line "<PLAYER>."
 	
 	para "I heard that you"
@@ -582,7 +582,7 @@ RadiantOrphanage1FLeilaniText7:
 	done
 	
 RadiantOrphanage1FGirlsText:
-	text "Coming GRAMMA!"
+	text "Coming, GRAMMA!"
 	done
 	
 RadiantOrphanage1FLockedDoorText:

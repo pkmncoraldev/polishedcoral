@@ -91,7 +91,7 @@ ItemNames::
 	db "ITEMFINDER@"
 	db "EXP.SHARE@"
 	db "EMPLOYEE ID@"
-	db "POKE FLUTE@"
+	db "# FLUTE@"
 	db "“THE THING”@"
 	db "TORCH@"
 	db "OLD KEY@"

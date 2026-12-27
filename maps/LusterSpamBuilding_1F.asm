@@ -132,7 +132,7 @@ LusterSpamBuilding_1F_NPC1Text3:
 	
 LusterSpamBuilding_1F_NPC1Text4:
 	text "You need to speak"
-	line "to Head of"
+	line "to our Head of"
 	cont "Marketing."
 	
 	para "Take the elevator"

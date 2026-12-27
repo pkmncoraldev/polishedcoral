@@ -957,7 +957,7 @@ Inn1FSnareGirlScriptText3:
 	
 	para "And definitely"
 	line "don't look in the"
-	cont "trashcan."
+	cont "trash can."
 	
 	para "That would be a"
 	line "waste of time!"

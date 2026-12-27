@@ -183,7 +183,7 @@ LusterSkyscraper_3F_NPC3Text2:
 	
 	para "They kinda just"
 	line "stopped out of"
-	cont "the blue?"
+	cont "the blue."
 	
 	para "Did something"
 	line "happen down in the"

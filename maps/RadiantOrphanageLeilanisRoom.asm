@@ -306,7 +306,7 @@ RadiantOrphanageLeilanisRoomErikaSavedAlmostAllText2:
 	done
 	
 RadiantOrphanageLeilanisRoomErikaText1:
-	text "Oh GRAMMA…"
+	text "Oh, GRAMMA…"
 	done
 	
 RadiantOrphanageLeilanisRoomErikaText2:

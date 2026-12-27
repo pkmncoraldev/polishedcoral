@@ -518,7 +518,7 @@ GlintGymBookText9:
 	done
 	
 GlintGymBookText10:
-	text "A travel magezine."
+	text "A travel magazine."
 	
 	para "“Visit the beauti-"
 	line "ful ONWA KEYS."

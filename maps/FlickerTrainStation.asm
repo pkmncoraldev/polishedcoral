@@ -401,8 +401,8 @@ FlickerTrainStationClerkText8:
 	line "have no choice…"
 	
 	para "Do you want to take"
-	line "the TRAIN to LUSTER"
-	cont "CITY?"
+	line "the TRAIN to"
+	cont "LUSTER CITY?"
 	done
 	
 FlickerTrainStationClerkText9:

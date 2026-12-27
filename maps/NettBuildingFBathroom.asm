@@ -219,7 +219,7 @@ NettBuildingFBathroomDoor3Close:
 NettBuildingFBathroom_NPC_1_Text1:
 	text "Eeek!"
 	
-	para "This is the lady's"
+	para "This is the ladies'"
 	line "room!"
 	
 	para "What are you doing"
@@ -244,7 +244,7 @@ NettBuildingFBathroom_NPC_2_Text1:
 	text "Someone dropped"
 	line "something really"
 	cont "nasty in the"
-	cont "trashcan…"
+	cont "trash can…"
 	
 	para "Yuck!"
 	done

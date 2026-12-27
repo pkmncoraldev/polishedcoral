@@ -60,9 +60,9 @@ Route26NorthTrainer2:
 	generictrainer BIRD_KEEPER, SIDNEY, EVENT_BEAT_ROUTE_26_NORTH_TRAINER_2, .SeenText, .BeatenText
 
 	text "You can find some"
-	line "pretty fierce #-"
-	cont "MON here on windy"
-	cont "days!"
+	line "pretty fierce"
+	cont "#MON here on"
+	cont "windy days!"
 	done
 
 .SeenText:

@@ -68,7 +68,8 @@ TrainerNettBuilding4F_2:
 	line "secret identity?"
 	
 	para "Does that mean you"
-	line "my identity too!?"
+	line "know my identity"
+	cont "too!?"
 	done
 
 .BeatenText:

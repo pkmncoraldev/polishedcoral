@@ -1120,7 +1120,7 @@ _OakRating08::
 	
 _OakRating09::
 	text "Hold on…<WAIT_M>"
-	line "Does that mean?"
+	line "Does that mean…?"
 	
 	para "<WAIT_S>…It does!"
 	

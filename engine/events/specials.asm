@@ -753,8 +753,9 @@ MinaGoodbyeText2:
 	text "ALOLA,"
 	line "<PLAYER>."
 	
-	para "I mean, <WAIT_M>"
-	line "Goodbye!"
+	para "I mean…"
+	
+	para "Goodbye!"
 	
 	para "I'll never get"
 	line "used to that!"
@@ -764,7 +765,7 @@ MinaGoodbyeText3:
 	text "ALOLA,"
 	line "<PLAYER>."
 	
-	para "Gah! <WAIT_M> I did it"
+	para "Gah!<WAIT_M> I did it"
 	line "again!"
 	
 	para "Goodbye!"

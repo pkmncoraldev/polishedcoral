@@ -655,7 +655,7 @@ LusterTrainStationNPC3Text:
 LusterTrainStationNPC4Text:
 	text "If you're planning"
 	line "on frequently tra-"
-	cont "velling by train,"
+	cont "veling by train,"
 	
 	para "you'd better get"
 	line "a TRAIN PASS."

@@ -159,7 +159,7 @@ Route22TunnelCallback:
 Route22TunnelTrainer1:
 	generictrainer BIKER, REX, EVENT_BEAT_ROUTE_22_TUNNEL_TRAINER_1, .SeenText, .BeatenText
 
-	text "MOOMOO'S brings in"
+	text "MOOMOO's brings in"
 	line "a real bad crowd…"
 	
 	para "Just a bunch of"
@@ -177,7 +177,7 @@ Route22TunnelTrainer1:
 	cont "this tunnel,"
 	
 	para "you can find us"
-	line "at MOOMOO'S!"
+	line "at MOOMOO's!"
 	done
 
 .BeatenText:

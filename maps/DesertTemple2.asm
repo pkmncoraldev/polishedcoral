@@ -197,7 +197,7 @@ DesertTemple2FallOverAsm:
 DesertTempleBlackPearlText:
 	text "You should take it"
 	line "back to PROF. HILL"
-	cont "in SHIMMER CITY!"
+	cont "in PORT SHIMMER!"
 	done
 	
 DesertTemple2BrilliantLightText:

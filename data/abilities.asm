@@ -790,7 +790,7 @@ MagicGuardDescription:
 	next1 "from ATTACKs.@"
 
 NoGuardDescription:
-	db    "Insures ATTACKs by"
+	db    "Ensures ATTACKs by"
 	next1 "or against it hit.@"
 
 TechnicianDescription:

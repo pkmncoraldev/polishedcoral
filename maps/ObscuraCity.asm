@@ -169,7 +169,7 @@ ObscuraCityNPC2Text:
 	line "AUNTIE ENIGMA'S"
 	cont "fortune house?"
 	
-	para "I didn't used to"
+	para "I didn't use to"
 	line "buy into all that"
 	cont "mumbo-jumbo, but"
 	cont "I don't know…"

@@ -347,7 +347,7 @@ SpookHouseGhostText12:
 	done
 	
 SpookHouseTVTextOn:
-	text "Its just static."
+	text "It's just static."
 	done
 	
 SpookHouseTVTextOff:

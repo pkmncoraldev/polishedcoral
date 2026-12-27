@@ -141,7 +141,7 @@ NettBuilding1F_MensRoomText:
 	done
 	
 NettBuilding1F_LadiesRoomText:
-	text "LADY'S ROOM"
+	text "LADIES' ROOM"
 	done
 	
 NettBuilding1F_NPC_1_Text:

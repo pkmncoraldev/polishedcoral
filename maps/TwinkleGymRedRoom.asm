@@ -87,7 +87,7 @@ TwinkleGymCharlieTextBeforeBattle:
 	line "met on SUNBEAM"
 	cont "ISLAND!"
 	
-	para "How've you been!"
+	para "How've you been?"
 	
 	para "So you came to"
 	line "test your skills"

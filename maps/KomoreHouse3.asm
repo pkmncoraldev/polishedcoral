@@ -71,7 +71,19 @@ KomoreHouse3NPC3:
 	jump KomoreHouse3NPC3Electivire
 	
 KomoreHouse3NPC3Dolls:
-	
+	checkevent EVENT_DECO_ELEKID_DOLL
+	iffalse KomoreHouse3NPC3Electivire
+	checkevent EVENT_DECO_MAGBY_DOLL
+	iffalse KomoreHouse3NPC3Magmortar
+	checkevent EVENT_DECO_BIG_MAMOSWINE_DOLL
+	iffalse KomoreHouse3NPC3Mamoswine
+	checkevent EVENT_DECO_VOLCARONA_DOLL
+	iffalse KomoreHouse3NPC3Volcarona
+	checkevent EVENT_DECO_CURSOLA_DOLL
+	iffalse KomoreHouse3NPC3Cursola
+	writetext KomoreHouse3NPC3Text10
+	waitbutton
+	endtext
 	
 KomoreHouse3NPC3Electivire:
 	writetext KomoreHouse3NPC3Text4
@@ -81,7 +93,7 @@ KomoreHouse3NPC3Electivire:
 	iffalse KomoreHouse3NPC3No
 	if_not_equal ELECTIVIRE, KomoreHouse3NPC3Wrong
 	writetext KomoreHouse3NPC3Text6
-;	setevent EVENT_DECO_ELEKID_DOLL
+	setevent EVENT_DECO_ELEKID_DOLL
 	writetext GiveElekidDollText
 	playsound SFX_ITEM
 	waitsfx
@@ -99,7 +111,7 @@ KomoreHouse3NPC3Magmortar:
 	iffalse KomoreHouse3NPC3No
 	if_not_equal MAGMORTAR, KomoreHouse3NPC3Wrong
 	writetext KomoreHouse3NPC3Text6
-;	setevent EVENT_DECO_MAGBY_DOLL
+	setevent EVENT_DECO_MAGBY_DOLL
 	writetext GiveMagbyDollText
 	playsound SFX_ITEM
 	waitsfx
@@ -159,7 +171,7 @@ KomoreHouse3NPC3Cursola:
 	waitsfx
 	writetext PutAwayCursolaDollText
 	waitbutton
-	writetext KomoreHouse3NPC3Text9
+	writetext KomoreHouse3NPC3Text11
 	waitbutton
 	endtext
 	
@@ -347,7 +359,7 @@ KomoreHouse3NPC3Text8:
 	
 KomoreHouse3NPC3Text9:
 	text "Come and visit"
-	line "tomorrow, and I'll"
+	line "again, and I'll"
 	cont "share some more!"
 	done
 	
@@ -357,6 +369,14 @@ KomoreHouse3NPC3Text10:
 	cont "dollies to share."
 	
 	para "Don't be greedy!"
+	done
+	
+KomoreHouse3NPC3Text11:
+	text "I think that's"
+	line "all the dollies"
+	cont "I want to share."
+	
+	para "Bye bye!"
 	done
 	
 KomoreHouse3JigglyText:

@@ -43,18 +43,18 @@ LusterSkyscraper1ElevatorButton:
 .Floors1:
 	db 5 ; floors
 	elevfloor _1F, 3, LUSTER_SKYSCRAPER_1F
-	elevfloor _2F, 1, LUSTER_SKYSCRAPER_2F
-	elevfloor _3F, 1, LUSTER_SKYSCRAPER_3F
-	elevfloor _4F, 1, LUSTER_SKYSCRAPER_4F
-	elevfloor _5F, 1, LUSTER_SKYSCRAPER_5F
+	elevfloor _14F, 1, LUSTER_SKYSCRAPER_2F
+	elevfloor _29F, 1, LUSTER_SKYSCRAPER_3F
+	elevfloor _42F, 1, LUSTER_SKYSCRAPER_4F
+	elevfloor _55F, 1, LUSTER_SKYSCRAPER_5F
 	db -1 ; end
 	
 .Floors2:
 	db 6 ; floors
 	elevfloor _B1F, 1, LUSTER_SKYSCRAPER_B1F
 	elevfloor _1F, 3, LUSTER_SKYSCRAPER_1F
-	elevfloor _2F, 1, LUSTER_SKYSCRAPER_2F
-	elevfloor _3F, 1, LUSTER_SKYSCRAPER_3F
-	elevfloor _4F, 1, LUSTER_SKYSCRAPER_4F
-	elevfloor _5F, 1, LUSTER_SKYSCRAPER_5F
+	elevfloor _14F, 1, LUSTER_SKYSCRAPER_2F
+	elevfloor _29F, 1, LUSTER_SKYSCRAPER_3F
+	elevfloor _42F, 1, LUSTER_SKYSCRAPER_4F
+	elevfloor _55F, 1, LUSTER_SKYSCRAPER_5F
 	db -1 ; end

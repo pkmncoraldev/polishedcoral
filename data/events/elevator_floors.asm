@@ -14,7 +14,11 @@ ElevatorFloorNames:
 	dw ._9F
 	dw ._10F
 	dw ._11F
+	dw ._14F
+	dw ._29F
 	dw ._35F
+	dw ._42F
+	dw ._55F
 	dw ._58F
 	dw ._99F
 	dw .Roof
@@ -34,7 +38,11 @@ ElevatorFloorNames:
 ._9F:  db "9F@"
 ._10F: db "10F@"
 ._11F: db "11F@"
+._14F: db "14F@"
+._29F: db "29F@"
 ._35F: db "35F@"
+._42F: db "42F@"
+._55F: db "55F@"
 ._58F: db "58F@"
 ._99F: db "99F@"
 .Roof: db "Roof@"

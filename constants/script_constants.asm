@@ -118,7 +118,11 @@ DEF CMDQUEUE_STONETABLE EQU 2 ; types 0, 1, 3, and 4 are unused
 	const _9F
 	const _10F
 	const _11F
+	const _14F
+	const _29F
 	const _35F
+	const _42F
+	const _55F
 	const _58F
 	const _99F
 	const _ROOF

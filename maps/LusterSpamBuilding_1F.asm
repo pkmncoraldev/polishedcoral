@@ -11,7 +11,8 @@ LusterSpamBuilding_1F_MapScriptHeader:
 
 	db 0 ; coord events
 
-	db 0 ; bg events
+	db 1 ; bg events
+	signpost  2,  5, SIGNPOST_UP, LusterSpamBuilding_1FSign
 
 	db 2 ; object events
 	person_event SPRITE_RECEPTIONIST, 3, 2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, LusterSpamBuilding_1F_NPC1, -1
@@ -21,6 +22,16 @@ LusterSpamBuilding_1F_MapScriptHeader:
 	const LUSTER_SPAM_BUILDING_NPC1
 	const LUSTER_SPAM_BUILDING_NPC2
 	
+	
+	LusterSpamBuilding_1FSign:
+	jumptext LusterSpamBuilding_1FSignText
+	
+LusterSpamBuilding_1FSignText:
+	text "Smile!"
+	
+	para "Surveillance"
+	line "cameras in use!"
+	done
 	
 LusterSpamBuilding_1FCallBack:
 	checkevent EVENT_SPAM_BUILDING_GUARD_MOVED

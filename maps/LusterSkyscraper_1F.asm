@@ -131,17 +131,17 @@ Skyscraper1FSignText:
 	done
 	
 Skyscraper2FSignText:
-	text "2nd Floor"
+	text "14th Floor"
 	done
 	
 Skyscraper3FSignText:
-	text "3rd Floor"
+	text "29th Floor"
 	done
 	
 Skyscraper4FSignText:
-	text "4th Floor"
+	text "42nd Floor"
 	done
 	
 Skyscraper5FSignText:
-	text "5th Floor"
+	text "55th Floor"
 	done

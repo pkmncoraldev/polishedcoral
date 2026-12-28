@@ -140,6 +140,7 @@ DEF __enum__ = 0
 	deco  P_WOOPER_DOLL
 	deco  SUNFLORA_DOLL
 	deco  SUDOWOODO_DOLL
+	deco  SHROOMISH_DOLL
 	deco  ELEKID_DOLL
 	deco  MAGBY_DOLL
 	deco  VOLCARONA_DOLL

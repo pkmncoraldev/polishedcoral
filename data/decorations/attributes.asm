@@ -70,6 +70,7 @@ DecorationAttributes:
 	decoration DECO_PLANT,    P_WOOPER_DOLL,   	 SET_UP_DOLL,        EVENT_DECO_WOOPER_DOLL,   	   	 	SPRITE_MANNEQUIN
 	decoration DECO_DOLL,     SUNFLORA,   	     SET_UP_DOLL,        EVENT_DECO_SUNFLORA_DOLL,   	    SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     SUDOWOODO,   	     SET_UP_DOLL,        EVENT_DECO_SUDOWOODO_DOLL,   	    SPRITE_MON_DOLL_1
+	decoration DECO_DOLL,     SHROOMISH,   	     SET_UP_DOLL,        EVENT_DECO_SHROOMISH_DOLL,   	    SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     ELEKID,   	   	 SET_UP_DOLL,        EVENT_DECO_ELEKID_DOLL,   	  		SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     MAGBY,   	   		 SET_UP_DOLL,        EVENT_DECO_MAGBY_DOLL,   	   		SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     VOLCARONA,   		 SET_UP_DOLL,        EVENT_DECO_VOLCARONA_DOLL,   	  	SPRITE_MON_DOLL_1
@@ -79,6 +80,8 @@ DecorationAttributes:
 	decoration DECO_DOLL,     CHIKORITA,         SET_UP_DOLL,        EVENT_DECO_CHIKORITA_DOLL,         SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     CYNDAQUIL,         SET_UP_DOLL,        EVENT_DECO_CYNDAQUIL_DOLL,         SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     TOTODILE,          SET_UP_DOLL,        EVENT_DECO_TOTODILE_DOLL,          SPRITE_MON_DOLL_1
+	decoration DECO_PLANT,    GOLD_TROPHY,       SET_UP_DOLL,        EVENT_DECO_GOLD_TROPHY,            SPRITE_GOLD_TROPHY
+	decoration DECO_PLANT,    SILVER_TROPHY,   	 SET_UP_DOLL,        EVENT_DECO_SILVER_TROPHY,          SPRITE_GOLD_TROPHY
 	decoration DECO_DOLL,     TOGEPI,            SET_UP_DOLL,        EVENT_DECO_TOGEPI_DOLL,            SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     MAREEP,            SET_UP_DOLL,        EVENT_DECO_MAREEP_DOLL,            SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     GIRAFARIG,         SET_UP_DOLL,        EVENT_DECO_GIRAFARIG_DOLL,         SPRITE_MON_DOLL_1
@@ -93,6 +96,3 @@ DecorationAttributes:
 	decoration DECO_DOLL,     MARACTUS,   	   	 SET_UP_DOLL,        EVENT_DECO_MARACTUS_DOLL,   	    SPRITE_MON_DOLL_1
 	decoration DECO_DOLL,     NATU,   	   		 SET_UP_DOLL,        EVENT_DECO_NATU_DOLL,   	   		SPRITE_MON_DOLL_1
 	decoration DECO_PLANT,    CURSOLA_DOLL,   	 SET_UP_DOLL,        EVENT_DECO_CURSOLA_DOLL,   	   	SPRITE_CURSOLA
-
-	decoration DECO_PLANT,    GOLD_TROPHY,       SET_UP_DOLL,        EVENT_DECO_GOLD_TROPHY,            SPRITE_GOLD_TROPHY
-	decoration DECO_PLANT,    SILVER_TROPHY,   	 SET_UP_DOLL,        EVENT_DECO_SILVER_TROPHY,          SPRITE_GOLD_TROPHY

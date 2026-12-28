@@ -71,6 +71,8 @@ KomoreHouse3NPC3:
 	jump KomoreHouse3NPC3Electivire
 	
 KomoreHouse3NPC3Dolls:
+	checkevent EVENT_DECO_SHROOMISH_DOLL
+	iffalse KomoreHouse3NPC3Breloom
 	checkevent EVENT_DECO_ELEKID_DOLL
 	iffalse KomoreHouse3NPC3Electivire
 	checkevent EVENT_DECO_MAGBY_DOLL
@@ -82,6 +84,24 @@ KomoreHouse3NPC3Dolls:
 	checkevent EVENT_DECO_CURSOLA_DOLL
 	iffalse KomoreHouse3NPC3Cursola
 	writetext KomoreHouse3NPC3Text10
+	waitbutton
+	endtext
+	
+KomoreHouse3NPC3Breloom:
+	writetext KomoreHouse3NPC3Text4
+	pause 6
+	cry BRELOOM
+	scall KomoreHouse3NPC3PresentMon
+	iffalse KomoreHouse3NPC3No
+	if_not_equal BRELOOM, KomoreHouse3NPC3Wrong
+	writetext KomoreHouse3NPC3Text6
+	setevent EVENT_DECO_SHROOMISH_DOLL
+	writetext GiveShroomishDollText
+	playsound SFX_ITEM
+	waitsfx
+	writetext PutAwayShroomishDollText
+	waitbutton
+	writetext KomoreHouse3NPC3Text9
 	waitbutton
 	endtext
 	
@@ -205,6 +225,17 @@ KomoreDollHouseShowMon:
 	xor a
 	ld [wScriptVar], a
 	ret
+	
+GiveShroomishDollText:
+	text "<PLAYER> received"
+	line "SHROOMISH DOLL!"
+	done
+	
+PutAwayShroomishDollText:
+	text "SHROOMISH DOLL"
+	line "was sent to the PC"
+	cont "in <PLAYER>'s room."
+	done
 	
 GiveElekidDollText:
 	text "<PLAYER> received"

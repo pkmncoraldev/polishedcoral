@@ -9,7 +9,7 @@ FakeSunsetBay_MapScriptHeader:
 	db 0 ; coord events
 
 	db 5 ; bg events
-	signpost 27, 25, SIGNPOST_JUMPTEXT, FakeRoute1DoorSignText
+	signpost -1, -1, SIGNPOST_JUMPTEXT, FakeRoute1DoorSignText
 	signpost 13, 11, SIGNPOST_JUMPTEXT, FakeRoute1HomeText
 	signpost 15, 27, SIGNPOST_JUMPTEXT, FakeRoute1CafeText
 	signpost  9, 26, SIGNPOST_JUMPTEXT, FakeRoute1CenterText

@@ -163,6 +163,9 @@ PokemonLeagueWaitingRoomClerk:
 	follow 1, PLAYER
 	applyonemovement 1, step_up
 	stopfollow
+	disappear 1
+	playsound SFX_ENTER_DOOR
+	waitsfx
 	applyonemovement PLAYER, step_up
 	playsound SFX_ENTER_DOOR
 	special FadeOutPalettes

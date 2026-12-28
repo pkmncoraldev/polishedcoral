@@ -8,11 +8,9 @@ ENDM
 SECTION "Tileset Data - player_room", ROMX
 
 TilesetPlayerRoomGFX0::
+TilesetPlayerRoomGFX1::
+TilesetPlayerRoomGFX2::
 INCBIN "gfx/tilesets/player_room.2bpp.lz"
-
-DEF TilesetPlayerRoomGFX1 EQU 0
-
-DEF TilesetPlayerRoomGFX2 EQU 0
 
 TilesetPlayerRoomMeta::
 INCBIN "data/tilesets/player_room_metatiles.bin.lz"
@@ -30,9 +28,8 @@ TilesetPlayerHouseGFX0::
 INCBIN "gfx/tilesets/playerhouse.2bpp.vram0.lz"
 
 TilesetPlayerHouseGFX1::
+TilesetPlayerHouseGFX2::
 INCBIN "gfx/tilesets/playerhouse.2bpp.vram1.lz"
-
-DEF TilesetPlayerHouseGFX2 EQU 0
 
 TilesetPlayerHouseMeta::
 INCBIN "data/tilesets/playerhouse_metatiles.bin.lz"
@@ -71,9 +68,8 @@ TilesetGlintGFX0::
 INCBIN "gfx/tilesets/glint.2bpp.vram0.lz"
 
 TilesetGlintGFX1::
+TilesetGlintGFX2::
 INCBIN "gfx/tilesets/glint.2bpp.vram1.lz"
-
-DEF TilesetGlintGFX2 EQU 0
 
 TilesetGlintMeta::
 INCBIN "data/tilesets/glint_metatiles.bin.lz"
@@ -154,9 +150,8 @@ TilesetPokeCenterGFX0::
 INCBIN "gfx/tilesets/pokecenter.2bpp.vram0.lz"
 
 TilesetPokeCenterGFX1::
+TilesetPokeCenterGFX2::
 INCBIN "gfx/tilesets/pokecenter.2bpp.vram1.lz"
-
-DEF TilesetPokeCenterGFX2 EQU 0
 
 TilesetPokeCenterMeta::
 INCBIN "data/tilesets/pokecenter_metatiles.bin.lz"
@@ -174,9 +169,8 @@ TilesetLighthouseGFX0::
 INCBIN "gfx/tilesets/lighthouse.2bpp.vram0.lz"
 
 TilesetLighthouseGFX1::
+TilesetLighthouseGFX2::
 INCBIN "gfx/tilesets/lighthouse.2bpp.vram1.lz"
-
-DEF TilesetLighthouseGFX2 EQU 0
 
 TilesetLighthouseMeta::
 INCBIN "data/tilesets/lighthouse_metatiles.bin.lz"
@@ -277,9 +271,8 @@ TilesetGroveGFX0::
 INCBIN "gfx/tilesets/grove.2bpp.vram0.lz"
 
 TilesetGroveGFX1::
+TilesetGroveGFX2::
 INCBIN "gfx/tilesets/grove.2bpp.vram1.lz"
-
-DEF TilesetGroveGFX2 EQU 0
 
 TilesetGroveMeta::
 INCBIN "data/tilesets/grove_metatiles.bin.lz"
@@ -297,9 +290,8 @@ TilesetMartGFX0::
 INCBIN "gfx/tilesets/mart.2bpp.vram0.lz"
 
 TilesetMartGFX1::
+TilesetMartGFX2::
 INCBIN "gfx/tilesets/mart.2bpp.vram1.lz"
-
-DEF TilesetMartGFX2 EQU 0
 
 TilesetMartMeta::
 INCBIN "data/tilesets/mart_metatiles.bin.lz"
@@ -449,9 +441,8 @@ TilesetSnowGFX0::
 INCBIN "gfx/tilesets/snow.2bpp.vram0.lz"
 
 TilesetSnowGFX1::
+TilesetSnowGFX2::
 INCBIN "gfx/tilesets/snow.2bpp.vram1.lz"
-
-DEF TilesetSnowGFX2 EQU 0
 
 TilesetSnowMeta::
 INCBIN "data/tilesets/snow_metatiles.bin.lz"
@@ -532,9 +523,8 @@ TilesetSewerGFX0::
 INCBIN "gfx/tilesets/sewer.2bpp.vram0.lz"
 
 TilesetSewerGFX1::
+TilesetSewerGFX2::
 INCBIN "gfx/tilesets/sewer.2bpp.vram1.lz"
-
-DEF TilesetSewerGFX2 EQU 0
 
 TilesetSewerMeta::
 INCBIN "data/tilesets/sewer_metatiles.bin.lz"
@@ -552,9 +542,8 @@ TilesetTrainGFX0::
 INCBIN "gfx/tilesets/train.2bpp.vram0.lz"
 
 TilesetTrainGFX1::
+TilesetTrainGFX2::
 INCBIN "gfx/tilesets/train.2bpp.vram1.lz"
-
-DEF TilesetTrainGFX2 EQU 0
 
 TilesetTrainMeta::
 INCBIN "data/tilesets/train_metatiles.bin.lz"
@@ -750,11 +739,9 @@ INCLUDE "data/tilesets/dive_collision.asm"
 SECTION "Tileset Data - bar", ROMX
 
 TilesetBarGFX0::
+TilesetBarGFX1::
+TilesetBarGFX2::
 INCBIN "gfx/tilesets/bar.2bpp.lz"
-
-DEF TilesetBarGFX1 EQU 0
-
-DEF TilesetBarGFX2 EQU 0
 
 TilesetBarMeta::
 INCBIN "data/tilesets/bar_metatiles.bin.lz"
@@ -868,11 +855,9 @@ INCLUDE "data/tilesets/dragon_shrine_collision.asm"
 SECTION "Tileset Data - nett top", ROMX
 
 TilesetNettTopGFX0::
+TilesetNettTopGFX1::
+TilesetNettTopGFX2::
 INCBIN "gfx/tilesets/nett_top.2bpp.lz"
-
-DEF TilesetNettTopGFX1 EQU 0
-
-DEF TilesetNettTopGFX2 EQU 0
 
 TilesetNettTopMeta::
 INCBIN "data/tilesets/nett_top_metatiles.bin.lz"
@@ -909,9 +894,8 @@ TilesetLeagueGFX0::
 INCBIN "gfx/tilesets/league.2bpp.vram0.lz"
 
 TilesetLeagueGFX1::
+TilesetLeagueGFX2:
 INCBIN "gfx/tilesets/league.2bpp.vram1.lz"
-
-DEF TilesetLeagueGFX2 EQU 0
 
 TilesetLeagueMeta::
 INCBIN "data/tilesets/league_metatiles.bin.lz"

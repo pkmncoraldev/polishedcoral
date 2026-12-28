@@ -149,10 +149,10 @@ BeaconAtollChef:
 	iffalse .no
 	checkmoney $0, 1000
 	ifequal $2, .nomoney
-	giveitem POTION		;CORAL_CAKE
+	giveitem CORAL_CAKE
 	iffalse .noroom
 	takemoney $0, 1000
-	takeitem POTION		;CORAL_CAKE
+	takeitem CORAL_CAKE
 	special PlaceMoneyTopRight
 	waitsfx
 	playsound SFX_TRANSACTION
@@ -176,7 +176,7 @@ BeaconAtollChef:
 	opentext
 	writetext BeaconAtollChefText3
 	buttonsound
-	verbosegiveitem POTION		;CORAL_CAKE
+	verbosegiveitem CORAL_CAKE
 	closetext
 	spriteface 1, DOWN
 	end

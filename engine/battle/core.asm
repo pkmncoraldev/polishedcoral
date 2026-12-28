@@ -1529,11 +1529,18 @@ GetNonfullPPMove:
 	ret
 
 LeppaRestorePP:
-	; Restore up to 10PP of move bc (0-3)
+	ld a, [wCurItem]
+	cp CORAL_CAKE
+	jr nz, .leppa
+	ld d, 20 ; Restore up to 20PP of move bc (0-3)
+	jr .cont
+.leppa
+	ld d, 10 ; Restore up to 10PP of move bc (0-3)
+.cont
 	ld hl, wTempMonPP
 	add hl, bc
 	ld a, [hl]
-	add 10
+	add d
 	ld d, a
 	ld a, BOXMON
 	ld [wMonType], a

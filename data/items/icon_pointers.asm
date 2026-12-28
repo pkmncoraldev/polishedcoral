@@ -210,7 +210,7 @@ ItemIconPointers:
 	dba LifeOrbIcon
 	dba LifeOrbIcon
 	dba LifeOrbIcon
-	dba NoItemIcon
+	dba CoralCakeIcon
 	dba NoItemIcon
 	dba NoItemIcon
 	dba DragonScaleIcon

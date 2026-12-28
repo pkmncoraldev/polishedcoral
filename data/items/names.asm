@@ -210,7 +210,7 @@ ItemNames::
 	db "BLUE ORB@"
 	db "YELLOW ORB@"
 	db "RED ORB@"
-	db "POWER LENS@"
+	db "CORAL CAKE@"
 	db "POWER BAND@"
 	db "POWER ANKLET@"
 	db "DRAGON SCALE@"

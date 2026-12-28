@@ -240,7 +240,7 @@ ItemNameOrder:
 	db NAM_ARTICUNO_ITEM ; ae
 	db NAM_ZAPDOS_ITEM ; ab
 	db NAM_MOLTRES_ITEM   ; aa
-	db NAM_POWER_LENS   ; ad
+	db NAM_CORAL_CAKE   ; ad
 	db NAM_POWER_BAND   ; a9
 	db NAM_POWER_ANKLET ; a8
 

@@ -3135,6 +3135,10 @@ RestorePP: ; f6e8
 	ld c, 10
 	cp LEPPA_BERRY
 	jr z, .restore_some
+	
+	ld c, 20
+	cp CORAL_CAKE
+	jr z, .restore_some
 
 	ld c, 10
 

@@ -210,7 +210,7 @@ ItemDescriptions:
 	dw BlueOrbDesc
 	dw YellowOrbDesc
 	dw RedOrbDesc
-	dw PowerLensDesc
+	dw CoralCakeDesc
 	dw PowerBandDesc
 	dw PowerAnkletDesc
 	dw DragonScaleDesc
@@ -1034,9 +1034,9 @@ RedOrbDesc:
 	db   "A strange orb."
 	next "Warm to the touch.@"
 
-PowerLensDesc:
-	db   "Ups SPCL.ATK gain,"
-	next "but lowers SPEED.@"
+CoralCakeDesc:
+	db   "Yummy sweet treat."
+	next "Heals 20<BOLDP><BOLDP> (HOLD)@"
 
 PowerBandDesc:
 	db   "Ups SPCL.DEF gain,"

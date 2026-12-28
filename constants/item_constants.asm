@@ -238,10 +238,10 @@
 	const BLACK_SLUDGE ; cf
 
 	const MACHO_BRACE  ; d0
-	const ARTICUNO_ITEM ; d1 - replace
-	const ZAPDOS_ITEM ; d2 - replace
-	const MOLTRES_ITEM   ; d3 - replace
-	const POWER_LENS   ; d4 - replace
+	const ARTICUNO_ITEM ; d1
+	const ZAPDOS_ITEM ; d2
+	const MOLTRES_ITEM   ; d3
+	const CORAL_CAKE   ; d4
 	const POWER_BAND   ; d5 - replace
 	const POWER_ANKLET ; d6 - replace
 
@@ -467,7 +467,7 @@
 	const NAM_MOLTRES_ITEM   ; aa
 	const NAM_ZAPDOS_ITEM ; ab
 	const NAM_POWER_HERB   ; ac
-	const NAM_POWER_LENS   ; ad
+	const NAM_CORAL_CAKE   ; ad
 	const NAM_ARTICUNO_ITEM ; ae
 	const NAM_PP_MAX       ; af
 	const NAM_PP_UP        ; b0

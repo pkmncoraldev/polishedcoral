@@ -6,27 +6,217 @@ PokemonLeagueInside_MapScriptHeader:
 	db 4 ; warp events
 	warp_def 19,  7, 1, POKEMON_LEAGUE_OUTSIDE
 	warp_def 19,  8, 2, POKEMON_LEAGUE_OUTSIDE
-	warp_def  5, 10, 1, POKEMON_LEAGUE_ARENA
+	warp_def -1, -1, 1, POKEMON_LEAGUE_ARENA
 	warp_def  3, 13, 1, POKEMON_LEAGUE_ARENA
 
 	db 0 ; coord events
 
 	db 3 ; bg events
-	signpost  4, 10, SIGNPOST_READ, PokemonLeagueInsideTest
-	signpost  3,  7, SIGNPOST_READ, PokemonLeagueInsideClerk
+	signpost -1, -1, SIGNPOST_READ, PokemonLeagueInsideTest
+	signpost -1, -1, SIGNPOST_READ, PokemonLeagueInsideClerk
 	signpost  3,  8, SIGNPOST_READ, PokemonLeagueInsideClerk
 
-	db 3 ; object events
-	person_event SPRITE_RECEPTIONIST,  2,  7, SPRITEMOVEDATA_TILE_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideClerk, -1
+	db 15 ; object events
+	person_event SPRITE_RECEPTIONIST, -1, -1, SPRITEMOVEDATA_TILE_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideClerk, -1
 	person_event SPRITE_RECEPTIONIST,  2,  8, SPRITEMOVEDATA_TILE_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideClerk, -1
+	person_event SPRITE_OFFICER,  4,  3, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideGuard1, -1
 	person_event SPRITE_OFFICER,  4, 13, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideGuard2, -1
+	person_event SPRITE_REDS_MOM, 15, 12, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, (1 << 3) | PAL_OW_BROWN, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC1_2, -1
+	person_event SPRITE_CUTE_GIRL, 16, 12, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC1_2, -1
+	person_event SPRITE_CHILD, 10,  3, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, (1 << 3) | PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC3, -1
+	person_event SPRITE_BIRD_KEEPER,  4,  2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_BROWN, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC4, -1
+	person_event SPRITE_PONYTAIL,  5,  2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC5, -1
+	person_event SPRITE_GENTLEMAN,  6,  2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, (1 << 3) | PAL_OW_RED, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC6, -1
+	person_event SPRITE_FAT_GUY,  8, 14, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, (1 << 3) | PAL_OW_RED, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC7, -1
+	person_event SPRITE_POKEFAN_F, 10, 10, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, (1 << 3) | PAL_OW_TEAL, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC8_9, -1
+	person_event SPRITE_COOL_DUDE, 10, 11, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, (1 << 3) | PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC8_9, -1
+	person_event SPRITE_POKEFAN_M, 11,  1, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC10, -1
+	person_event SPRITE_YOUNGSTER, 16,  4, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, (1 << 3) | PAL_OW_RED, PERSONTYPE_SCRIPT, 0, PokemonLeagueInsideNPC11, -1
 
+
+PokemonLeagueInsideNPC1_2:
+	applyonemovement 5, turn_step_down
+	stopfollow
+	opentext
+	writetext PokemonLeagueInsideNPC1Text
+	waitbutton
+	closetext
+	pause 5
+	applyonemovement 6, turn_step_up
+	stopfollow
+	opentext
+	writetext PokemonLeagueInsideNPC2Text
+	waitbutton
+	endtext
+	
+PokemonLeagueInsideNPC1Text:
+	text "We need to get"
+	line "a move on!"
+	
+	para "Look at how long"
+	line "the line is!"
+	
+	para "We're not going to"
+	line "get good seats!"
+	done
+	
+PokemonLeagueInsideNPC2Text:
+	text "Our seats were"
+	line "assigned when we"
+	cont "got our tickets…"
+	done
+	
+PokemonLeagueInsideNPC3:
+	jumptextfaceplayer PokemonLeagueInsideNPC3Text
+	
+PokemonLeagueInsideNPC3Text:
+	text "You're gonna be"
+	line "in the tourney?"
+	
+	para "Wow!<WAIT_S>"
+	line "That's so cool!"
+	
+	para "Could you sign"
+	line "this for me?"
+	
+	para "I'm gonna cheer"
+	line "for you, ok?"
+	done
+	
+PokemonLeagueInsideNPC4:
+	faceplayer
+	opentext
+	writetext PokemonLeagueInsideNPC4Text
+	waitbutton
+	closetext
+	spriteface 8, UP
+	end
+	
+PokemonLeagueInsideNPC4Text:
+	text "I can't wait to"
+	line "get inside and"
+	cont "sit down…"
+	done
+	
+PokemonLeagueInsideNPC5:
+	faceplayer
+	opentext
+	writetext PokemonLeagueInsideNPC5Text
+	waitbutton
+	closetext
+	spriteface 9, UP
+	end
+	
+PokemonLeagueInsideNPC5Text:
+	text "Hey!<WAIT_S>"
+	line "No cutting!"
+	
+	para "Go to the back"
+	line "of the line!"
+	done
+	
+PokemonLeagueInsideNPC6:
+	faceplayer
+	opentext
+	writetext PokemonLeagueInsideNPC6Text
+	waitbutton
+	closetext
+	spriteface 10, UP
+	end
+
+PokemonLeagueInsideNPC6Text:
+	text "I say!"
+	
+	para "This line doesn't"
+	line "seem to be moving"
+	cont "at all!"
+	done
+	
+PokemonLeagueInsideNPC7:
+	jumptextfaceplayer PokemonLeagueInsideNPC7Text
+	
+PokemonLeagueInsideNPC7Text:
+	text "I've heard that"
+	line "ANDRE, the last"
+	cont "CHAMPION, will be"
+	cont "competing."
+	
+	para "As far as I know,"
+	line "no one has seen"
+	cont "or heard from him"
+	cont "in five years!"
+	done
+	
+PokemonLeagueInsideNPC8_9:
+	applyonemovement 12, turn_step_right
+	stopfollow
+	opentext
+	writetext PokemonLeagueInsideNPC8Text
+	waitbutton
+	closetext
+	pause 5
+	applyonemovement 13, turn_step_left
+	stopfollow
+	opentext
+	writetext PokemonLeagueInsideNPC9Text
+	waitbutton
+	endtext
+	
+PokemonLeagueInsideNPC8Text:
+	text "I can't belive we're"
+	line "here!"
+	
+	para "We're really gonna"
+	line "get to see it in"
+	cont "person this time!"
+	done
+	
+PokemonLeagueInsideNPC9Text:
+	text "This is so"
+	line "exciting!"
+	
+	para "Maybe we'll even"
+	line "show up on TV!"
+	done
+	
+PokemonLeagueInsideNPC10:
+	jumptextfaceplayer PokemonLeagueInsideNPC10Text
+	
+PokemonLeagueInsideNPC10Text:
+	text "I brought my kiddo"
+	line "to see the tourney"
+	cont "in person."
+	
+	para "It's all he's talked"
+	line "about for months!"
+	done
+	
+PokemonLeagueInsideNPC11:
+	jumptextfaceplayer PokemonLeagueInsideNPC11Text
+	
+PokemonLeagueInsideNPC11Text:
+	text "I've decided!"
+	
+	para "I'm definitely"
+	line "going to qualify"
+	cont "for the next"
+	cont "TOURNAMENT!"
+	done
 
 PokemonLeagueInsideClerk:
 	opentext
 	writetext PokemonLeagueInsideClerkText1
 	waitbutton
 	closetext
+	end
+	
+PokemonLeagueInsideGuard1:
+	faceplayer
+	opentext
+	writetext PokemonLeagueInsideGuard1Text
+	waitbutton
+	closetext
+	spriteface 3, DOWN
 	end
 	
 PokemonLeagueInsideGuard2:
@@ -59,20 +249,20 @@ PokemonLeagueInsideGuard2:
 	checkcode VAR_FACING
 	if_equal RIGHT, .youarefacingright
 	if_equal LEFT, .youarefacingleft
-	applyonemovement 3, slow_step_left
-	spriteface 3, RIGHT
+	applyonemovement 4, slow_step_left
+	spriteface 4, RIGHT
 	pause 5
 	applymovement PLAYER, Movement_LeagueWalktoDoor3
 	jump .start
 .youarefacingright
-	applyonemovement 3, slow_step_right
-	spriteface 3, LEFT
+	applyonemovement 4, slow_step_right
+	spriteface 4, LEFT
 	pause 5
 	applymovement PLAYER, Movement_LeagueWalktoDoor1
 	jump .start
 .youarefacingleft
-	applyonemovement 3, slow_step_left
-	spriteface 3, RIGHT
+	applyonemovement 4, slow_step_left
+	spriteface 4, RIGHT
 	pause 5
 	applymovement PLAYER, Movement_LeagueWalktoDoor2
 .start
@@ -188,8 +378,7 @@ PokemonLeagueInsideGuard2TextNo:
 	
 PokemonLeagueInsideFlashedTextBoy:
 	text "<PLAYER> flashed"
-	line "his TRAINER CARD"
-	cont "and BADGES."
+	line "his BADGES."
 	done
 	
 PokemonLeagueInsideFlashedTextGirl:

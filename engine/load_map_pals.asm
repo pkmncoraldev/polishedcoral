@@ -1339,8 +1339,14 @@ LoadMapPals::
 	jp z, .computer
 	cp GROUP_DUSK_TURNPIKE
 	jp z, .candle
+	cp GROUP_GLINT_CITY
+	jp z, .andre
 	cp GROUP_LUSTER_CITY_RESIDENTIAL
 	jp nz, .normal
+.andre
+	ld hl, MapObjectPalsAndrePoster
+	call LoadSingleOBPalLinePal7
+	jp FarCopyWRAM
 .candle
 	ld a, [wMapNumber]
 	cp MAP_LUSTER_APARTMENT_2_2F
@@ -1600,6 +1606,9 @@ INCLUDE "maps/palettes/obpals/coffee.pal"
 
 MapObjectPalsWaterfallCave::
 INCLUDE "maps/palettes/obpals/waterfallcave.pal"
+
+MapObjectPalsAndrePoster:
+INCLUDE "maps/palettes/obpals/andreposter.pal"
 
 MapObjectPalsCandle::
 INCLUDE "maps/palettes/obpals/candle.pal"

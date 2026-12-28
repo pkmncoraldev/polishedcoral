@@ -17,7 +17,7 @@
 	tilecoll WALL, FLOOR, WALL, FLOOR ; 10
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 11
 	tilecoll WALL, WALL, RADIO, WALL ; 12
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 13
+	tilecoll WALL, WALL, FLOOR, LEFT_WALL ; 13
 	tilecoll WALL, FLOOR, WALL, FLOOR ; 14
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 15
 	tilecoll WINDOW, WALL, FLOOR, FLOOR ; 16
@@ -30,7 +30,7 @@
 	tilecoll WALL, WALL, FLOOR, RADIO ; 1d
 	tilecoll WALL, TOWN_MAP, TV, FLOOR ; 1e
 	tilecoll FLOOR, FLOOR, WALL, FLOOR ; 1f
-	tilecoll TOWN_MAP, WALL, FLOOR, LEFT_WALL ; 20
+	tilecoll WALL, WALL, FLOOR, LEFT_WALL ; 20
 	tilecoll RIGHT_WALL, WALL, FLOOR, WALL ; 21
 	tilecoll WALL, RIGHT_WALL, WALL, FLOOR ; 22
 	tilecoll COUNTER, FLOOR, WALL, FLOOR ; 23

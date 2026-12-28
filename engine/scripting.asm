@@ -3171,6 +3171,13 @@ Script_trainerpic:
 	ld a, [wScriptVar]
 .ok
 	ld [wTrainerClass], a
+	
+	ld a, 1
+	ld [wPokePic], a
+	
+	call Load1bppFont
+	call Load1bppFrame
+	
 	farjp Trainerpic
 
 Script_givetmhm:

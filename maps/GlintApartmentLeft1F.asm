@@ -43,20 +43,17 @@ GlintApt11FNpc3:
 	jumptextfaceplayer GlintApt11FNpc3Text
 	
 GlintApt11FNpc1Text:
-	text "Moves are more"
-	line "powerful if used"
-	cont "by a #MON that"
-	cont "is the same type."
+	text "If you let your"
+	line "#MON hold TEA"
+	cont "or a BERRY,"
 	
-	para "For example,"
+	para "they'll use it in"
+	line "battle themselves."
 	
-	para "a FIGHTING-type"
-	line "move will be"
-	cont "stronger if used"
-	cont "by a FIGHTING-type"
-	cont "#MON!"
-	
-	para "A nice bonus!"
+	para "The same can't be"
+	line "said for medicine"
+	cont "like POTION or"
+	cont "ANTIDOTE."
 	done
 	
 GlintApt11FNpc2Text:

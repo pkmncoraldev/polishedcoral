@@ -1035,7 +1035,7 @@ RedOrbDesc:
 	next "Warm to the touch.@"
 
 CoralCakeDesc:
-	db   "Yummy sweet treat."
+	db   "Frosted cake. Yum!"
 	next "Heals 20<BOLDP><BOLDP> (HOLD)@"
 
 PowerBandDesc:

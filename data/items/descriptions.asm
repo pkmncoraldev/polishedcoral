@@ -207,9 +207,9 @@ ItemDescriptions:
 	dw ToxicOrbDesc
 	dw BlackSludgeDesc
 	dw MachoBraceDesc
-	dw PowerWeightDesc
-	dw PowerBracerDesc
-	dw PowerBeltDesc
+	dw BlueOrbDesc
+	dw YellowOrbDesc
+	dw RedOrbDesc
 	dw PowerLensDesc
 	dw PowerBandDesc
 	dw PowerAnkletDesc
@@ -1022,17 +1022,17 @@ MachoBraceDesc:
 	db   "Boosts stat gain,"
 	next "but lowers SPEED.@"
 
-PowerWeightDesc:
-	db   "Boosts HP gain,"
-	next "but lowers SPEED.@"
+BlueOrbDesc:
+	db   "A strange orb."
+	next "Cool to the touch.@"
 
-PowerBracerDesc:
-	db   "Ups ATTACK gain,"
-	next "but lowers SPEED.@"
+YellowOrbDesc:
+	db   "A strange orb."
+	next "Tingles to touch.@"
 
-PowerBeltDesc:
-	db   "Ups DEFENSE gain,"
-	next "but lowers SPEED.@"
+RedOrbDesc:
+	db   "A strange orb."
+	next "Warm to the touch.@"
 
 PowerLensDesc:
 	db   "Ups SPCL.ATK gain,"

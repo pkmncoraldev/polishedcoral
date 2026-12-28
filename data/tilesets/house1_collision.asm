@@ -50,7 +50,7 @@
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 31
 	tilecoll WALL, WINDOW, WALL, WALL ; 32
 	tilecoll WALL, WALL, WALL, WALL ; 33
-	tilecoll TOWN_MAP, WALL, FLOOR, LEFT_WALL ; 34
+	tilecoll WALL, WALL, FLOOR, LEFT_WALL ; 34
 	tilecoll WALL, WALL, FLOOR, LEFT_WALL ; 35
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 36
 	tilecoll WALL, WINDOW, LADDER, FLOOR ; 37
@@ -114,7 +114,7 @@
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 71
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 72
 	tilecoll WALL, WALL, FLOOR, FLOOR ; 73
-	tilecoll TOWN_MAP, WALL, FLOOR, LEFT_WALL ; 74
+	tilecoll WALL, WALL, FLOOR, LEFT_WALL ; 74
 	tilecoll WALL, WALL, FLOOR, LEFT_WALL ; 75
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 76
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 77
@@ -252,3 +252,5 @@
 	tilecoll FLOOR, FLOOR, WALL, WALL ; fb
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; fc
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; fd
+	tilecoll WALL, WALL, FLOOR, FLOOR ; fe
+	tilecoll WALL, WALL, WALL, WALL ; ff

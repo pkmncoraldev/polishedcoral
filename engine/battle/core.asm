@@ -1537,18 +1537,17 @@ LeppaRestorePP:
 	ld d, a
 	ld a, BOXMON
 	ld [wMonType], a
-	ld a, [wMenuCursorY]
+	ld a, [wCurMoveNum]
 	push af
 	ld a, c
-	inc a
-	ld [wMenuCursorY], a
+	ld [wCurMoveNum], a
 	push bc
 	push de
 	farcall GetMaxPPOfMove
 	pop de
 	pop bc
 	pop af
-	ld [wMenuCursorY], a
+	ld [wCurMoveNum], a
 	ld a, [wd265]
 	cp d
 	jr nc, .got_pp_to_restore

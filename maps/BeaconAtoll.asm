@@ -50,8 +50,8 @@ BeaconAtollNPC1Text:
 	line "plane ticket,"
 	
 	para "so I flew from the"
-	line "mainland my poor"
-	cont "PELIPPER."
+	line "mainland on my"
+	cont "poor PELIPPER."
 	
 	para "I wouldn't"
 	line "recommend it…"
@@ -205,7 +205,7 @@ BeaconAtollChefText1:
 	
 	para "A perfect treat"
 	line "before heading"
-	cont "to the tourney!"
+	cont "to the tournament!"
 	
 	para "How about it?"
 	line "Only ¥1000."

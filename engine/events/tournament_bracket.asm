@@ -1878,8 +1878,8 @@ Tourney_BracketTilemapRound3_B:
 	db $01
 	db $01
 	db $01
-	db $01
-	db $0c
+	db $02
+	db $09
 	db $09
 	db $09
 	db $09

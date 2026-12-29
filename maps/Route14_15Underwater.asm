@@ -40,40 +40,40 @@ Route14_15Underwater_MapScriptHeader:
 	warp_event 44, 27, ROUTE_15, 15
 	warp_event 42, 28, ROUTE_15, 16
 	warp_event 43, 28, ROUTE_15, 17
-	warp_event 64,  4, ROUTE_15, 18
-	warp_event 65,  4, ROUTE_15, 19
-	warp_event 64,  5, ROUTE_15, 20
-	warp_event 65,  5, ROUTE_15, 21
-	warp_event 57, 10, ROUTE_15, 22
-	warp_event 58, 10, ROUTE_15, 23
-	warp_event 59, 10, ROUTE_15, 24
-	warp_event 57, 11, ROUTE_15, 25
-	warp_event 58, 11, ROUTE_15, 26
-	warp_event 59, 11, ROUTE_15, 27
-	warp_event 62,  7, ROUTE_15, 28
-	warp_event 63,  7, ROUTE_15, 29
-	warp_event 60,  8, ROUTE_15, 30
-	warp_event 61,  8, ROUTE_15, 31
-	warp_event 62,  8, ROUTE_15, 32
-	warp_event 63,  8, ROUTE_15, 33
-	warp_event 60,  9, ROUTE_15, 34
-	warp_event 61,  9, ROUTE_15, 35
-	warp_event 62,  9, ROUTE_15, 36
-	warp_event 63,  9, ROUTE_15, 37
-	warp_event 62, 10, ROUTE_15, 38
-	warp_event 63, 10, ROUTE_15, 39
-	warp_event 64, 10, ROUTE_15, 40
-	warp_event 62, 11, ROUTE_15, 41
-	warp_event 63, 11, ROUTE_15, 42
-	warp_event 64, 11, ROUTE_15, 43
-	warp_event 58, 32, ROUTE_15, 48
-	warp_event 59, 32, ROUTE_15, 49
-	warp_event 58, 33, ROUTE_15, 50
-	warp_event 59, 33, ROUTE_15, 51
-	warp_event 66, 22, ROUTE_15, 52
-	warp_event 67, 22, ROUTE_15, 53
-	warp_event 66, 23, ROUTE_15, 54
-	warp_event 67, 23, ROUTE_15, 55
+	warp_event 70, 22, ROUTE_15, 18
+	warp_event 71, 22, ROUTE_15, 19
+	warp_event 70, 23, ROUTE_15, 20
+	warp_event 71, 23, ROUTE_15, 21
+	warp_event 63, 28, ROUTE_15, 22
+	warp_event 64, 28, ROUTE_15, 23
+	warp_event 65, 28, ROUTE_15, 24
+	warp_event 63, 29, ROUTE_15, 25
+	warp_event 64, 29, ROUTE_15, 26
+	warp_event 65, 29, ROUTE_15, 27
+	warp_event 68, 25, ROUTE_15, 28
+	warp_event 69, 25, ROUTE_15, 29
+	warp_event 66, 26, ROUTE_15, 30
+	warp_event 67, 26, ROUTE_15, 31
+	warp_event 68, 26, ROUTE_15, 32
+	warp_event 69, 26, ROUTE_15, 33
+	warp_event 66, 27, ROUTE_15, 34
+	warp_event 67, 27, ROUTE_15, 35
+	warp_event 68, 27, ROUTE_15, 36
+	warp_event 69, 27, ROUTE_15, 37
+	warp_event 68, 28, ROUTE_15, 38
+	warp_event 69, 28, ROUTE_15, 39
+	warp_event 70, 28, ROUTE_15, 40
+	warp_event 68, 29, ROUTE_15, 41
+	warp_event 69, 29, ROUTE_15, 42
+	warp_event 70, 29, ROUTE_15, 43
+	warp_event 60,  6, ROUTE_15, 48
+	warp_event 61,  6, ROUTE_15, 49
+	warp_event 60,  7, ROUTE_15, 50
+	warp_event 61,  7, ROUTE_15, 51
+	warp_event 52, 16, ROUTE_15, 52
+	warp_event 53, 16, ROUTE_15, 53
+	warp_event 52, 17, ROUTE_15, 54
+	warp_event 53, 17, ROUTE_15, 55
 
 	db 32 ; coord events
 	coord_event 23, 21, 1, Route14_15UnderwaterEasterEggOn
@@ -120,7 +120,7 @@ Route14_15Underwater_MapScriptHeader:
 	itemball_event 20, 29, BIG_PEARL, 1, EVENT_ROUTE_14_15_UNDERWATER_POKEBALL_1
 	itemball_event 26, 11, PEARL, 1, EVENT_ROUTE_14_15_UNDERWATER_POKEBALL_2
 	itemball_event  6,  4, CORAL_SHARD, 1, EVENT_ROUTE_14_15_UNDERWATER_POKEBALL_3
-	itemball_event 67, 11, CORAL_SHARD, 1, EVENT_ROUTE_14_15_UNDERWATER_POKEBALL_4
+	itemball_event 73, 26, CORAL_SHARD, 1, EVENT_ROUTE_14_15_UNDERWATER_POKEBALL_4
 	tmhmball_event 28, 28, TM_SCALD, EVENT_TM55
 	
 	const_def 1 ; object constants

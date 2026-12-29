@@ -251,7 +251,7 @@ ObscuraMuseumEmployeeRoomAbiegailText5:
 	para "Ours was found in"
 	line "the deep water"
 	cont "to the NORTH of"
-	cont "PORT SHIMMER."
+	cont "SUNBEAM ISLAND."
 	
 	para "This could suggest"
 	line "a connection bet-"
@@ -287,7 +287,7 @@ ObscuraMuseumEmployeeRoomAbiegailText6:
 	para "With it, I want"
 	line "you to explore the"
 	cont "waters NORTH of"
-	cont "PORT SHIMMER."
+	cont "SUNBEAM ISLAND."
 	
 	para "If my hunch is"
 	line "correct, you just"

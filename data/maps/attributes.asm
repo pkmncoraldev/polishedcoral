@@ -487,15 +487,15 @@ ENDM
 	map_attributes LuminaGym, LUMINA_GYM, $71, SOUTH
 	connection south, LuminaTown, LUMINA_TOWN, -6
 	
-	map_attributes Route6Underwater, ROUTE_6_UNDERWATER, $09, SOUTH
-	connection south, CoralReef, CORAL_REEF, -23
+	map_attributes Route6Underwater, ROUTE_6_UNDERWATER, $09, WEST
+	connection west, UnderwaterTempleOutside, UNDERWATER_TEMPLE_OUTSIDE, -3
 	
-	map_attributes CoralReef, CORAL_REEF, $7d, NORTH | EAST
-	connection north, Route6Underwater, ROUTE_6_UNDERWATER, 23
-	connection east, UnderwaterTempleOutside, UNDERWATER_TEMPLE_OUTSIDE, -4
+	map_attributes CoralReef, CORAL_REEF, $7d, 0
+;	connection north, Route6Underwater, ROUTE_6_UNDERWATER, 23
+;	connection east, UnderwaterTempleOutside, UNDERWATER_TEMPLE_OUTSIDE, -4
 	
-	map_attributes UnderwaterTempleOutside, UNDERWATER_TEMPLE_OUTSIDE, $7d, WEST
-	connection west, CoralReef, CORAL_REEF, 4
+	map_attributes UnderwaterTempleOutside, UNDERWATER_TEMPLE_OUTSIDE, $7d, EAST
+	connection east, Route6Underwater, ROUTE_6_UNDERWATER, 3
 	
 	map_attributes Route32, ROUTE_32, $71, NORTH
 	connection north, RiverRapidsEntrance, RIVER_RAPIDS_ENTRANCE, 6

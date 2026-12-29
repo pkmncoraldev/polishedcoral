@@ -131,7 +131,7 @@ Route18NorthToucannon:
 	end
 	
 Route18NorthToucannonText:
-	text "Tou- CAAAW!"
+	text "Tuu… CAAAW!"
 	done
 	
 Route18NorthCampfire:

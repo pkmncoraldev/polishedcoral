@@ -1,9 +1,11 @@
 DesertTempleOutside_MapScriptHeader:
-	db 2 ; scene scripts
-	scene_script DesertWastelandTrigger0
-	scene_script DesertWastelandTrigger1
+	db 3 ; scene scripts
+	scene_script Route18NorthTrigger0
+	scene_script Route18NorthTrigger1
+	scene_script Route18NorthTrigger2
 
-	db 0 ; callbacks
+	db 1 ; callbacks
+	callback MAPCALLBACK_TILES, Route18NorthCallback
 
 	db 2 ; warp events
 	warp_event 16,  9, DESERT_TEMPLE_1, 1

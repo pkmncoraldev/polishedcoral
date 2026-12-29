@@ -654,7 +654,7 @@ BrilloSinger:
 	
 BrilloSingerText1:
 	text "We are the"
-	line "BROTHERS 3."
+	line "BROTHERS THREE."
 	
 	para "Would you like to"
 	line "hear our song?"

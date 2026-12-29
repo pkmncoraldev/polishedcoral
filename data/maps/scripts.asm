@@ -142,8 +142,9 @@ INCLUDE "maps/Route8Garden.asm"
 
 SECTION "Routes Scripts 4", ROMX
 
-INCLUDE "maps/DesertWastelandOasis.asm"
-INCLUDE "maps/Route18Trailer.asm"
+INCLUDE "maps/Route10East.asm"
+INCLUDE "maps/Route10Tent.asm"
+INCLUDE "maps/Route17.asm"
 INCLUDE "maps/Route3StarglowCavernTop.asm"
 INCLUDE "maps/Route19.asm"
 INCLUDE "maps/Route20.asm"
@@ -166,14 +167,6 @@ INCLUDE "maps/FakeSunsetCape.asm"
 INCLUDE "maps/FakePlayersHouse1F.asm"
 INCLUDE "maps/FakePlayersHouse2F.asm"
 INCLUDE "maps/FakeNorthSouthGate.asm"
-
-SECTION "Routes Scripts 7", ROMX
-
-INCLUDE "maps/Route10East.asm"
-INCLUDE "maps/Route10Tent.asm"
-INCLUDE "maps/Route17.asm"
-INCLUDE "maps/Route18North.asm"
-
 
 SECTION "Sunset Bay Scripts", ROMX
 
@@ -455,10 +448,13 @@ INCLUDE "maps/DesertWasteland6.asm"
 INCLUDE "maps/DesertWasteland7.asm"
 INCLUDE "maps/DesertWasteland8.asm"
 INCLUDE "maps/DesertWasteland9.asm"
+INCLUDE "maps/DesertTempleOutside.asm"
+INCLUDE "maps/Route18North.asm"
+INCLUDE "maps/Route18Trailer.asm"
+INCLUDE "maps/DesertWastelandOasis.asm"
 
 SECTION "Desert Temple Scripts", ROMX
 
-INCLUDE "maps/DesertTempleOutside.asm"
 INCLUDE "maps/DesertTemple1.asm"
 INCLUDE "maps/DesertTempleTopLeft.asm"
 INCLUDE "maps/DesertTempleTopRight.asm"

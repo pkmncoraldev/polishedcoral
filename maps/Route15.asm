@@ -47,18 +47,18 @@ Route15_MapScriptHeader:
 	warp_event 68, 23, ROUTE_14_15_UNDERWATER, 56
 	warp_event 69, 23, ROUTE_14_15_UNDERWATER, 57
 	warp_event 70, 23, ROUTE_14_15_UNDERWATER, 58
-	warp_event 84, 36, CORAL_REEF, 1
-	warp_event 85, 36, CORAL_REEF, 2
-	warp_event 84, 37, CORAL_REEF, 3
-	warp_event 85, 37, CORAL_REEF, 4
+	warp_event -1, -1, ROUTE_1, 1
+	warp_event -1, -1, ROUTE_1, 2
+	warp_event -1, -1, ROUTE_1, 3
+	warp_event -1, -1, ROUTE_1, 4
 	warp_event 30, 12, ROUTE_14_15_UNDERWATER, 59
 	warp_event 31, 12, ROUTE_14_15_UNDERWATER, 60
 	warp_event 30, 13, ROUTE_14_15_UNDERWATER, 61
 	warp_event 31, 13, ROUTE_14_15_UNDERWATER, 62
-	warp_event 72, 36, ROUTE_14_15_UNDERWATER, 63
-	warp_event 72, 37, ROUTE_14_15_UNDERWATER, 64
-	warp_event 73, 36, ROUTE_14_15_UNDERWATER, 65
-	warp_event 73, 37, ROUTE_14_15_UNDERWATER, 66
+	warp_event -1, -1, ROUTE_14_15_UNDERWATER, 63
+	warp_event -1, -1, ROUTE_14_15_UNDERWATER, 64
+	warp_event -1, -1, ROUTE_14_15_UNDERWATER, 65
+	warp_event -1, -1, ROUTE_14_15_UNDERWATER, 66
 
 	db 0 ; coord events
 

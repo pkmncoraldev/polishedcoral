@@ -494,11 +494,10 @@ SECTION "Underwater Scripts", ROMX
 INCLUDE "maps/Route14_15Underwater.asm"
 INCLUDE "maps/Route13Underwater.asm"
 INCLUDE "maps/Route6Underwater.asm"
-INCLUDE "maps/CoralReef.asm"
+INCLUDE "maps/Route33Underwater.asm"
 INCLUDE "maps/UnderwaterTempleOutside.asm"
 INCLUDE "maps/UnderwaterTemple1.asm"
 INCLUDE "maps/UnderwaterTemple2.asm"
-INCLUDE "maps/Route33Underwater.asm"
 
 SECTION "Brightburg Scripts", ROMX
 INCLUDE "maps/Brightburg.asm"

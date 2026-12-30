@@ -433,12 +433,11 @@ DEF MAP_NONE   EQU 0
 	map_const ROUTE_14_15_UNDERWATER,					  39, 18 ; 1
 	map_const ROUTE_13_UNDERWATER,						  12, 11 ; 2
 	map_const ROUTE_6_UNDERWATER,						  43, 20 ; 3
-	map_const CORAL_REEF,								  34, 23 ; 4
+	map_const ROUTE_33_UNDERWATER,						  33, 24 ; 4
 	map_const UNDERWATER_TEMPLE_OUTSIDE,				  13, 24 ; 5
 	map_const UNDERWATER_TEMPLE_1,						  17, 22 ; 6
 	map_const UNDERWATER_TEMPLE_2,						  15, 17 ; 7
 	map_const RIVER_RAPIDS,			       		          13, 44 ; 8
-	map_const ROUTE_33_UNDERWATER,						  32, 11 ; 9
 	
 	newgroup													 ; 22
 	

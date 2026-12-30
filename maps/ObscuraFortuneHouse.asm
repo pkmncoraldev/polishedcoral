@@ -864,7 +864,7 @@ TM22Text:
 	
 	para "It's on the shore,"
 	line "but you have to"
-	cont "SURF to get it."
+	cont "DIVE to get it."
 	prompt
 
 TM23Text:

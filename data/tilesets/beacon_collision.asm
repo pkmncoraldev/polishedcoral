@@ -162,6 +162,11 @@
 	tilecoll NO_OLLIE, ROCK_CLIMB, NO_OLLIE, ROCK_CLIMB ; a1
 	tilecoll NO_OLLIE, FLOOR, NO_OLLIE, ROCK_CLIMB ; a2
 	tilecoll PUDDLE, FLOOR, PUDDLE, PUDDLE ; a3
-	tilecoll DIVE, DIVE, DIVE, DIVE ; a4
+	tilecoll SKATE, SKATE, WALL, SKATE ; a4
 	tilecoll FLOOR, WALL, PUDDLE, PUDDLE ; a5
-	tilecoll SKATE, SKATE, WALL, SKATE ; a6
+	tilecoll DIVE, DIVE, DIVE, DIVE ; a6
+	tilecoll DIVE, DIVE, DIVE, DIVE ; a7
+	tilecoll DIVE, DIVE, DIVE, DIVE ; a8
+	tilecoll DIVE, DIVE, DIVE, DIVE ; a9
+	tilecoll DIVE, DIVE, DIVE, DIVE ; aa
+	tilecoll DIVE, DIVE, DIVE, DIVE ; ab

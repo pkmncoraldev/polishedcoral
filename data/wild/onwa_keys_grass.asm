@@ -351,7 +351,7 @@
 	db 32, CHANSEY		;4%
 	db 32, CHANSEY		;1%
 	
-	map_id CORAL_REEF
+	map_id ROUTE_33_UNDERWATER
 	db 5 percent, 5 percent, 5 percent ; encounter rates: morn/day/nite
 	; morn
 	db 43, CORSOLA		;30%

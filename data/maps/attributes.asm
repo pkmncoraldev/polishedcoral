@@ -490,10 +490,6 @@ ENDM
 	map_attributes Route6Underwater, ROUTE_6_UNDERWATER, $09, WEST
 	connection west, UnderwaterTempleOutside, UNDERWATER_TEMPLE_OUTSIDE, -3
 	
-	map_attributes CoralReef, CORAL_REEF, $7d, 0
-;	connection north, Route6Underwater, ROUTE_6_UNDERWATER, 23
-;	connection east, UnderwaterTempleOutside, UNDERWATER_TEMPLE_OUTSIDE, -4
-	
 	map_attributes UnderwaterTempleOutside, UNDERWATER_TEMPLE_OUTSIDE, $7d, EAST
 	connection east, Route6Underwater, ROUTE_6_UNDERWATER, 3
 	

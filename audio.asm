@@ -32,8 +32,6 @@ INCLUDE "audio/music/sunsetbay.asm"
 INCLUDE "audio/music/route1.asm"
 INCLUDE "audio/music/route2.asm"
 INCLUDE "audio/music/daybreakvillage.asm"
-INCLUDE "audio/music/snes_smw.asm"
-INCLUDE "audio/music/snes_kirby.asm"
 INCLUDE "audio/music/daybreakgrotto.asm"
 INCLUDE "audio/music/snareinvasion.asm"
 INCLUDE "audio/music/starglowvalley.asm"
@@ -149,11 +147,13 @@ INCLUDE "audio/music/pokemonleague2.asm"
 
 
 SECTION "Music 14", ROMX
-INCLUDE "audio/music/snes_zelda.asm"
-INCLUDE "audio/music/snes_earthbound.asm"
+INCLUDE "audio/music/snes_smw.asm"
 INCLUDE "audio/music/snes_fzero.asm"
+INCLUDE "audio/music/snes_zelda.asm"
+INCLUDE "audio/music/snes_pockyrocky.asm"
+INCLUDE "audio/music/snes_earthbound.asm"
 INCLUDE "audio/music/snes_metroid.asm"
-
+INCLUDE "audio/music/snes_kirby.asm"
 
 
 SECTION "Music 15", ROMX

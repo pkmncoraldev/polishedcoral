@@ -95,6 +95,7 @@ Music:
 	dba Music_Snes_Smw
 	dba Music_Snes_FZero
 	dba Music_Snes_Zelda
+	dba Music_Snes_PockyRocky
 	dba Music_Snes_Earthbound
 	dba Music_Snes_Metroid
 	dba Music_Snes_Kirby

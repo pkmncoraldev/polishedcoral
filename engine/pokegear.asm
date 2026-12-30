@@ -354,28 +354,42 @@ AnimatePokegearModeIndicatorArrow: ; 90d41 (24:4d41)
 
 TownMap_InitCursorAndPlayerIconPositions: ; 90d70 (24:4d70)
 	call GetCurrentLandmark
-	cp GATE_LANDMARK
-	jr z, .gate
 	cp RESIDENTIAL_DISTRICT
-	jr z, .luster
+	call z, .luster
 	cp SHOPPING_DISTRICT
-	jr z, .luster
+	call z, .luster
 	cp BUSINESS_DISTRICT
-	jr z, .luster
+	call z, .luster
+	cp ROUTE_13_UNDERWATER
+	call z, .route13
+	cp ROUTE_15_UNDERWATER
+	call z, .route15
+	cp ROUTE_16_UNDERWATER
+	call z, .route16
+	cp ROUTE_33_UNDERWATER
+	call z, .route33
+	cp GATE_LANDMARK
+	call z, .gate
 	ld [wPokegearMapPlayerIconLandmark], a
 	ld [wPokegearMapCursorLandmark], a
 	ret
-
 .gate
 	ld a, [wPreviousLandmark]
-	ld [wPokegearMapPlayerIconLandmark], a
-	ld [wPokegearMapCursorLandmark], a
 	ret
-	
 .luster
 	ld a, LUSTER_CITY
-	ld [wPokegearMapPlayerIconLandmark], a
-	ld [wPokegearMapCursorLandmark], a
+	ret
+.route13
+	ld a, ROUTE_13
+	ret
+.route15
+	ld a, ROUTE_15
+	ret
+.route16
+	ld a, ROUTE_16
+	ret
+.route33
+	ld a, ROUTE_33
 	ret
 	
 Pokegear_InitJumptableIndices: ; 90d9e (24:4d9e)

@@ -8,6 +8,14 @@ ReturnFromMapSetupScript:: ; b8000
 
 	call GetWorldMapLocation
 	ld [wCurrentLandmark], a
+	cp ROUTE_13_UNDERWATER
+	jr z, .dont_do_map_sign
+	cp ROUTE_15_UNDERWATER
+	jr z, .dont_do_map_sign
+	cp ROUTE_16_UNDERWATER
+	jr z, .dont_do_map_sign
+	cp ROUTE_33_UNDERWATER
+	jr z, .dont_do_map_sign
 	
 
 	ld hl, wEnteredMapFromContinue

@@ -47,6 +47,9 @@ Landmarks: ; 0x1ca8c3
 	
 	landmark 120,  88, OldManorName
 	landmark 136,  32, FrozenRuinsName
+	landmark  68, 108, DiveName
+	landmark  60, 124, DiveName
+	landmark  84, 112, DiveName
 	landmark  24,  40, LusterStationName
 	landmark  24,  40, ResidentialName
 	landmark  24,  40, ShoppingName
@@ -95,6 +98,7 @@ Landmarks: ; 0x1ca8c3
 	landmark 132,  84, DesertWastelandName
 	landmark  52,  68, BeaconAtollName
 	landmark  1,  1, Route33Name
+	landmark  1,  1, DiveName
 	
 	
 	landmark -16, -16, GateName

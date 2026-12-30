@@ -975,8 +975,8 @@ wMinaFlags::
 	ds 1
 
 wWellItem:: ds 1
-
-ds 5
+wPreviousLandmark:: ds 1
+ds 4
 
 wPokegearFlags::
 ; bit 0: map

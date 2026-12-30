@@ -1,6 +1,11 @@
 ReturnFromMapSetupScript:: ; b8000
 	ld a, [wCurrentLandmark]
+	cp 0
+	jr z, .skip
+	cp GATE_LANDMARK
+	jr z, .skip
 	ld [wPreviousLandmark], a
+.skip
 	ld a, [wMapGroup]
 	ld b, a
 	ld a, [wMapNumber]
@@ -98,7 +103,12 @@ ReturnFromMapSetupScript:: ; b8000
 
 .dont_do_map_sign
 	ld a, [wCurrentLandmark]
+	cp 0
+	jr z, .dont_do_map_sign2
+	cp GATE_LANDMARK
+	jr z, .dont_do_map_sign2
 	ld [wPreviousLandmark], a
+.dont_do_map_sign2
 	ld a, $90
 	ldh [rWY], a
 	ldh [hWY], a

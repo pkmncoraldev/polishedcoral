@@ -3615,16 +3615,6 @@ SwimmerMGroup:
 ; ================
 
 	; SWIMMERM
-	db "IAN@"
-	db TRAINERTYPE_NORMAL
-	; party
-	db 34, STARMIE
-	db 35, LANTURN
-	db -1 ; end
-
-; ================
-
-	; SWIMMERM
 	db "RICH@"
 	db TRAINERTYPE_NORMAL
 	; party

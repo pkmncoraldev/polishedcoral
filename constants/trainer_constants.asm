@@ -413,7 +413,6 @@ DEF PLAYER_F EQU __enum__
 	const PABLO
 	const GARY
 	const DEVIN
-	const IAN
 	const RICH
 	const DAVY
 

@@ -69,8 +69,7 @@ Route15_MapScriptHeader:
 	person_event SPRITE_SWIMMER_GIRL,  6,  8, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_GENERICTRAINER, 4, TrainerRoute15_2, -1
 	person_event SPRITE_SWIMMER_GIRL, 18,  6, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_GENERICTRAINER, 4, TrainerRoute15_3, -1
 	person_event SPRITE_SWIMMER_GUY, 22, 34, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_GENERICTRAINER, 4, TrainerRoute15_4, -1
-	person_event SPRITE_SWIMMER_GUY,  2, 80, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, (1 << 3) | PAL_OW_BLUE, PERSONTYPE_GENERICTRAINER, 3, TrainerRoute15_5, -1
-	person_event SPRITE_SWIMMER_GIRL, 27, 19, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_GENERICTRAINER, 4, TrainerRoute15_6, -1
+	person_event SPRITE_SWIMMER_GIRL, 27, 19, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, (1 << 3) | PAL_OW_GREEN, PERSONTYPE_GENERICTRAINER, 4, TrainerRoute15_5, -1
 	tapeball_event 60, 18, MUSIC_UNDERWATER, 1, EVENT_MUSIC_UNDERWATER
 	itemball_event 28, 13, DIVE_BALL, 1, EVENT_ROUTE_15_DIVE_BALL
 	
@@ -174,27 +173,6 @@ TrainerRoute15_4:
 	done
 	
 TrainerRoute15_5:
-	generictrainer SWIMMERM, IAN, EVENT_BEAT_ROUTE_15_TRAINER_5, .SeenText, .BeatenText
-
-	text "I battle like I"
-	line "swim:"
-	
-	para "Lazily!"
-	done
-
-.SeenText:
-	text "I'm not really a"
-	line "swimmer."
-	
-	para "I just kinda float"
-	line "along lazily…"
-	done
-
-.BeatenText:
-	text "Ah…"
-	done
-	
-TrainerRoute15_6:
 	generictrainer SWIMMERF, CONNIE, EVENT_BEAT_ROUTE_15_TRAINER_6, .SeenText, .BeatenText
 
 	text "I've gotta get"
